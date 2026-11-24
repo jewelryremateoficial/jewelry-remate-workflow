@@ -34,7 +34,11 @@ MONTO = re.compile(r'\$\d{1,3}(?:,\d{3})*[.,]\d{2}|\d{1,3}(?:,\d{3})*\.\d{2}USD'
 # error de dedo en la hoja SHOP AND CROSS: la orden es HAIFENG120826
 # En SHOP AND CROSS la orden de Rita se captura como 'RITA' a secas; en la tabla de
 # precios es RITA300926. Sin este mapeo su aduana no cae en ningun mes (29 oct 2026).
-TYPO = {'HAIFENG120827': 'HAIFENG120826', 'RITA': 'RITA300926'}
+# 'HAIFENG MAYOREO' y 'HAIFENG271026 EXPRESS' son como se capturan en SHOP AND CROSS; en la
+# hoja de pagos son HAIFENG290926 MAYOREO y HAIFENG271026. Sin esto su aduana no cae en
+# ningun mes (24 nov 2026).
+TYPO = {'HAIFENG120827': 'HAIFENG120826', 'RITA': 'RITA300926',
+        'HAIFENG MAYOREO': 'HAIFENG290926 MAYOREO', 'HAIFENG271026 EXPRESS': 'HAIFENG271026'}
 
 
 def num(x):

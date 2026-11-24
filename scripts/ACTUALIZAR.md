@@ -70,3 +70,20 @@ Para regenerarlo (revisar cada 2–3 semanas, o cuando Eduardo agregue variantes
 6. Guardar los sobrevivientes en `ventas_recuperadas.json` bajo `"ventas": {sku: piezas_reales}`.
 
 Al 26 ago 2026 son 9 SKU. Las filas corregidas salen con un asterisco naranja junto a la venta.
+
+## Shop and Cross y lo pagado — `scripts/dump_informe.py` (24 nov 2026)
+
+`datos/precios/informe_2026.json` (aduana por orden, cajas pagadas y lo realmente pagado) ya NO
+se llena a mano. Se baja el INFORME DE INVERSION 2026 del Drive como texto a `.scratch/informe.txt`
+y se corre `python3 scripts/dump_informe.py`, luego `dump_inversion_mes.py` y `build_precios.py`.
+El script valida renglon por renglon y compara contra lo guardado antes de escribir: las ordenes
+cerradas deben salir identicas. Si un renglon no cuadra, no escribe nada.
+
+## Que ya llego de una orden en camino
+
+El color verde de la ODC dice que alguien lo marco; el stock de Shopify dice que ya esta a la
+venta. Para `transit_base.json` manda el stock: una linea pendiente se da por llegada cuando su
+SKU subio de stock desde la actualizacion anterior. Las lineas SIN SKU no se pueden comprobar y
+se quedan pendientes (no afectan la orden sugerida, que cruza por SKU). OJO: si se quita algo
+de "en camino" sin volver a bajar el catalogo, esas piezas desaparecen de la cuenta y la pagina
+las vuelve a pedir.
