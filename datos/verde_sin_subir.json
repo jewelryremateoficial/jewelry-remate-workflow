@@ -1,0 +1,326 @@
+{
+ "CYNTHIA180926": [
+  {
+   "prod": "ARETES CD SILVER",
+   "var": "STAINLESS STEEL",
+   "sku": "61924901099789",
+   "qty": 2,
+   "stock18": 2,
+   "stockhoy": 2
+  },
+  {
+   "prod": "BOLSA CC Nº25",
+   "var": "HIGH QUALITY",
+   "sku": "42101481043501",
+   "qty": 1,
+   "stock18": 0,
+   "stockhoy": 0
+  },
+  {
+   "prod": "ARETES LV LOGO ROUND GOLD",
+   "var": "Regular",
+   "sku": "43728113631628",
+   "qty": 5,
+   "stock18": 0,
+   "stockhoy": 0
+  }
+ ],
+ "HAIFENG121026": [
+  {
+   "prod": "ARETES SCREW LOVE SILVER",
+   "var": "MEDIUM",
+   "sku": "665bb7668ef3c",
+   "qty": 3,
+   "stock18": 6,
+   "stockhoy": 4
+  },
+  {
+   "prod": "ARETES TRÉBOL ROSE GOLD RED",
+   "var": "",
+   "sku": "6617849bc365a",
+   "qty": 2,
+   "stock18": 3,
+   "stockhoy": 3
+  },
+  {
+   "prod": "ARETES TRES AROS",
+   "var": "",
+   "sku": "665bb7808142d",
+   "qty": 8,
+   "stock18": 14,
+   "stockhoy": 8
+  },
+  {
+   "prod": "BRAZALETE BV SILVER WHITE",
+   "var": "17",
+   "sku": "14361211269805",
+   "qty": 1,
+   "stock18": 1,
+   "stockhoy": 1
+  },
+  {
+   "prod": "BRAZALETE CLASH ROSE GOLD",
+   "var": "16CM",
+   "sku": "665bb91f1ebf4",
+   "qty": 4,
+   "stock18": 0,
+   "stockhoy": 0
+  },
+  {
+   "prod": "BRAZALETE LOVE GOLD",
+   "var": "16CM",
+   "sku": "22064321023405",
+   "qty": 2,
+   "stock18": 1,
+   "stockhoy": 0
+  },
+  {
+   "prod": "BRAZALETE T BONE GOLD",
+   "var": "",
+   "sku": "40154172024365",
+   "qty": 1,
+   "stock18": 1,
+   "stockhoy": 1
+  },
+  {
+   "prod": "BRAZALETE T MULTIPLES PLACAS",
+   "var": "",
+   "sku": "40154171379661",
+   "qty": 2,
+   "stock18": 3,
+   "stockhoy": 3
+  },
+  {
+   "prod": "PULSERA BV GOLD CON ZIRCONIA",
+   "var": "",
+   "sku": "16117871722093",
+   "qty": 1,
+   "stock18": 0,
+   "stockhoy": 0
+  },
+  {
+   "prod": "PULSERA BV ROSEGOLD BLACK CON ZIRCONIA",
+   "var": "",
+   "sku": "22731921054541",
+   "qty": 2,
+   "stock18": 0,
+   "stockhoy": 0
+  },
+  {
+   "prod": "PULSERA BV SILVER CON ZIRCONIA",
+   "var": "",
+   "sku": "77000701043565",
+   "qty": 1,
+   "stock18": 1,
+   "stockhoy": 1
+  },
+  {
+   "prod": "PULSERA BV.ZERO GAPS GOLD",
+   "var": "",
+   "sku": "31078753113261",
+   "qty": 2,
+   "stock18": 1,
+   "stockhoy": 0
+  },
+  {
+   "prod": "PULSERA BV.ZERO GAPS ROSEGOLD",
+   "var": "",
+   "sku": "91078753349421",
+   "qty": 2,
+   "stock18": 1,
+   "stockhoy": 1
+  },
+  {
+   "prod": "PULSERA BV.ZERO GAPS SILVER",
+   "var": "",
+   "sku": "81078753280493",
+   "qty": 2,
+   "stock18": 0,
+   "stockhoy": 0
+  },
+  {
+   "prod": "PULSERA DE CUENTAS CON INSIGNIA DE CORAZÓN BLUE",
+   "var": "16 cm",
+   "sku": "668eee34bc314",
+   "qty": 10,
+   "stock18": 38,
+   "stockhoy": 33
+  },
+  {
+   "prod": "PULSERA DE CUENTAS CON INSIGNIA DE CORAZÓN BLUE",
+   "var": "18 cm",
+   "sku": "668eee360a47c",
+   "qty": 8,
+   "stock18": 20,
+   "stockhoy": 20
+  },
+  {
+   "prod": "PULSERA DE CUENTAS CON INSIGNIA DE CORAZÓN BLUE",
+   "var": "19 cm",
+   "sku": "668eee369b9c1",
+   "qty": 10,
+   "stock18": 2,
+   "stockhoy": 1
+  },
+  {
+   "prod": "PULSERA DE CUENTAS CON INSIGNIA DE CORAZÓN BLUE",
+   "var": "20 cm",
+   "sku": "11966951169965",
+   "qty": 6,
+   "stock18": 0,
+   "stockhoy": 0
+  },
+  {
+   "prod": "PULSERA DE CUENTAS CON INSIGNIA DE CORAZÓN PINK",
+   "var": "17 cm",
+   "sku": "43047224541324",
+   "qty": 5,
+   "stock18": 11,
+   "stockhoy": 10
+  },
+  {
+   "prod": "PULSERA DE CUENTAS CON INSIGNIA DE CORAZÓN PINK",
+   "var": "18 cm",
+   "sku": "43047224574092",
+   "qty": 12,
+   "stock18": 6,
+   "stockhoy": 5
+  },
+  {
+   "prod": "PULSERA DE CUENTAS CON INSIGNIA DE CORAZÓN RED",
+   "var": "16 cm",
+   "sku": "668eee50dfb13",
+   "qty": 8,
+   "stock18": 3,
+   "stockhoy": 2
+  },
+  {
+   "prod": "PULSERA DE TELA TRES AROS GREY",
+   "var": "",
+   "sku": "18652671095713",
+   "qty": 10,
+   "stock18": 3,
+   "stockhoy": 3
+  },
+  {
+   "prod": "PULSERA DE TELA TRES AROS RED",
+   "var": "AJUSTABLE",
+   "sku": "85245863092492",
+   "qty": 4,
+   "stock18": 7,
+   "stockhoy": 6
+  },
+  {
+   "prod": "PULSERA KNOT CADENA ROSE GOLD",
+   "var": "",
+   "sku": "40154171869549",
+   "qty": 1,
+   "stock18": 1,
+   "stockhoy": 1
+  },
+  {
+   "prod": "PULSERA LUCKY SPRING ROSE GOLD VF",
+   "var": "",
+   "sku": "67201535214413",
+   "qty": 5,
+   "stock18": 10,
+   "stockhoy": 10
+  },
+  {
+   "prod": "PULSERA MARIQUITA VF",
+   "var": "17.5cm con 2cm de extensión",
+   "sku": "37491253271052",
+   "qty": 4,
+   "stock18": 5,
+   "stockhoy": 5
+  },
+  {
+   "prod": "PULSERA SMILE SILVER CON ZIRCONIAS",
+   "var": "",
+   "sku": "83391731114285",
+   "qty": 2,
+   "stock18": 2,
+   "stockhoy": 2
+  },
+  {
+   "prod": "PULSERA T DORADA ZIRCONIA",
+   "var": "16 cm",
+   "sku": "668eeccf75387",
+   "qty": 6,
+   "stock18": 0,
+   "stockhoy": 0
+  },
+  {
+   "prod": "PULSERA T DOUBLE CHAIN SILVER",
+   "var": "",
+   "sku": "59109723736013",
+   "qty": 2,
+   "stock18": 1,
+   "stockhoy": 1
+  },
+  {
+   "prod": "PULSERA T ROSE GOLD PEARL ZIRCONIAS",
+   "var": "",
+   "sku": "40154172642541",
+   "qty": 2,
+   "stock18": 1,
+   "stockhoy": 0
+  },
+  {
+   "prod": "PULSERA TREBOL GOLD BLACK VF",
+   "var": "20cm",
+   "sku": "6453fd2f11ef1",
+   "qty": 7,
+   "stock18": 18,
+   "stockhoy": 18
+  },
+  {
+   "prod": "PULSERA TRÉBOL GOLD RED VF",
+   "var": "18cm",
+   "sku": "661774545334c",
+   "qty": 10,
+   "stock18": 2,
+   "stockhoy": 1
+  },
+  {
+   "prod": "PULSERA TRÉBOL GOLD VF",
+   "var": "18cm",
+   "sku": "29852177262732",
+   "qty": 20,
+   "stock18": 2,
+   "stockhoy": 0
+  },
+  {
+   "prod": "PULSERA TRÉBOL SILVER BLACK VF",
+   "var": "20cm",
+   "sku": "6617745150ec8",
+   "qty": 6,
+   "stock18": 5,
+   "stockhoy": 5
+  },
+  {
+   "prod": "PULSERA TRÉBOL SILVER VF",
+   "var": "20cm",
+   "sku": "654bdb8083165",
+   "qty": 2,
+   "stock18": 6,
+   "stockhoy": 6
+  },
+  {
+   "prod": "PULSERA TRES AROS",
+   "var": "",
+   "sku": "66075801824557",
+   "qty": 2,
+   "stock18": 4,
+   "stockhoy": 4
+  },
+  {
+   "prod": "PULSERA VF TREBOL GOLD BLUE",
+   "var": "19cm",
+   "sku": "28619774052685",
+   "qty": 2,
+   "stock18": 0,
+   "stockhoy": 0
+  }
+ ]
+}

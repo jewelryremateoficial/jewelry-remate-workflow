@@ -36820,7 +36820,7 @@
  },
  "CYNTHIA180926": {
   "proveedor": "CYNTHIA CAO",
-  "costo": 10593.24,
+  "costo": 10805.24,
   "shipping": 1540.0,
   "sc": 0,
   "cajas": 4,
@@ -37659,6 +37659,14 @@
     "pant": null
    },
    {
+    "sku": "98269351344877",
+    "prod": "BOLSO CC MINI KELLY BURDEOS",
+    "var": "Default Title",
+    "cant": 4,
+    "cu": 53.0,
+    "pant": null
+   },
+   {
     "sku": "8275727247244",
     "prod": "ARETES CD COLGANTES",
     "var": "Default Title",
@@ -37715,7 +37723,7 @@
     "pant": null
    },
    {
-    "sku": "",
+    "sku": "78014561094637",
     "prod": "BROCHE CD SOLAPA",
     "var": "",
     "cant": 3,
@@ -37723,8 +37731,8 @@
     "pant": null
    },
    {
-    "sku": "",
-    "prod": "MONEDERO SAINT CASSANDRE",
+    "sku": "92827821028013",
+    "prod": "MONEDERO YVES CASSANDRE",
     "var": "",
     "cant": 3,
     "cu": 26.0,
@@ -37827,8 +37835,8 @@
     "pant": null
    },
    {
-    "sku": "",
-    "prod": "PRODUCTO NUEVO",
+    "sku": "70746221017965",
+    "prod": "BOLSA CARTERA GC NUDE",
     "var": "",
     "cant": 3,
     "cu": 55.0,
@@ -37891,17 +37899,17 @@
     "pant": null
    },
    {
-    "sku": "",
-    "prod": "PRODUCTO NUEVO (white m)",
-    "var": "m",
+    "sku": "37457641081645",
+    "prod": "CAMISA MM",
+    "var": "WHITE m",
     "cant": 1,
     "cu": 31.0,
     "pant": null
    },
    {
-    "sku": "",
-    "prod": "PRODUCTO NUEVO (black m)",
-    "var": "m",
+    "sku": "37457641114413",
+    "prod": "CAMISA MM",
+    "var": "BLACK m",
     "cant": 2,
     "cu": 31.0,
     "pant": null
@@ -37915,16 +37923,16 @@
     "pant": null
    },
    {
-    "sku": "",
-    "prod": "PRODUCTO NUEVO",
+    "sku": "27622941086701",
+    "prod": "MOCASINES CC BLACK",
     "var": "38",
     "cant": 2,
     "cu": 39.0,
     "pant": null
    },
    {
-    "sku": "",
-    "prod": "PRODUCTO NUEVO",
+    "sku": "27622941119469",
+    "prod": "MOCASINES CC BLACK",
     "var": "40",
     "cant": 1,
     "cu": 39.0,
@@ -37979,25 +37987,25 @@
     "pant": null
    },
    {
-    "sku": "",
-    "prod": "PRODUCTO NUEVO (white)",
-    "var": "m",
+    "sku": "54450101072365",
+    "prod": "TANK TOP YVES WHITE",
+    "var": "SMALL LOGO m",
     "cant": 3,
     "cu": 24.0,
     "pant": null
    },
    {
-    "sku": "",
-    "prod": "PRODUCTO NUEVO (white)",
-    "var": "m",
+    "sku": "54450101129421",
+    "prod": "BLUSA LW",
+    "var": "WHITE M",
     "cant": 3,
     "cu": 27.0,
     "pant": null
    },
    {
-    "sku": "",
-    "prod": "PRODUCTO NUEVO (black)",
-    "var": "m",
+    "sku": "54450101262189",
+    "prod": "BLUSA LW",
+    "var": "BLACK M",
     "cant": 3,
     "cu": 27.0,
     "pant": null
@@ -38043,9 +38051,9 @@
     "pant": null
    },
    {
-    "sku": "",
+    "sku": "H271401",
     "prod": "PRODUCTO NUEVO",
-    "var": "H271401 21*21cm",
+    "var": "",
     "cant": 2,
     "cu": 49.0,
     "pant": null

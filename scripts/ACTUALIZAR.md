@@ -79,11 +79,29 @@ y se corre `python3 scripts/dump_informe.py`, luego `dump_inversion_mes.py` y `b
 El script valida renglon por renglon y compara contra lo guardado antes de escribir: las ordenes
 cerradas deben salir identicas. Si un renglon no cuadra, no escribe nada.
 
-## Que ya llego de una orden en camino
+## Que ya llego de una orden en camino (regla de Reyna, 24 nov 2026)
 
-El color verde de la ODC dice que alguien lo marco; el stock de Shopify dice que ya esta a la
-venta. Para `transit_base.json` manda el stock: una linea pendiente se da por llegada cuando su
-SKU subio de stock desde la actualizacion anterior. Las lineas SIN SKU no se pueden comprobar y
-se quedan pendientes (no afectan la orden sugerida, que cruza por SKU). OJO: si se quita algo
-de "en camino" sin volver a bajar el catalogo, esas piezas desaparecen de la cuenta y la pagina
-las vuelve a pedir.
+**Mandan los colores de la ODC.** Verde = ya llego. Rojo = no llego / cancelado (sale de "en
+camino" y se anota en `datos/no_llegaron.json`). Cualquier otro color = sigue en camino.
+
+1. Bajar cada ODC con `spreadsheets.get`, `includeGridData`, rango `ODC!A1:L<n>` y los campos
+   `formattedValue` + `effectiveFormat.backgroundColor`. Pesa mas de 200 KB, asi que el
+   conector la guarda sola en un archivo; copiarla a `.scratch/odc24/<ORDEN>.json`.
+2. `python3 scripts/odc_colores.py .scratch/odc24/*.json` — cuenta por color y cuadra la suma
+   de los renglones contra el TOTAL ODC del encabezado.
+3. `python3 scripts/transito_desde_odc.py` — reescribe esas ordenes en `transit_base.json`.
+
+**El cruce contra EasyScan.** En Shopify: EasyScan -> Reports & analytics -> Activity logs ->
+pestana *Inventory reports*. Cada subida trae fecha, productos, piezas y la nota de quien subio
+y de que orden ("CELESTECYNTHIA180926"). No se puede leer por API (es un iframe de es.506.io):
+se ve en el navegador, o se exporta a CSV desde ahi.
+Un renglon VERDE en la hoja que todavia NO se subio en EasyScan se queda en camino (lista en
+`datos/verde_sin_subir.json`): si se diera por llegado, esas piezas no estarian ni en stock ni
+en camino y la orden sugerida las volveria a pedir. Para detectarlos: verdes cuyo SKU no subio
+de stock entre el catalogo anterior y el de hoy.
+
+## Costo por articulo — `scripts/build_costos.py` -> `costos.html`
+
+Necesita `.scratch/costos_shopify.json` (por variante: sku, costo = inventoryItem.unitCost,
+producto, variante, proveedor, estatus, stock; se baja con la misma paginacion de productos
+agregando `inventoryItem{ id unitCost{amount} }`). Se corre despues de `build_precios.py`.
