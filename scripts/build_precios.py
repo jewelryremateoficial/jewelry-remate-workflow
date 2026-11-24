@@ -893,6 +893,7 @@ tr.resalta>td:first-child{box-shadow:inset 1px 0 0 var(--warn),inset 0 1px 0 var
 <div class="nav"><div class="navin">
   <a class="nl" href="ordenes.html">🚦 Órdenes de compra</a>
   <a class="nl on" href="precios.html">💲 Tablas de precios</a>
+  <a class="nl" href="costos.html">🧾 Costo por artículo</a>
 </div></div>
 <div class="top"><div class="in"><div class="brand">Jewelry Remate MX
 <small>Tablas de precios por orden de compra</small></div>

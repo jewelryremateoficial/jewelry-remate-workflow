@@ -358,6 +358,7 @@ tr.gris td{background:#fafafa}
 <div class="nav"><div class="navin">
   <a class="nl on" href="ordenes.html">🚦 Órdenes de compra</a>
   <a class="nl" href="precios.html">💲 Tablas de precios</a>
+  <a class="nl" href="costos.html">🧾 Costo por artículo</a>
 </div></div>
 <div class="top"><div class="in">
   <div class="brand"><small>Centro de órdenes de compra</small>Jewelry Remate MX</div>

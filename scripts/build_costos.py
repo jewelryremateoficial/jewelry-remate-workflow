@@ -28,6 +28,7 @@ MESES = ['enero', 'febrero', 'marzo', 'abril', 'mayo', 'junio', 'julio', 'agosto
          'septiembre', 'octubre', 'noviembre', 'diciembre']
 CAJA_USD = 10.0
 TOL_PCT, TOL_MXN = 0.03, 2.0      # dentro de 3% o de 2 pesos se da por bueno
+VAR_USD = 0.15                    # 15% entre la compra mas barata y la mas cara = "cambio de precio"
 
 pre = open(os.path.join(REPO, 'precios.html'), encoding='utf-8').read()
 ORD = json.loads(re.search(r'var ORD=(\{.*?\});', pre, re.S).group(1))
@@ -107,7 +108,11 @@ for v in SHOP:
     else:
         dif = cs - prom
         est = 'ok' if (abs(dif) <= TOL_MXN or abs(dif) / prom <= TOL_PCT) else 'mal'
-    filas.append({'k': s, 'p': v['prod'], 'v': '' if v['var'] == 'Default Title' else v['var'],
+    # Cambio el precio de compra? Se compara el costo en dolares de cada orden (todas, tambien
+    # las que vienen en camino): si entre la mas barata y la mas cara hay 15% o mas, se avisa.
+    us = [x['usd'] for x in h if x['usd'] > 0]
+    dv = 1 if (len(us) >= 2 and max(us) / min(us) >= 1 + VAR_USD) else 0
+    filas.append({'dv': dv, 'k': s, 'p': v['prod'], 'v': '' if v['var'] == 'Default Title' else v['var'],
                   'pr': (v['vendor'] or '').strip().upper().replace('M0LLY', 'MOLLY'),
                   'st': 1 if v['status'] == 'ACTIVE' else 0, 'q': v['inv'] or 0,
                   'cs': cs, 'pm': round(prom, 2) if prom else None,
@@ -193,6 +198,7 @@ tr.d td{background:#fafbfe;padding:10px 14px 14px 40px}
 <p><b>Qué es esto:</b> cada variante de la tienda con el <b>costo por artículo que tiene capturado en Shopify</b>, junto a lo que de verdad costó según tus órdenes de compra.</p>
 <p><b>Cómo se saca el costo de cada compra:</b> es el mismo de la tabla de precios — producto + su parte del envío + comisión de Alibaba, a tipo de cambio 20, más su parte del Shop and Cross — por pieza.</p>
 <p><b>El promedio</b> es de todas las compras de ese SKU, <b>pesado por piezas</b>, y solo cuenta órdenes que <b>ya llegaron completas</b>. Las que siguen en camino traen la aduana estimada: se ven en el historial, en gris, pero no promedian. Toca cualquier renglón para ver su historial.</p>
+<p><b>Historial de precios:</b> al abrir un renglón se ve cada compra de ese SKU con su costo en dólares; la flecha dice cuánto subió o bajó contra la compra anterior. La tarjeta <b>El precio de compra cambió</b> junta los que se movieron 15% o más entre órdenes, para revisar si fue aumento del proveedor o un error en la ODC.</p>
 <p><b>Costo nuevo:</b> viene sugerido con el promedio. Puedes cambiarlo aquí mismo; se guarda en este navegador. Con <b>Descargar mis cambios</b> sale la lista para aplicarla en Shopify.</p>
 </div>
 <div class="cards" id="cards"></div>
@@ -221,7 +227,8 @@ var GR=[['todos','Todas las variantes','',function(r){return true}],
 ['sin','Sin costo en Shopify','r',function(r){return r.e==='sin'||r.e==='sinest'||r.e==='sinnada'}],
 ['mal','Costo desactualizado','w',function(r){return r.e==='mal'}],
 ['ok','Costo al día','g',function(r){return r.e==='ok'}],
-['nh','Sin historial para comparar','',function(r){return r.e==='sinhist'||r.e==='camino'}]];
+['nh','Sin historial para comparar','',function(r){return r.e==='sinhist'||r.e==='camino'}],
+['dv','El precio de compra cambió entre órdenes','w',function(r){return r.dv}]];
 var KEY='jr-costos-v1',ed={};try{ed=JSON.parse(localStorage.getItem(KEY)||'{}')||{}}catch(e){}
 function save(){try{localStorage.setItem(KEY,JSON.stringify(ed))}catch(e){}}
 var st={g:'todos',lim:150,open:{}};
@@ -244,7 +251,8 @@ function fila(r,i){var e=EST[r.e],dif=(r.cs!=null&&r.pm!=null)?r.cs-r.pm:null,nv
  '<td><span class="chip '+e[1]+'">'+e[0]+'</span></td>'+
  '<td class="n">'+(r.k?'<input class="nv'+(isEd?' ed':'')+'" inputmode="decimal" data-k="'+esc(r.k)+'" value="'+(nv!=null?nv.toFixed(2):'')+'" placeholder="—">':'')+'</td></tr>';
  if(st.open[i]){h+='<tr class="d"><td colspan="10">'+(r.h.length?'<table class="ht"><tr><th>Orden de compra</th><th>Fecha</th><th class="n">Piezas</th><th class="n">Costo US</th><th class="n">Costo por pieza MXN</th><th></th></tr>'+
-  r.h.map(function(x){return '<tr'+(x[5]?'':' class="cam"')+'><td>'+esc(x[0])+'</td><td>'+x[1].split('-').reverse().join('/')+'</td><td class="n">'+x[2]+'</td><td class="n">$'+x[4].toFixed(2)+'</td><td class="n">'+mx(x[3])+'</td><td>'+(x[5]?'':'en camino · aduana estimada, no promedia')+'</td></tr>'}).join('')+
+  r.h.map(function(x,j){var a=j?r.h[j-1][4]:0,d=(a>0&&x[4]>0)?(x[4]/a-1):0,fl=Math.abs(d)>=0.005?' <span class="'+(d>0?'up':'dn')+'">'+(d>0?'▲ +':'▼ ')+(d*100).toFixed(0)+'%</span>':'';
+   return '<tr'+(x[5]?'':' class="cam"')+'><td>'+esc(x[0])+'</td><td>'+x[1].split('-').reverse().join('/')+'</td><td class="n">'+x[2]+'</td><td class="n">$'+x[4].toFixed(2)+fl+'</td><td class="n">'+mx(x[3])+'</td><td>'+(x[5]?'':'en camino · aduana estimada, no promedia')+'</td></tr>'}).join('')+
   (r.pm!=null?'<tr><td colspan="4"><b>Promedio pesado por piezas</b> ('+r.n+' compra'+(r.n===1?'':'s')+' ya completa'+(r.n===1?'':'s')+')</td><td class="n"><b>'+mx(r.pm)+'</b></td><td></td></tr>':'')+'</table>'
   :'<span class="muted">Este SKU no aparece en ninguna orden de compra de la tabla de precios, así que no hay de dónde sacarle costo.</span>')+'</td></tr>'}
  return h}
