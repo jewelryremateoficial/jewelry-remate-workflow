@@ -105,3 +105,16 @@ de stock entre el catalogo anterior y el de hoy.
 Necesita `.scratch/costos_shopify.json` (por variante: sku, costo = inventoryItem.unitCost,
 producto, variante, proveedor, estatus, stock; se baja con la misma paginacion de productos
 agregando `inventoryItem{ id unitCost{amount} }`). Se corre despues de `build_precios.py`.
+
+Reglas del promedio: pesado por piezas; solo ordenes ya completas (las que siguen en camino
+traen aduana estimada); no promedian los renglones en ROJO de la ODC (`datos/no_llegaron.json`)
+ni los que vienen a $0.
+
+### El listado en Excel — `scripts/listado_costos.py` (26 nov 2026)
+
+`python3 scripts/listado_costos.py` despues de `build_costos.py` (lee `.scratch/costo_listado.json`).
+Deja `informes/COSTO_PROMEDIO_POR_SKU_<fecha>.xlsx` con: Resumen, Todos los SKU (cada variante de
+Shopify con su promedio y si lo tiene o no), Historial de compras (un renglon por compra),
+Para cambiar en Shopify (trae el ID de inventario para aplicar el costo), Sin promedio (por que no
+se puede promediar) y Compras sin asignar (renglones de la tabla de precios sin SKU, o con un SKU
+que ya no existe en Shopify). No se cambia ningun costo en Shopify sin el visto bueno de Reyna.

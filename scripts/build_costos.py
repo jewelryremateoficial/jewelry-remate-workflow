@@ -36,6 +36,10 @@ TB = json.load(open(os.path.join(REPO, 'scripts', 'transit_base.json')))
 EN_CAMINO = {(o.get('base') or o['name'].split()[0]) for o in TB
              if any(not l.get('arrived') for l in o['lines'])}
 SHOP = json.load(open(os.path.join(REPO, '.scratch', 'costos_shopify.json')))
+# Renglones en ROJO de la ODC (no llegaron): se ven en el historial, pero no promedian.
+_nl = os.path.join(REPO, 'datos', 'no_llegaron.json')
+NO_LLEGO = ({k: {(x.get('sku') or '', x.get('qty')) for x in v} for k, v in json.load(open(_nl)).items()}
+            if os.path.isfile(_nl) else {})
 
 PREF = [('HAIFENG', 'HAIFENG'), ('ZOEY', 'ZOEY'), ('CYNTHIA', 'CYNTHIA CAO'), ('NANCY', 'NANCY VIP'),
         ('DINADU', 'DINA DU'), ('COCOMA', 'COCOMA'), ('MOLLY', 'MOLLY'), ('DONGAI', 'DONGAI'),
@@ -81,23 +85,36 @@ def costo_por_pieza(o):
 
 # ---- historial por SKU ----
 hist = collections.defaultdict(list)
+sin_asignar = []          # compras que no se pueden colgar de ningun SKU de Shopify (van al listado)
 for k, o in ORD.items():
     completa = k not in EN_CAMINO
     for l, m in costo_por_pieza(o):
         s = (l.get('sku') or '').strip()
         if not s:
+            sin_asignar.append({'o': k, 'f': fecha(k), 'p': l.get('prod') or '', 'v': l.get('var') or '', 'k': '',
+                                'q': l['cant'], 'usd': l['cu'], 'm': round(m, 2), 'ok': 1 if completa else 0,
+                                'por': 'el renglon no trae SKU en la tabla de precios'})
             continue
+        ok = 2 if (s, l['cant']) in NO_LLEGO.get(k, ()) else (1 if completa else 0)
         hist[s].append({'o': k, 'f': fecha(k), 'q': l['cant'], 'm': round(m, 2),
-                        'usd': l['cu'], 'ok': 1 if completa else 0})
+                        'usd': l['cu'], 'ok': ok})
 for s in hist:
     hist[s].sort(key=lambda x: x['f'])
+_en_shopify = {v['sku'] for v in SHOP if v['sku']}
+for k, o in ORD.items():
+    for l, m in costo_por_pieza(o):
+        s = (l.get('sku') or '').strip()
+        if s and s not in _en_shopify:
+            sin_asignar.append({'o': k, 'f': fecha(k), 'p': l.get('prod') or '', 'v': l.get('var') or '', 'k': s,
+                                'q': l['cant'], 'usd': l['cu'], 'm': round(m, 2), 'ok': 0 if k in EN_CAMINO else 1,
+                                'por': 'ese SKU ya no existe en Shopify'})
 
 # ---- una fila por variante de Shopify ----
 filas = []
 for v in SHOP:
     s = v['sku']
     h = hist.get(s, []) if s else []
-    comp = [x for x in h if x['ok'] and x['m'] > 0]     # un renglon a $0 (regalo, muestra) no promedia
+    comp = [x for x in h if x['ok'] == 1 and x['m'] > 0]     # un renglon a $0 (regalo, muestra) no promedia
     prom = (sum(x['m'] * x['q'] for x in comp) / sum(x['q'] for x in comp)) if comp else None
     ult = comp[-1] if comp else None
     cs = v['costo'] if v['costo'] else None
@@ -197,7 +214,7 @@ tr.d td{background:#fafbfe;padding:10px 14px 14px 40px}
 <div class="intro">
 <p><b>Qué es esto:</b> cada variante de la tienda con el <b>costo por artículo que tiene capturado en Shopify</b>, junto a lo que de verdad costó según tus órdenes de compra.</p>
 <p><b>Cómo se saca el costo de cada compra:</b> es el mismo de la tabla de precios — producto + su parte del envío + comisión de Alibaba, a tipo de cambio 20, más su parte del Shop and Cross — por pieza.</p>
-<p><b>El promedio</b> es de todas las compras de ese SKU, <b>pesado por piezas</b>, y solo cuenta órdenes que <b>ya llegaron completas</b>. Las que siguen en camino traen la aduana estimada: se ven en el historial, en gris, pero no promedian. Toca cualquier renglón para ver su historial.</p>
+<p><b>El promedio</b> es de todas las compras de ese SKU, <b>pesado por piezas</b>, y solo cuenta órdenes que <b>ya llegaron completas</b>. Las que siguen en camino traen la aduana estimada: se ven en el historial, en gris, pero no promedian; tampoco promedia un renglón marcado en rojo en la ODC (no llegó). Toca cualquier renglón para ver su historial.</p>
 <p><b>Historial de precios:</b> al abrir un renglón se ve cada compra de ese SKU con su costo en dólares; la flecha dice cuánto subió o bajó contra la compra anterior. La tarjeta <b>El precio de compra cambió</b> junta los que se movieron 15% o más entre órdenes, para revisar si fue aumento del proveedor o un error en la ODC.</p>
 <p><b>Costo nuevo:</b> viene sugerido con el promedio. Puedes cambiarlo aquí mismo; se guarda en este navegador. Con <b>Descargar mis cambios</b> sale la lista para aplicarla en Shopify.</p>
 </div>
@@ -252,7 +269,7 @@ function fila(r,i){var e=EST[r.e],dif=(r.cs!=null&&r.pm!=null)?r.cs-r.pm:null,nv
  '<td class="n">'+(r.k?'<input class="nv'+(isEd?' ed':'')+'" inputmode="decimal" data-k="'+esc(r.k)+'" value="'+(nv!=null?nv.toFixed(2):'')+'" placeholder="—">':'')+'</td></tr>';
  if(st.open[i]){h+='<tr class="d"><td colspan="10">'+(r.h.length?'<table class="ht"><tr><th>Orden de compra</th><th>Fecha</th><th class="n">Piezas</th><th class="n">Costo US</th><th class="n">Costo por pieza MXN</th><th></th></tr>'+
   r.h.map(function(x,j){var a=j?r.h[j-1][4]:0,d=(a>0&&x[4]>0)?(x[4]/a-1):0,fl=Math.abs(d)>=0.005?' <span class="'+(d>0?'up':'dn')+'">'+(d>0?'▲ +':'▼ ')+(d*100).toFixed(0)+'%</span>':'';
-   return '<tr'+(x[5]?'':' class="cam"')+'><td>'+esc(x[0])+'</td><td>'+x[1].split('-').reverse().join('/')+'</td><td class="n">'+x[2]+'</td><td class="n">$'+x[4].toFixed(2)+fl+'</td><td class="n">'+mx(x[3])+'</td><td>'+(x[5]?'':'en camino · aduana estimada, no promedia')+'</td></tr>'}).join('')+
+   return '<tr'+(x[5]===1?'':' class="cam"')+'><td>'+esc(x[0])+'</td><td>'+x[1].split('-').reverse().join('/')+'</td><td class="n">'+x[2]+'</td><td class="n">$'+x[4].toFixed(2)+fl+'</td><td class="n">'+mx(x[3])+'</td><td>'+(x[5]===1?'':x[5]===2?'no llegó (en rojo en la ODC), no promedia':'en camino · aduana estimada, no promedia')+'</td></tr>'}).join('')+
   (r.pm!=null?'<tr><td colspan="4"><b>Promedio pesado por piezas</b> ('+r.n+' compra'+(r.n===1?'':'s')+' ya completa'+(r.n===1?'':'s')+')</td><td class="n"><b>'+mx(r.pm)+'</b></td><td></td></tr>':'')+'</table>'
   :'<span class="muted">Este SKU no aparece en ninguna orden de compra de la tabla de precios, así que no hay de dónde sacarle costo.</span>')+'</td></tr>'}
  return h}
@@ -287,5 +304,11 @@ out = (PAGE.replace('__CORTE__', CORTE)
 open(os.path.join(REPO, 'costos.html'), 'w', encoding='utf-8').write(out)
 json.dump(filas, open(os.path.join(REPO, 'datos', 'precios', 'costo_por_articulo.json'), 'w'),
           ensure_ascii=False, separators=(',', ':'))
+# Para el listado en Excel (scripts/listado_costos.py): las mismas filas con el id de inventario
+# de Shopify, y las compras que no se pudieron colgar de ningun SKU.
+json.dump({'corte': HOY.isoformat(), 'en_camino': sorted(EN_CAMINO & set(ORD)), 'ordenes': len(ORD),
+           'filas': [dict(f, iid=v.get('iid'), precio=v.get('precio')) for f, v in zip(filas, SHOP)],
+           'sin_asignar': sin_asignar},
+          open(os.path.join(REPO, '.scratch', 'costo_listado.json'), 'w'), ensure_ascii=False)
 print('costos.html: %d bytes | ordenes %d | en camino (no promedian): %s' % (
     len(out.encode()), len(ORD), ', '.join(sorted(EN_CAMINO & set(ORD)))))

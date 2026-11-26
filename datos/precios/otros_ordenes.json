@@ -36820,7 +36820,7 @@
  },
  "CYNTHIA180926": {
   "proveedor": "CYNTHIA CAO",
-  "costo": 10805.24,
+  "costo": 10593.24,
   "shipping": 1540.0,
   "sc": 0,
   "cajas": 4,
@@ -37654,7 +37654,7 @@
     "sku": "98269351344877",
     "prod": "BOLSO CC MINI KELLY BURDEOS",
     "var": "Default Title",
-    "cant": 4,
+    "cant": 1,
     "cu": 53.0,
     "pant": null
    },
@@ -37662,7 +37662,7 @@
     "sku": "98269351344877",
     "prod": "BOLSO CC MINI KELLY BURDEOS",
     "var": "Default Title",
-    "cant": 4,
+    "cant": 3,
     "cu": 53.0,
     "pant": null
    },
@@ -37699,8 +37699,8 @@
     "pant": null
    },
    {
-    "sku": "",
-    "prod": "PRODUCTO NUEVO",
+    "sku": "62197847299353",
+    "prod": "LENTES GC BLACK CAT",
     "var": "Default Title",
     "cant": 2,
     "cu": 42.0,
@@ -37755,7 +37755,7 @@
     "pant": null
    },
    {
-    "sku": "",
+    "sku": "27929038392142",
     "prod": "BOLSO L DE HOMBRO POCHETTE",
     "var": "",
     "cant": 3,
@@ -37772,7 +37772,7 @@
    },
    {
     "sku": "",
-    "prod": "PRODUCTO NUEVO (black)",
+    "prod": "CARTERA L G77",
     "var": "",
     "cant": 3,
     "cu": 22.0,
@@ -37820,7 +37820,7 @@
    },
    {
     "sku": "",
-    "prod": "PRODUCTO NUEVO (black)",
+    "prod": "TARJETERO GC MEZCLILLA",
     "var": "",
     "cant": 3,
     "cu": 19.0,
@@ -37828,7 +37828,7 @@
    },
    {
     "sku": "",
-    "prod": "PRODUCTO NUEVO (beige gold)",
+    "prod": "CARTERA GC JACKIE",
     "var": "",
     "cant": 3,
     "cu": 32.0,
@@ -37844,7 +37844,7 @@
    },
    {
     "sku": "",
-    "prod": "PRODUCTO NUEVO",
+    "prod": "CARETRA LW ANAGRAM",
     "var": "",
     "cant": 3,
     "cu": 37.0,
@@ -37852,7 +37852,7 @@
    },
    {
     "sku": "",
-    "prod": "PRODUCTO NUEVO (beige)",
+    "prod": "CARETRA LW ANAGRAM BEIGE",
     "var": "",
     "cant": 3,
     "cu": 33.0,
@@ -37860,7 +37860,7 @@
    },
    {
     "sku": "",
-    "prod": "PRODUCTO NUEVO",
+    "prod": "TARJETERO LW TERNERA",
     "var": "",
     "cant": 3,
     "cu": 19.0,
@@ -37868,7 +37868,7 @@
    },
    {
     "sku": "",
-    "prod": "PRODUCTO NUEVO (black)",
+    "prod": "MONEDERO MM MATELASSE BLACK",
     "var": "",
     "cant": 3,
     "cu": 24.0,
@@ -37876,7 +37876,7 @@
    },
    {
     "sku": "",
-    "prod": "PRODUCTO NUEVO",
+    "prod": "BOLSO MM SPIRIT",
     "var": "",
     "cant": 3,
     "cu": 73.0,
@@ -37915,8 +37915,8 @@
     "pant": null
    },
    {
-    "sku": "",
-    "prod": "PRODUCTO NUEVO (black)",
+    "sku": "58430348452987",
+    "prod": "BOLSO LW WHISKEY BLACK",
     "var": "",
     "cant": 2,
     "cu": 86.0,
@@ -37940,7 +37940,7 @@
    },
    {
     "sku": "",
-    "prod": "PRODUCTO NUEVO (white)",
+    "prod": "BLUSA PR TANK TOP WHITE",
     "var": "m",
     "cant": 3,
     "cu": 24.0,
@@ -37948,7 +37948,7 @@
    },
    {
     "sku": "",
-    "prod": "PRODUCTO NUEVO (black)",
+    "prod": "BLUSA PR TANK TOP BLACK",
     "var": "m",
     "cant": 2,
     "cu": 24.0,
@@ -37956,7 +37956,7 @@
    },
    {
     "sku": "",
-    "prod": "PRODUCTO NUEVO (black)",
+    "prod": "BLUSA PR TANK TOP SHORT BLACK",
     "var": "m",
     "cant": 2,
     "cu": 24.0,
@@ -37964,7 +37964,7 @@
    },
    {
     "sku": "",
-    "prod": "PRODUCTO NUEVO (white/black)",
+    "prod": "BLUSA PR TANK TOP SHORT WHITE",
     "var": "m",
     "cant": 2,
     "cu": 24.0,
@@ -37972,7 +37972,7 @@
    },
    {
     "sku": "",
-    "prod": "PRODUCTO NUEVO (white/black)",
+    "prod": "BLUSA TANK TOP YVES WHITE",
     "var": "m",
     "cant": 3,
     "cu": 24.0,
@@ -37980,7 +37980,7 @@
    },
    {
     "sku": "",
-    "prod": "PRODUCTO NUEVO (black)",
+    "prod": "BLUSA TANK TOP YVES BLACK",
     "var": "m",
     "cant": 3,
     "cu": 24.0,
@@ -38012,7 +38012,7 @@
    },
    {
     "sku": "",
-    "prod": "PRODUCTO NUEVO",
+    "prod": "BOLSO G YELLOW",
     "var": "",
     "cant": 3,
     "cu": 49.0,
@@ -38035,24 +38035,24 @@
     "pant": null
    },
    {
-    "sku": "",
-    "prod": "PRODUCTO NUEVO",
-    "var": "",
+    "sku": "57787230761102",
+    "prod": "TENIS CD WALK",
+    "var": "36",
     "cant": 1,
     "cu": 46.0,
     "pant": null
    },
    {
-    "sku": "",
-    "prod": "PRODUCTO NUEVO",
-    "var": "",
+    "sku": "20481736117557",
+    "prod": "TENIS CD WALK",
+    "var": "38",
     "cant": 1,
     "cu": 46.0,
     "pant": null
    },
    {
-    "sku": "H271401",
-    "prod": "PRODUCTO NUEVO",
+    "sku": "30571534368693",
+    "prod": "BOLSO SAINT LE",
     "var": "",
     "cant": 2,
     "cu": 49.0,
@@ -39389,80 +39389,80 @@
     "pant": null
    },
    {
-    "sku": "",
-    "prod": "PRODUCTO NUEVO",
+    "sku": "98863531558934",
+    "prod": "GORRA L LEAGUE",
     "var": "white",
     "cant": 2,
     "cu": 7.29,
     "pant": null
    },
    {
-    "sku": "",
-    "prod": "PRODUCTO NUEVO",
+    "sku": "56663043231940",
+    "prod": "GORRA L LEAGUE",
     "var": "black",
     "cant": 2,
     "cu": 7.29,
     "pant": null
    },
    {
-    "sku": "",
-    "prod": "PRODUCTO NUEVO",
+    "sku": "61909419740053",
+    "prod": "ARETES T PICASSO",
     "var": "silver",
     "cant": 2,
     "cu": 6.69,
     "pant": null
    },
    {
-    "sku": "",
-    "prod": "PRODUCTO NUEVO",
+    "sku": "44908735832267",
+    "prod": "ANILLO T ALAS SILVER",
     "var": "size 6",
     "cant": 2,
     "cu": 7.99,
     "pant": null
    },
    {
-    "sku": "",
-    "prod": "PRODUCTO NUEVO",
+    "sku": "25711396579877",
+    "prod": "ANILLO T ALAS SILVER",
     "var": "size 7",
     "cant": 2,
     "cu": 7.99,
     "pant": null
    },
    {
-    "sku": "",
-    "prod": "PRODUCTO NUEVO",
+    "sku": "30092700459495",
+    "prod": "ANILLO T ALAS GOLD",
     "var": "size 6",
     "cant": 2,
     "cu": 7.99,
     "pant": null
    },
    {
-    "sku": "",
-    "prod": "PRODUCTO NUEVO",
+    "sku": "36122814455620",
+    "prod": "ANILLO T ALAS GOLD",
     "var": "size 7",
     "cant": 2,
     "cu": 7.99,
     "pant": null
    },
    {
-    "sku": "",
-    "prod": "PRODUCTO NUEVO",
+    "sku": "93505865505929",
+    "prod": "PULSERA CD MY DIOR",
     "var": "",
     "cant": 2,
     "cu": 16.39,
     "pant": null
    },
    {
-    "sku": "",
-    "prod": "PRODUCTO NUEVO",
+    "sku": "26575501759545",
+    "prod": "COLLAR CD MY DIOR",
     "var": "",
     "cant": 1,
     "cu": 13.19,
     "pant": null
    },
    {
-    "sku": "",
-    "prod": "PRODUCTO NUEVO",
+    "sku": "95862647134556",
+    "prod": "ARETES L EMPREINTE",
     "var": "gold",
     "cant": 2,
     "cu": 7.59,
