@@ -61,6 +61,78 @@
    "var": "36mm / Con caja",
    "costo": 1911.41,
    "hermano": "WOMEN con caja"
+  },
+  {
+   "prod": "ANILLO BV BICOLOR ROSEGOLD",
+   "var": "8",
+   "costo": 172.35,
+   "hermano": "6 y 7"
+  },
+  {
+   "prod": "ANILLO BV BICOLOR ROSEGOLD",
+   "var": "nancy",
+   "costo": 172.35,
+   "hermano": "6 y 7"
+  },
+  {
+   "prod": "BOLSO CC BLACK SILVER",
+   "var": "16cm x25cmx7cm",
+   "costo": 1396.51,
+   "hermano": "16cm de alto x 25cm de largo x 7cm de ancho"
+  },
+  {
+   "prod": "CASE CC BLACK LOGO",
+   "var": "13 Pro Max",
+   "costo": 450.0,
+   "hermano": "iPhone 14"
+  },
+  {
+   "prod": "ARETES MM MOÑO SILVER",
+   "var": "OUTLET",
+   "costo": 194.69,
+   "hermano": "REGULAR"
+  },
+  {
+   "prod": "PULSERA CLIC H GOLD WHITE",
+   "var": "19 cm",
+   "costo": 104.16,
+   "hermano": "16.8 cm"
+  },
+  {
+   "prod": "SUÉTER DE BOTÓN YSL",
+   "var": "S",
+   "costo": 986.92,
+   "hermano": "M"
+  },
+  {
+   "prod": "PULSERA LOVE DELGADA GOLD CON ZIRCONIA",
+   "var": "16cm",
+   "costo": 103.0,
+   "hermano": "18cm y 19cm"
+  },
+  {
+   "prod": "PULSERA LOVE DELGADA GOLD CON ZIRCONIA",
+   "var": "17cm",
+   "costo": 103.0,
+   "hermano": "18cm y 19cm"
+  },
+  {
+   "prod": "BOLSO YSL VINYLE",
+   "var": "high quality",
+   "costo": 738.68,
+   "hermano": "17cm de largo x 17cm de largo x 6cm de ancho"
+  },
+  {
+   "prod": "ANILLO MSS NOA CLASSIC",
+   "var": "6",
+   "costo": 141.61,
+   "hermano": "7"
+  },
+  {
+   "prod": "CINTO FR GOLD BIG",
+   "var": "HAIFENG",
+   "costo": 320.66,
+   "hermano": "CINTO FR GOLD BLACK 115cm (otro producto, indicado por Reyna)"
   }
  ]
 }
