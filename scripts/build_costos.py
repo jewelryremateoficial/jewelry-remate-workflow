@@ -19,7 +19,7 @@ De donde sale cada numero
 
 Se corre DESPUES de build_precios.py:   python3 scripts/build_costos.py
 """
-import json, re, os, datetime, collections, html as H
+import json, re, os, datetime, collections, unicodedata, html as H
 
 REPO = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 HOY = (datetime.date.fromisoformat(os.environ['OC_HOY'])
@@ -98,6 +98,36 @@ for k, o in ORD.items():
         ok = 2 if (s, l['cant']) in NO_LLEGO.get(k, ()) else (1 if completa else 0)
         hist[s].append({'o': k, 'f': fecha(k), 'q': l['cant'], 'm': round(m, 2),
                         'usd': l['cu'], 'ok': ok})
+
+# ---- productos nuevos que la ODC trae SIN SKU pero ya estan dados de alta en Shopify ----
+# (Reyna, 26 nov 2026: "a los nuevos productos de las nuevas compras que ya estan dados de alta
+# en Shopify, ponerles el costo tambien".)  Se cuelgan por NOMBRE solo cuando no hay duda: el
+# nombre del renglon es identico al de un producto de Shopify y ese producto tiene una sola
+# variante (o una variante que se llama igual que la del renglon). Quedan marcados 'nom'.
+def _n(t):
+    return re.sub(r'\s+', ' ', unicodedata.normalize('NFD', (t or '').upper())
+                  .encode('ascii', 'ignore').decode()).strip()
+
+
+_por_nombre = collections.defaultdict(list)
+for v in SHOP:
+    if v['sku']:
+        _por_nombre[_n(v['prod'])].append(v)
+_resto = []
+for x in sin_asignar:
+    nm = _n(x['p'])
+    c = _por_nombre.get(nm, []) if (nm and not nm.startswith('PRODUCTO NUEVO')) else []
+    if len(c) > 1:
+        c2 = [v for v in c if _n(v['var']) == _n(x['v'])]
+        c = c2 if len(c2) == 1 else []
+    if len(c) == 1 and x['m'] > 0 and not any(h['o'] == x['o'] for h in hist.get(c[0]['sku'], [])):
+        hist[c[0]['sku']].append({'o': x['o'], 'f': x['f'], 'q': x['q'], 'm': x['m'], 'usd': x['usd'],
+                                  'ok': x['ok'], 'nom': 1})
+    else:
+        _resto.append(x)
+print('renglones sin SKU colgados por nombre: %d (quedan sin asignar %d)' % (len(sin_asignar) - len(_resto), len(_resto)))
+sin_asignar = _resto
+
 for s in hist:
     hist[s].sort(key=lambda x: x['f'])
 _en_shopify = {v['sku'] for v in SHOP if v['sku']}
@@ -117,6 +147,10 @@ for v in SHOP:
     comp = [x for x in h if x['ok'] == 1 and x['m'] > 0]     # un renglon a $0 (regalo, muestra) no promedia
     prom = (sum(x['m'] * x['q'] for x in comp) / sum(x['q'] for x in comp)) if comp else None
     ult = comp[-1] if comp else None
+    # Sin compra completa pero con compra en una orden que sigue en camino: se propone el costo
+    # de esa compra (trae la aduana estimada) para no dejar el producto nuevo sin costo.
+    cam = [x for x in h if x['ok'] == 0 and x['m'] > 0]
+    pest = (sum(x['m'] * x['q'] for x in cam) / sum(x['q'] for x in cam)) if (cam and not comp) else None
     cs = v['costo'] if v['costo'] else None
     if not cs:
         est = 'sin' if comp else ('sinest' if h else 'sinnada')
@@ -132,9 +166,9 @@ for v in SHOP:
     filas.append({'dv': dv, 'k': s, 'p': v['prod'], 'v': '' if v['var'] == 'Default Title' else v['var'],
                   'pr': (v['vendor'] or '').strip().upper().replace('M0LLY', 'MOLLY'),
                   'st': 1 if v['status'] == 'ACTIVE' else 0, 'q': v['inv'] or 0,
-                  'cs': cs, 'pm': round(prom, 2) if prom else None,
+                  'cs': cs, 'pm': round(prom, 2) if prom else None, 'pe': round(pest, 2) if pest else None,
                   'ul': [ult['o'], ult['m']] if ult else None, 'n': len(comp),
-                  'e': est, 'h': [[x['o'], x['f'], x['q'], x['m'], x['usd'], x['ok']] for x in h]})
+                  'e': est, 'h': [[x['o'], x['f'], x['q'], x['m'], x['usd'], x['ok'], x.get('nom', 0)] for x in h]})
 
 cnt = collections.Counter(f['e'] for f in filas if f['st'])
 act = sum(1 for f in filas if f['st'])
@@ -214,7 +248,7 @@ tr.d td{background:#fafbfe;padding:10px 14px 14px 40px}
 <div class="intro">
 <p><b>Qué es esto:</b> cada variante de la tienda con el <b>costo por artículo que tiene capturado en Shopify</b>, junto a lo que de verdad costó según tus órdenes de compra.</p>
 <p><b>Cómo se saca el costo de cada compra:</b> es el mismo de la tabla de precios — producto + su parte del envío + comisión de Alibaba, a tipo de cambio 20, más su parte del Shop and Cross — por pieza.</p>
-<p><b>El promedio</b> es de todas las compras de ese SKU, <b>pesado por piezas</b>, y solo cuenta órdenes que <b>ya llegaron completas</b>. Las que siguen en camino traen la aduana estimada: se ven en el historial, en gris, pero no promedian; tampoco promedia un renglón marcado en rojo en la ODC (no llegó). Toca cualquier renglón para ver su historial.</p>
+<p><b>El promedio</b> es de todas las compras de ese SKU, <b>pesado por piezas</b>, y solo cuenta órdenes que <b>ya llegaron completas</b>. Las que siguen en camino traen la aduana estimada: se ven en el historial, en gris, pero no promedian; tampoco promedia un renglón marcado en rojo en la ODC (no llegó). A un producto nuevo que solo viene en una orden en camino se le propone el costo de esa compra. Toca cualquier renglón para ver su historial.</p>
 <p><b>Historial de precios:</b> al abrir un renglón se ve cada compra de ese SKU con su costo en dólares; la flecha dice cuánto subió o bajó contra la compra anterior. La tarjeta <b>El precio de compra cambió</b> junta los que se movieron 15% o más entre órdenes, para revisar si fue aumento del proveedor o un error en la ODC.</p>
 <p><b>Costo nuevo:</b> viene sugerido con el promedio. Puedes cambiarlo aquí mismo; se guarda en este navegador. Con <b>Descargar mis cambios</b> sale la lista para aplicarla en Shopify.</p>
 </div>
@@ -256,7 +290,7 @@ function norm(s){return String(s||'').toLowerCase().normalize('NFD').replace(/[�
 function base(){var ina=$('ina').checked,cs=$('cst').checked,pv=$('pv').value,q=norm($('q').value.trim());
  return D.filter(function(r){if(!ina&&!r.st)return false;if(cs&&r.q<=0)return false;if(pv&&r.pr!==pv)return false;
   if(q&&norm(r.p+' '+r.v+' '+r.k).indexOf(q)<0)return false;return true})}
-function sug(r){return r.pm!=null?r.pm:null}
+function sug(r){return r.pm!=null?r.pm:(r.pe!=null?r.pe:null)}
 function nuevo(r){return (r.k&&ed[r.k]!=null)?ed[r.k]:sug(r)}
 function cards(B){$('cards').innerHTML=GR.map(function(g){var n=B.filter(g[3]).length;
  return '<button class="cd '+g[2]+(st.g===g[0]?' on':'')+'" data-g="'+g[0]+'"><span>'+g[1]+'</span><b>'+n.toLocaleString('es-MX')+'</b></button>'}).join('')}
@@ -269,7 +303,8 @@ function fila(r,i){var e=EST[r.e],dif=(r.cs!=null&&r.pm!=null)?r.cs-r.pm:null,nv
  '<td class="n">'+(r.k?'<input class="nv'+(isEd?' ed':'')+'" inputmode="decimal" data-k="'+esc(r.k)+'" value="'+(nv!=null?nv.toFixed(2):'')+'" placeholder="—">':'')+'</td></tr>';
  if(st.open[i]){h+='<tr class="d"><td colspan="10">'+(r.h.length?'<table class="ht"><tr><th>Orden de compra</th><th>Fecha</th><th class="n">Piezas</th><th class="n">Costo US</th><th class="n">Costo por pieza MXN</th><th></th></tr>'+
   r.h.map(function(x,j){var a=j?r.h[j-1][4]:0,d=(a>0&&x[4]>0)?(x[4]/a-1):0,fl=Math.abs(d)>=0.005?' <span class="'+(d>0?'up':'dn')+'">'+(d>0?'▲ +':'▼ ')+(d*100).toFixed(0)+'%</span>':'';
-   return '<tr'+(x[5]===1?'':' class="cam"')+'><td>'+esc(x[0])+'</td><td>'+x[1].split('-').reverse().join('/')+'</td><td class="n">'+x[2]+'</td><td class="n">$'+x[4].toFixed(2)+fl+'</td><td class="n">'+mx(x[3])+'</td><td>'+(x[5]===1?'':x[5]===2?'no llegó (en rojo en la ODC), no promedia':'en camino · aduana estimada, no promedia')+'</td></tr>'}).join('')+
+   return '<tr'+(x[5]===1?'':' class="cam"')+'><td>'+esc(x[0])+'</td><td>'+x[1].split('-').reverse().join('/')+'</td><td class="n">'+x[2]+'</td><td class="n">$'+x[4].toFixed(2)+fl+'</td><td class="n">'+mx(x[3])+'</td><td>'+(x[5]===1?'':x[5]===2?'no llegó (en rojo en la ODC), no promedia':'en camino · aduana estimada, no promedia')+(x[6]?' · la ODC no trae SKU: cruzada por nombre':'')+'</td></tr>'}).join('')+
+  (r.pm==null&&r.pe!=null?'<tr><td colspan="4"><b>Costo de su compra en camino</b> (aduana estimada; se propone mientras llega)</td><td class="n"><b>'+mx(r.pe)+'</b></td><td></td></tr>':'')+
   (r.pm!=null?'<tr><td colspan="4"><b>Promedio pesado por piezas</b> ('+r.n+' compra'+(r.n===1?'':'s')+' ya completa'+(r.n===1?'':'s')+')</td><td class="n"><b>'+mx(r.pm)+'</b></td><td></td></tr>':'')+'</table>'
   :'<span class="muted">Este SKU no aparece en ninguna orden de compra de la tabla de precios, así que no hay de dónde sacarle costo.</span>')+'</td></tr>'}
  return h}

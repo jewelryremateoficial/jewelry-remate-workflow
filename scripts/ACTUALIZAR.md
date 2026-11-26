@@ -118,3 +118,10 @@ Shopify con su promedio y si lo tiene o no), Historial de compras (un renglon po
 Para cambiar en Shopify (trae el ID de inventario para aplicar el costo), Sin promedio (por que no
 se puede promediar) y Compras sin asignar (renglones de la tabla de precios sin SKU, o con un SKU
 que ya no existe en Shopify). No se cambia ningun costo en Shopify sin el visto bueno de Reyna.
+
+Las cuatro listas que pidio Reyna (hojas 1 a 4): ya costeados con el promedio / falta actualizar /
+sin costo promedio / productos nuevos de las compras nuevas (en camino o de los ultimos 45 dias),
+a los que se les pone el costo aunque sea de una sola compra. Un producto nuevo que la ODC trae
+sin SKU se cuelga por NOMBRE solo si coincide exacto con un producto de Shopify de una sola
+variante. La hoja "Cambio masivo" (y `.scratch/cambio_masivo.json`) es lo que se aplicaria con
+`inventoryItemUpdate`; no entran los que ya traen costo y solo vienen en una orden en camino.
