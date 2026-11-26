@@ -1,0 +1,66 @@
+{
+ "fecha": "2026-11-26",
+ "regla": "costo de la variante hermana (Reyna, 26 nov 2026); antes estaban vacios",
+ "aplicados": [
+  {
+   "prod": "BOLSO CC VANITY WHITE",
+   "var": "OUTLET",
+   "costo": 1372.14,
+   "hermano": "High Quality"
+  },
+  {
+   "prod": "CARTERA C FLAP TRIOMPHIE",
+   "var": "OUTLET",
+   "costo": 558.67,
+   "hermano": "original"
+  },
+  {
+   "prod": "ANILLO MSS NOA CLASSIC",
+   "var": "7 OUTLET",
+   "costo": 141.61,
+   "hermano": "7"
+  },
+  {
+   "prod": "COLLAR DOBLE PLACA CORAZÓN TURQUESA-PLATA",
+   "var": "Brass OUTLET 39.5cm",
+   "costo": 105.52,
+   "hermano": "Stainless Steel"
+  },
+  {
+   "prod": "TRAJE DE BAÑO C",
+   "var": "S",
+   "costo": 830.4,
+   "hermano": "L"
+  },
+  {
+   "prod": "UGG FUNKARRA BROWN",
+   "var": "25",
+   "costo": 1438.41,
+   "hermano": "23CM y 24CM"
+  },
+  {
+   "prod": "RELOJ RX OYSTER PERPETUAL BLACK",
+   "var": "RELOJ SIN CAJA 22cm",
+   "costo": 1034.03,
+   "hermano": "RELOJ SIN CAJA"
+  },
+  {
+   "prod": "RELOJ SANTOS SILVER WOMEN",
+   "var": "23mm / Sin caja",
+   "costo": 1666.83,
+   "hermano": "25mm / Sin caja"
+  },
+  {
+   "prod": "RELOJ SANTOS SILVER MEN",
+   "var": "33mm / Sin caja",
+   "costo": 1666.83,
+   "hermano": "WOMEN 25mm / Sin caja"
+  },
+  {
+   "prod": "RELOJ SANTOS SILVER MEN",
+   "var": "36mm / Con caja",
+   "costo": 1911.41,
+   "hermano": "WOMEN con caja"
+  }
+ ]
+}
