@@ -125,3 +125,11 @@ a los que se les pone el costo aunque sea de una sola compra. Un producto nuevo 
 sin SKU se cuelga por NOMBRE solo si coincide exacto con un producto de Shopify de una sola
 variante. La hoja "Cambio masivo" (y `.scratch/cambio_masivo.json`) es lo que se aplicaria con
 `inventoryItemUpdate`; no entran los que ya traen costo y solo vienen en una orden en camino.
+
+### Cambio masivo del 26 nov 2026
+
+Se aplicaron 455 costos con `inventoryItemUpdate` (40 por llamada, con alias) y se comprobo
+volviendo a bajar el catalogo (`.scratch/cat26` antes, `.scratch/cat26b` despues).
+`python3 scripts/analisis_cambio_costos.py` deja `informes/ANALISIS_CAMBIO_MASIVO_COSTOS_<fecha>.xlsx`
+y el registro `datos/cambio_masivo_costos_26nov2026.json` (costo antes, nuevo y motivo de cada uno).
+Las variantes sin compra propia toman el costo de su hermana: `datos/costos_por_hermano_26nov2026.json`.
