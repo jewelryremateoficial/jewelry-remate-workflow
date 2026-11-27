@@ -9500,8 +9500,8 @@
   "aduana_completa": true
  },
  "ZOEY231026": {
-  "costo": 13529.0,
-  "shipping": 1849.0,
+  "costo": 12557.0,
+  "shipping": 2193.5,
   "sc": 0,
   "cajas": 5,
   "lineas": [
@@ -9511,14 +9511,6 @@
     "var": "6",
     "cant": 2,
     "cu": 9.0,
-    "pant": null
-   },
-   {
-    "sku": "28214351018381",
-    "prod": "ARETES T PLATINUM",
-    "var": "0.5cm",
-    "cant": 5,
-    "cu": 7.0,
     "pant": null
    },
    {
@@ -9590,14 +9582,6 @@
     "prod": "BOLSO CD BOW SILVER",
     "var": "HIGH QUALITY",
     "cant": 5,
-    "cu": 65.0,
-    "pant": null
-   },
-   {
-    "sku": "29953901152237",
-    "prod": "BOLSO CD CRUNCHY MILLY",
-    "var": "",
-    "cant": 4,
     "cu": 65.0,
     "pant": null
    },
@@ -9895,14 +9879,6 @@
     "var": "20cm de alto x 25cm de largo x 8cm de ancho",
     "cant": 2,
     "cu": 48.0,
-    "pant": null
-   },
-   {
-    "sku": "28214353190509",
-    "prod": "BOLSO V GARAVANI TOTE BLACK",
-    "var": "25cm de largo x 27cm de alto x 11cm de ancho",
-    "cant": 2,
-    "cu": 73.0,
     "pant": null
    },
    {
@@ -10218,16 +10194,8 @@
     "pant": null
    },
    {
-    "sku": "24780442614093",
-    "prod": "BOLSO CC MINITASKE",
-    "var": "",
-    "cant": 2,
-    "cu": 65.0,
-    "pant": null
-   },
-   {
     "sku": "",
-    "prod": "PRODUCTO NUEVO",
+    "prod": "COLLAR T OLIVE",
     "var": "",
     "cant": 2,
     "cu": 8.0,
@@ -10235,7 +10203,7 @@
    },
    {
     "sku": "",
-    "prod": "PRODUCTO NUEVO",
+    "prod": "ARRACADAS T SIXTEEN STONE SILVER",
     "var": "",
     "cant": 3,
     "cu": 9.0,
@@ -10243,7 +10211,7 @@
    },
    {
     "sku": "",
-    "prod": "PRODUCTO NUEVO",
+    "prod": "PULSERA T RETURN GOLD",
     "var": "",
     "cant": 3,
     "cu": 9.0,
@@ -10251,7 +10219,7 @@
    },
    {
     "sku": "",
-    "prod": "PRODUCTO NUEVO",
+    "prod": "COLLAR CD MY DIOR SILVER",
     "var": "",
     "cant": 2,
     "cu": 9.0,
@@ -10259,7 +10227,7 @@
    },
    {
     "sku": "",
-    "prod": "PRODUCTO NUEVO",
+    "prod": "COLLAR CD MY DIOR GOLD",
     "var": "",
     "cant": 2,
     "cu": 9.0,
@@ -10267,7 +10235,7 @@
    },
    {
     "sku": "",
-    "prod": "PRODUCTO NUEVO",
+    "prod": "COLLAR L VOLT SILVER",
     "var": "",
     "cant": 3,
     "cu": 6.0,
@@ -10364,14 +10332,6 @@
    {
     "sku": "",
     "prod": "PRODUCTO NUEVO",
-    "var": "M",
-    "cant": 1,
-    "cu": 55.0,
-    "pant": null
-   },
-   {
-    "sku": "",
-    "prod": "PRODUCTO NUEVO",
     "var": "S",
     "cant": 3,
     "cu": 19.0,
@@ -10383,14 +10343,6 @@
     "var": "M",
     "cant": 3,
     "cu": 19.0,
-    "pant": null
-   },
-   {
-    "sku": "",
-    "prod": "PRODUCTO NUEVO",
-    "var": "M",
-    "cant": 1,
-    "cu": 58.0,
     "pant": null
    },
    {
@@ -10431,14 +10383,6 @@
     "var": "L",
     "cant": 1,
     "cu": 79.0,
-    "pant": null
-   },
-   {
-    "sku": "",
-    "prod": "PRODUCTO NUEVO",
-    "var": "L",
-    "cant": 1,
-    "cu": 45.0,
     "pant": null
    },
    {
@@ -10558,14 +10502,6 @@
     "prod": "PRODUCTO NUEVO",
     "var": "",
     "cant": 2,
-    "cu": 12.0,
-    "pant": null
-   },
-   {
-    "sku": "",
-    "prod": "PRODUCTO NUEVO",
-    "var": "",
-    "cant": 2,
     "cu": 18.0,
     "pant": null
    },
@@ -10623,14 +10559,6 @@
     "var": "M",
     "cant": 2,
     "cu": 16.0,
-    "pant": null
-   },
-   {
-    "sku": "",
-    "prod": "PRODUCTO NUEVO",
-    "var": "M",
-    "cant": 1,
-    "cu": 43.0,
     "pant": null
    },
    {
@@ -10663,30 +10591,6 @@
     "var": "M",
     "cant": 1,
     "cu": 53.0,
-    "pant": null
-   },
-   {
-    "sku": "",
-    "prod": "PRODUCTO NUEVO",
-    "var": "M",
-    "cant": 1,
-    "cu": 75.0,
-    "pant": null
-   },
-   {
-    "sku": "",
-    "prod": "PRODUCTO NUEVO",
-    "var": "M",
-    "cant": 1,
-    "cu": 38.0,
-    "pant": null
-   },
-   {
-    "sku": "",
-    "prod": "PRODUCTO NUEVO",
-    "var": "M",
-    "cant": 1,
-    "cu": 63.0,
     "pant": null
    },
    {
