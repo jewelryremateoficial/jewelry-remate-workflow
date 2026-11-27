@@ -93,7 +93,7 @@ def clasifica(r):
 
 def hist_txt(r):
     return ' | '.join('%s: %d pz a $%.2f%s%s' % (
-        x[0], x[2], x[3], '' if x[5] == 1 else (' (no llegó)' if x[5] == 2 else ' (en camino)'),
+        x[0], x[2], x[3], (' (ya llegó, aduana estimada)' if x[7] else '') if x[5] == 1 else (' (no llegó)' if x[5] == 2 else ' (en camino)'),
         ' (cruzada por nombre)' if x[6] else '') for x in r['h'])
 
 def hoja(wb, titulo, cab, anchos, filas, fmt=None, color_col=None, wrap=()):
@@ -190,7 +190,7 @@ for r in F:
     for x in r['h']:
         var = (x[4] / ant - 1) if (ant and x[4] > 0) else None
         historial.append(([r['pr'], r['p'], r['v'], r['k'], x[0], datetime.date.fromisoformat(x[1]), x[2], x[4], x[3],
-                           'Sí' if (x[5] == 1 and x[3] > 0) else ('No · sigue en camino (aduana estimada)' if x[5] == 0 else
+                           ('Sí · ya llegó (aduana estimada)' if x[7] else 'Sí') if (x[5] == 1 and x[3] > 0) else ('No · sigue en camino (aduana estimada)' if x[5] == 0 else
                                                                   ('No · no llegó' if x[5] == 2 else 'No · viene a $0')),
                            var, 'Por nombre' if x[6] else None], None))
         if x[4] > 0:
@@ -271,7 +271,7 @@ titulo(['Cómo se sacó cada número'])
 for t in [
     'Costo de cada compra: el mismo de la tabla de precios. Producto + su parte del envío + comisión de Alibaba, a tipo de cambio 20, más su parte del Shop and Cross, por pieza.',
     'Costo promedio: todas las compras de ese SKU, pesado por piezas (una compra de 20 piezas pesa el doble que una de 10). Con una sola compra, el promedio es el costo de esa compra.',
-    'Promedian las órdenes que ya llegaron completas. Las que siguen en camino (%s) traen la aduana estimada: salen en el historial, pero no entran al promedio de un SKU que ya tiene compras completas.' % ', '.join(D['en_camino']),
+    'Promedia cada compra que YA LLEGÓ: en cuanto un producto entra (verde en la ODC y subido a Shopify) se promedia, aunque su orden no haya llegado completa. Mientras la orden no cierre (%s), ese renglón lleva la aduana estimada. Lo que sigue en camino sale en el historial, pero no promedia.' % ', '.join(D['en_camino']),
     'Lista 4, productos nuevos: SKU cuyas únicas compras están en las compras nuevas (%s). Se les pone el costo de esa compra aunque sea una sola; si la orden sigue en camino, lleva la aduana estimada y hay que afinarlo cuando llegue.' % ', '.join(sorted(NUEVAS)),
     'Producto nuevo que la ODC trae sin SKU: se cruzó por nombre solo cuando el nombre del renglón es idéntico al de un producto de Shopify con una sola variante (o con una variante que se llama igual). Va marcado "Por nombre".',
     'No promedian los renglones en rojo de la ODC (no llegaron) ni los que vienen a $0.',

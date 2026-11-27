@@ -106,9 +106,12 @@ Necesita `.scratch/costos_shopify.json` (por variante: sku, costo = inventoryIte
 producto, variante, proveedor, estatus, stock; se baja con la misma paginacion de productos
 agregando `inventoryItem{ id unitCost{amount} }`). Se corre despues de `build_precios.py`.
 
-Reglas del promedio: pesado por piezas; solo ordenes ya completas (las que siguen en camino
-traen aduana estimada); no promedian los renglones en ROJO de la ODC (`datos/no_llegaron.json`)
-ni los que vienen a $0.
+Reglas del promedio (Reyna, 27 nov 2026: "cada producto que entra tienes que promediar el costo
+por articulo"): pesado por piezas; entra CADA RENGLON QUE YA LLEGO, aunque su orden siga en camino
+(`arrived` en `transit_base.json` = verde en la ODC y subido a Shopify); mientras la orden no
+cierre lleva la aduana estimada. No promedian lo que sigue en camino, los renglones en ROJO de la
+ODC (`datos/no_llegaron.json`) ni los que vienen a $0. Cada vez que se actualiza una ODC hay que
+volver a correr esto y aplicar en Shopify lo que salga en la lista 2.
 
 ### El listado en Excel — `scripts/listado_costos.py` (26 nov 2026)
 

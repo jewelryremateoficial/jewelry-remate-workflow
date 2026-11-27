@@ -1,0 +1,435 @@
+{
+ "fecha": "2026-11-27",
+ "regla": "cada renglon que ya llego entra al promedio aunque su orden siga en camino",
+ "cambios": [
+  {
+   "prod": "ANILLO P STARS",
+   "var": "6",
+   "sku": "43728112856684",
+   "antes": 45.66,
+   "nuevo": 42.22,
+   "por_orden": [
+    "CYNTHIA180926"
+   ],
+   "compras": 2
+  },
+  {
+   "prod": "ANILLO P STARS",
+   "var": "7",
+   "sku": "43071835930764",
+   "antes": 45.66,
+   "nuevo": 42.22,
+   "por_orden": [
+    "CYNTHIA180926"
+   ],
+   "compras": 2
+  },
+  {
+   "prod": "ARETES CC ROSE GOLD",
+   "var": "HIGH QUALITY",
+   "sku": "63ebd72976d60",
+   "antes": 52.83,
+   "nuevo": 50.75,
+   "por_orden": [
+    "CYNTHIA180926"
+   ],
+   "compras": 5
+  },
+  {
+   "prod": "ARETES LOVE ROSE GOLD",
+   "var": "",
+   "sku": "665bb51ee66d3",
+   "antes": 67.49,
+   "nuevo": 64.59,
+   "por_orden": [
+    "CYNTHIA180926"
+   ],
+   "compras": 2
+  },
+  {
+   "prod": "ARETES LOVE SILVER CON ZIRCONIA",
+   "var": "",
+   "sku": "6617867765c65",
+   "antes": 67.73,
+   "nuevo": 64.01,
+   "por_orden": [
+    "CYNTHIA180926"
+   ],
+   "compras": 2
+  },
+  {
+   "prod": "ARETES T-SMILE GOLD",
+   "var": "",
+   "sku": "63e0bd204f826",
+   "antes": 100.86,
+   "nuevo": 97.25,
+   "por_orden": [
+    "CYNTHIA180926"
+   ],
+   "compras": 6
+  },
+  {
+   "prod": "ARETES T-SMILE SILVER",
+   "var": "1cm",
+   "sku": "63e0bd216689b-2",
+   "antes": 100.89,
+   "nuevo": 93.5,
+   "por_orden": [
+    "CYNTHIA180926"
+   ],
+   "compras": 2
+  },
+  {
+   "prod": "BOLSO C AVA TRIOMPHE BLACK",
+   "var": "22cm de largo x 12cm de alto x 6cm de ancho",
+   "sku": "6701d27b47f9e",
+   "antes": 1243.99,
+   "nuevo": 1155.14,
+   "por_orden": [
+    "CYNTHIA180926"
+   ],
+   "compras": 2
+  },
+  {
+   "prod": "BOLSO GC SHOULDER SUPREME",
+   "var": "",
+   "sku": "14401522499341",
+   "antes": 1325.12,
+   "nuevo": 1219.95,
+   "por_orden": [
+    "CYNTHIA180926"
+   ],
+   "compras": 2
+  },
+  {
+   "prod": "BOLSO H BIRKIN 30 GRIS TOURTERELLE",
+   "var": "20.5cm de alto x 25cm de largo x 13cm ancho",
+   "sku": "6701d26e04890",
+   "antes": 1715.02,
+   "nuevo": 1659.53,
+   "por_orden": [
+    "CYNTHIA180926"
+   ],
+   "compras": 4
+  },
+  {
+   "prod": "BOLSO MM TOTE ARCADIE DARK BROWN",
+   "var": "",
+   "sku": "71092951161133",
+   "antes": 1447.3,
+   "nuevo": 1401.64,
+   "por_orden": [
+    "CYNTHIA180926"
+   ],
+   "compras": 3
+  },
+  {
+   "prod": "BROCHE CD GOLD CON PERLA",
+   "var": "2.5cmx4cm",
+   "sku": "64e78e722fe81",
+   "antes": 226.66,
+   "nuevo": 215.89,
+   "por_orden": [
+    "CYNTHIA180926"
+   ],
+   "compras": 2
+  },
+  {
+   "prod": "COLLAR ESLABONES SILVER",
+   "var": "HIGH QUALITY 46cm",
+   "sku": "668eee3921529",
+   "antes": 365.71,
+   "nuevo": 351.68,
+   "por_orden": [
+    "CYNTHIA180926"
+   ],
+   "compras": 4
+  },
+  {
+   "prod": "COLLAR T CIRCULAR T1 GOLD",
+   "var": "HIGH QUALITY",
+   "sku": "38332091248941",
+   "antes": 216.97,
+   "nuevo": 281.12,
+   "por_orden": [
+    "CYNTHIA180926"
+   ],
+   "compras": 1
+  },
+  {
+   "prod": "LENTES DE SOL MM BROWN",
+   "var": "",
+   "sku": "11915813184811",
+   "antes": 778.87,
+   "nuevo": 734.88,
+   "por_orden": [
+    "CYNTHIA180926"
+   ],
+   "compras": 2
+  },
+  {
+   "prod": "PULSERA ESLABONES SILVER",
+   "var": "High Quality 20.5cm",
+   "sku": "668eee4ea136d",
+   "antes": 410.73,
+   "nuevo": 398.0,
+   "por_orden": [
+    "CYNTHIA180926"
+   ],
+   "compras": 4
+  },
+  {
+   "prod": "PULSERA LOCK SILVER",
+   "var": "17.5cm",
+   "sku": "43047212384396",
+   "antes": 418.72,
+   "nuevo": 399.86,
+   "por_orden": [
+    "CYNTHIA180926"
+   ],
+   "compras": 3
+  },
+  {
+   "prod": "PULSERA ONE T CON ZIRCONIA GOLD",
+   "var": "16cm",
+   "sku": "64e78e6aeff59",
+   "antes": 291.32,
+   "nuevo": 352.59,
+   "por_orden": [
+    "CYNTHIA180926"
+   ],
+   "compras": 1
+  },
+  {
+   "prod": "PULSERA P DIAMOND BLUE",
+   "var": "16cm de largo con 3cm de extensión",
+   "sku": "679aa28b5f6b1",
+   "antes": 158.57,
+   "nuevo": 153.36,
+   "por_orden": [
+    "CYNTHIA180926"
+   ],
+   "compras": 3
+  },
+  {
+   "prod": "PULSERA T PLATA",
+   "var": "16 cm",
+   "sku": "668eeccb35ffc",
+   "antes": 251.76,
+   "nuevo": 236.49,
+   "por_orden": [
+    "CYNTHIA180926"
+   ],
+   "compras": 4
+  },
+  {
+   "prod": "SOMBRERO MM BEACH RAFFIA BROWN",
+   "var": "",
+   "sku": "33644561498925",
+   "antes": 417.81,
+   "nuevo": 403.72,
+   "por_orden": [
+    "CYNTHIA180926"
+   ],
+   "compras": 4
+  },
+  {
+   "prod": "ANILLO CLASH ROSEGOLD",
+   "var": "11",
+   "sku": "66176e62e891d",
+   "antes": 200.0,
+   "nuevo": 212.18,
+   "por_orden": [
+    "HAIFENG121026"
+   ],
+   "compras": 1
+  },
+  {
+   "prod": "ANILLO KNOT CON ZIRCONIAS T GOLD",
+   "var": "7",
+   "sku": "67201534130445",
+   "antes": 133.9,
+   "nuevo": 42.44,
+   "por_orden": [
+    "HAIFENG121026"
+   ],
+   "compras": 1
+  },
+  {
+   "prod": "ANILLO LOVE CON ZIRCONIA ROSE GOLD",
+   "var": "8",
+   "sku": "82224434324781",
+   "antes": 36.0,
+   "nuevo": 38.19,
+   "por_orden": [
+    "HAIFENG121026"
+   ],
+   "compras": 1
+  },
+  {
+   "prod": "ANILLO T ENTRELAZDOS SILVER",
+   "var": "8",
+   "sku": "86347033175533",
+   "antes": 63.09,
+   "nuevo": 88.78,
+   "por_orden": [
+    "HAIFENG121026"
+   ],
+   "compras": 2
+  },
+  {
+   "prod": "ANILLO T1 T GOLD",
+   "var": "6",
+   "sku": "67201532874509",
+   "antes": 110.0,
+   "nuevo": 116.7,
+   "por_orden": [
+    "HAIFENG121026"
+   ],
+   "compras": 1
+  },
+  {
+   "prod": "ARETES CLAVO SILVER ZIRCONIAS",
+   "var": "",
+   "sku": "86347031066381",
+   "antes": 126.32,
+   "nuevo": 119.58,
+   "por_orden": [
+    "HAIFENG121026"
+   ],
+   "compras": 3
+  },
+  {
+   "prod": "ARETES D’AMOUR XS GOLD C",
+   "var": "",
+   "sku": "64085721001581",
+   "antes": 82.77,
+   "nuevo": 89.56,
+   "por_orden": [
+    "HAIFENG121026"
+   ],
+   "compras": 5
+  },
+  {
+   "prod": "BRAZALETE LOVE GOLD",
+   "var": "16CM",
+   "sku": "22064321023405",
+   "antes": 77.4,
+   "nuevo": 74.86,
+   "por_orden": [
+    "HAIFENG121026"
+   ],
+   "compras": 4
+  },
+  {
+   "prod": "BRAZALETE T BONE GOLD",
+   "var": "",
+   "sku": "40154172024365",
+   "antes": 735.51,
+   "nuevo": 687.42,
+   "por_orden": [
+    "HAIFENG121026"
+   ],
+   "compras": 3
+  },
+  {
+   "prod": "COLLAR BV SILVER",
+   "var": "44cm de largo con extensión de 10.5cm",
+   "sku": "643ec10bc63f5",
+   "antes": 105.07,
+   "nuevo": 94.86,
+   "por_orden": [
+    "HAIFENG121026"
+   ],
+   "compras": 2
+  },
+  {
+   "prod": "COLLAR SERPENTI CON ZIRCONIA",
+   "var": "COPPER",
+   "sku": "66178423967c9",
+   "antes": 672.47,
+   "nuevo": 573.49,
+   "por_orden": [
+    "HAIFENG121026"
+   ],
+   "compras": 3
+  },
+  {
+   "prod": "COLLAR TREBOL SILVER BLACK",
+   "var": "45cm",
+   "sku": "3886385575564",
+   "antes": 251.58,
+   "nuevo": 84.87,
+   "por_orden": [
+    "HAIFENG121026"
+   ],
+   "compras": 1
+  },
+  {
+   "prod": "PULSERA LOVE  ROSEGOLD CON ZIRCONIA",
+   "var": "21cm",
+   "sku": "63e0c53dca176",
+   "antes": 170.0,
+   "nuevo": 95.48,
+   "por_orden": [
+    "HAIFENG121026"
+   ],
+   "compras": 1
+  },
+  {
+   "prod": "PULSERA LOVE SILVER CON ZIRCONIAS",
+   "var": "18cm",
+   "sku": "63e0c53eb6606",
+   "antes": 103.0,
+   "nuevo": 95.48,
+   "por_orden": [
+    "HAIFENG121026"
+   ],
+   "compras": 1
+  },
+  {
+   "prod": "PULSERA VF TREBOL GOLD BLUE",
+   "var": "19cm",
+   "sku": "28619774052685",
+   "antes": 145.89,
+   "nuevo": 156.08,
+   "por_orden": [
+    "HAIFENG121026"
+   ],
+   "compras": 2
+  },
+  {
+   "prod": "BOLSO CC 19 WALLET CHAIN",
+   "var": "HIGH QUALITY",
+   "sku": "18307642469197",
+   "antes": 1451.11,
+   "nuevo": 1400.92,
+   "por_orden": [
+    "ZOEY231026"
+   ],
+   "compras": 2
+  },
+  {
+   "prod": "BOLSO YSL CLASSIC LOGO SILVER",
+   "var": "HIGH QUALITY",
+   "sku": "17926391234957",
+   "antes": 1292.8,
+   "nuevo": 1412.02,
+   "por_orden": [
+    "ZOEY231026"
+   ],
+   "compras": 2
+  },
+  {
+   "prod": "BOLSO YSL ICARE NAPA BURDEOS",
+   "var": "",
+   "sku": "29953902560653",
+   "antes": 1411.48,
+   "nuevo": 1455.45,
+   "por_orden": [
+    "ZOEY231026"
+   ],
+   "compras": 4
+  }
+ ]
+}
