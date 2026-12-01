@@ -35,7 +35,11 @@ MES = re.compile(r'^(%s)\s*(\d{4}),' % MESES)
 NM = {m: i + 1 for i, m in enumerate(MESES.split('|'))}
 # como se capturan en las hojas -> como se llaman en la tabla de precios
 REN = {'RITA': 'RITA300926', 'HAIFENG120827': 'HAIFENG120826',
-       'HAIFENG MAYOREO': 'HAIFENG290926 MAYOREO', 'HAIFENG271026 EXPRESS': 'HAIFENG271026'}
+       'HAIFENG MAYOREO': 'HAIFENG290926 MAYOREO', 'HAIFENG271026 EXPRESS': 'HAIFENG271026',
+       # 26 nov 2026: pagos capturados solo como "CYNTHIA" (2,000 USD PayPal + 1,000 USD Flylink);
+       # son de la CYNTHIA131126, cuya ODC suma 2,946.58 USD. Confirmar con Reyna.
+       'CYNTHIA': 'CYNTHIA131126'}
+MEDIOS = {'FLYLINK', 'PAYPAL', 'ALIBABA', 'WISE', 'TRANSFERENCIA'}
 
 
 def hoja(s, n):
@@ -46,7 +50,8 @@ def hoja(s, n):
 
 
 def shop_and_cross(s):
-    MON = re.compile(r'\$?\d{1,3}(?:,\d{3})*\.\d{2}')
+    # tambien un entero suelto entre comas ("1030"): a veces capturan el envio nacional sin formato
+    MON = re.compile(r'\$?\d{1,3}(?:,\d{3})*\.\d{2}|(?<=,)\d{2,5}(?=,)')
     num = lambda x: float(x.replace('$', '').replace(',', ''))
     tot = collections.defaultdict(float); guias = collections.defaultdict(set); malas = []
     for ln in hoja(s, 'SHOP AND CROSS 2026').split('\n'):
@@ -84,7 +89,7 @@ def pagado(s):
             x = x[::-1].replace(',', '.', 1)[::-1]
         return float(x.replace(',', ''))
     acc = collections.defaultdict(lambda: {'usd': 0.0, 'mxn': 0.0, 'pagos': 0, 'm': set()})
-    malas = []; sinpagar = set()
+    malas = []; sinpagar = set(); ultima = None
     for ln in hoja(s, 'INVERSION PROVEEDORES').split('\n'):
         m = MES.match(ln)
         if not m:
@@ -92,7 +97,12 @@ def pagado(s):
         orden = ln.split(',')[1].strip()
         if not orden:
             continue
+        # renglon de pago con la celda de ORDEN vacia (celdas combinadas): la primera columna que
+        # queda es el medio de pago; pertenece a la orden del renglon de arriba
+        if orden in MEDIOS and ultima:
+            orden = ultima
         orden = REN.get(orden, orden)
+        ultima = orden
         T = MONTO.findall(ln)
         if len(T) < 6:
             sinpagar.add(orden); continue

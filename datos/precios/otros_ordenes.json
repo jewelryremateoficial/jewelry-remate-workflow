@@ -37174,7 +37174,15 @@
     "sku": "33644561954829",
     "prod": "BOLSO MM DENIM BLUE",
     "var": "",
-    "cant": 2,
+    "cant": 1,
+    "cu": 65.0,
+    "pant": null
+   },
+   {
+    "sku": "61695482375727",
+    "prod": "BOLSO MM DENIM BLUE",
+    "var": "BIG",
+    "cant": 1,
     "cu": 65.0,
     "pant": null
    },
@@ -37739,7 +37747,7 @@
     "pant": null
    },
    {
-    "sku": "",
+    "sku": "39699331842305",
     "prod": "CARTERA L LISA MONOGRAM",
     "var": "",
     "cant": 3,
@@ -37747,7 +37755,7 @@
     "pant": null
    },
    {
-    "sku": "",
+    "sku": "28454333604677",
     "prod": "TARJETERO L CARTES",
     "var": "",
     "cant": 3,
@@ -37763,7 +37771,7 @@
     "pant": null
    },
    {
-    "sku": "",
+    "sku": "68615567896842",
     "prod": "BOLSO L SLIM TRUNK",
     "var": "",
     "cant": 3,
@@ -37771,7 +37779,7 @@
     "pant": null
    },
    {
-    "sku": "",
+    "sku": "69788652763087",
     "prod": "CARTERA L G77",
     "var": "",
     "cant": 3,
@@ -37779,7 +37787,7 @@
     "pant": null
    },
    {
-    "sku": "",
+    "sku": "11674447366951",
     "prod": "BOLSO L DE MANO VOYAGE",
     "var": "",
     "cant": 3,
@@ -37787,7 +37795,7 @@
     "pant": null
    },
    {
-    "sku": "",
+    "sku": "66738885448106",
     "prod": "TARJETERO CC CON CREMALLERA",
     "var": "",
     "cant": 3,
@@ -37811,7 +37819,7 @@
     "pant": null
    },
    {
-    "sku": "",
+    "sku": "85631310944612",
     "prod": "TARJETERO GC ESSENSE",
     "var": "",
     "cant": 3,
@@ -37819,7 +37827,7 @@
     "pant": null
    },
    {
-    "sku": "",
+    "sku": "38165469002220",
     "prod": "TARJETERO GC MEZCLILLA",
     "var": "",
     "cant": 3,
@@ -37827,7 +37835,7 @@
     "pant": null
    },
    {
-    "sku": "",
+    "sku": "54237559053177",
     "prod": "CARTERA GC JACKIE",
     "var": "",
     "cant": 3,
@@ -37843,15 +37851,15 @@
     "pant": null
    },
    {
-    "sku": "",
-    "prod": "CARETRA LW ANAGRAM",
+    "sku": "74193393263538",
+    "prod": "CARTERA LW ANAGRAM",
     "var": "",
     "cant": 3,
     "cu": 37.0,
     "pant": null
    },
    {
-    "sku": "",
+    "sku": "37477657868222",
     "prod": "CARETRA LW ANAGRAM BEIGE",
     "var": "",
     "cant": 3,
@@ -37859,7 +37867,7 @@
     "pant": null
    },
    {
-    "sku": "",
+    "sku": "96646942775555",
     "prod": "TARJETERO LW TERNERA",
     "var": "",
     "cant": 3,
@@ -37867,7 +37875,7 @@
     "pant": null
    },
    {
-    "sku": "",
+    "sku": "91058661183545",
     "prod": "MONEDERO MM MATELASSE BLACK",
     "var": "",
     "cant": 3,
@@ -37875,7 +37883,7 @@
     "pant": null
    },
    {
-    "sku": "",
+    "sku": "50360367785753",
     "prod": "BOLSO MM SPIRIT",
     "var": "",
     "cant": 3,
@@ -37939,7 +37947,7 @@
     "pant": null
    },
    {
-    "sku": "",
+    "sku": "69281938035523",
     "prod": "BLUSA PR TANK TOP WHITE",
     "var": "m",
     "cant": 3,
@@ -37947,7 +37955,7 @@
     "pant": null
    },
    {
-    "sku": "",
+    "sku": "13826091308013",
     "prod": "BLUSA PR TANK TOP BLACK",
     "var": "m",
     "cant": 2,
@@ -37955,7 +37963,7 @@
     "pant": null
    },
    {
-    "sku": "",
+    "sku": "46365100400078",
     "prod": "BLUSA PR TANK TOP SHORT BLACK",
     "var": "m",
     "cant": 2,
@@ -37963,7 +37971,7 @@
     "pant": null
    },
    {
-    "sku": "",
+    "sku": "29193102430287",
     "prod": "BLUSA PR TANK TOP SHORT WHITE",
     "var": "m",
     "cant": 2,
@@ -37971,7 +37979,7 @@
     "pant": null
    },
    {
-    "sku": "",
+    "sku": "18007042859711",
     "prod": "BLUSA TANK TOP YVES WHITE",
     "var": "m",
     "cant": 3,
@@ -37979,7 +37987,7 @@
     "pant": null
    },
    {
-    "sku": "",
+    "sku": "25728352462165",
     "prod": "BLUSA TANK TOP YVES BLACK",
     "var": "m",
     "cant": 3,
@@ -38011,7 +38019,7 @@
     "pant": null
    },
    {
-    "sku": "",
+    "sku": "42424108822045",
     "prod": "BOLSO G YELLOW",
     "var": "",
     "cant": 3,
@@ -39472,7 +39480,7 @@
  },
  "HAIFENG121026": {
   "proveedor": "HAIFENG",
-  "costo": 7376.1,
+  "costo": 7402.08,
   "shipping": 0.0,
   "sc": 0,
   "cajas": null,
@@ -41371,6 +41379,14 @@
     "var": "HIGH QUALITY",
     "cant": 2,
     "cu": 10.0,
+    "pant": null
+   },
+   {
+    "sku": "14679511089581",
+    "prod": "PULSERA H SILVER",
+    "var": "",
+    "cant": 2,
+    "cu": 12.99,
     "pant": null
    },
    {
@@ -45415,6 +45431,392 @@
     "var": "",
     "cant": 3,
     "cu": 20.0,
+    "pant": null
+   }
+  ]
+ },
+ "CYNTHIA131126": {
+  "proveedor": "CYNTHIA CAO",
+  "costo": 2946.58,
+  "shipping": 0.0,
+  "sc": 0,
+  "cajas": null,
+  "alibaba": 0.0,
+  "lineas": [
+   {
+    "sku": "43728071296588",
+    "prod": "ANILLO SERPENTI LISO GOLD",
+    "var": "AJUSTABLE",
+    "cant": 2,
+    "cu": 6.8,
+    "pant": null
+   },
+   {
+    "sku": "43728071182284",
+    "prod": "ANILLO SERPENTI LISO SILVER",
+    "var": "AJUSTABLE",
+    "cant": 2,
+    "cu": 6.8,
+    "pant": null
+   },
+   {
+    "sku": "665bb4e06b7c8",
+    "prod": "ARETES CC DORADO",
+    "var": "Regular",
+    "cant": 30,
+    "cu": 2.0,
+    "pant": null
+   },
+   {
+    "sku": "8275727247244",
+    "prod": "ARETES CD COLGANTES",
+    "var": "",
+    "cant": 2,
+    "cu": 8.8,
+    "pant": null
+   },
+   {
+    "sku": "665bb4e678423",
+    "prod": "ARETES CD GOLD",
+    "var": "STAINLESS STEEL",
+    "cant": 5,
+    "cu": 0.0,
+    "pant": null
+   },
+   {
+    "sku": "43047217758348",
+    "prod": "ARETES CORAZÓN GRABADO GOLD",
+    "var": "HIGH QUALITY",
+    "cant": 8,
+    "cu": 5.4,
+    "pant": null
+   },
+   {
+    "sku": "6acd73d808960",
+    "prod": "ARETES PR SILVER",
+    "var": "SMALL (2cm x 1.1cm)",
+    "cant": 5,
+    "cu": 0.0,
+    "pant": null
+   },
+   {
+    "sku": "34876761251373",
+    "prod": "ARETES T SQUARE SIXTEEN STONE",
+    "var": "Copper",
+    "cant": 4,
+    "cu": 7.0,
+    "pant": null
+   },
+   {
+    "sku": "63e0bd204f826",
+    "prod": "ARETES T-SMILE GOLD",
+    "var": "",
+    "cant": 3,
+    "cu": 3.3,
+    "pant": null
+   },
+   {
+    "sku": "641b376c85b37",
+    "prod": "ARETES T-SMILE ROSE GOLD CON ZIRCONIA",
+    "var": "",
+    "cant": 4,
+    "cu": 6.8,
+    "pant": null
+   },
+   {
+    "sku": "14401522038893",
+    "prod": "BOLSO GC TOTE BEATRIX BROWN",
+    "var": "HIGH QUALITY",
+    "cant": 6,
+    "cu": 53.0,
+    "pant": null
+   },
+   {
+    "sku": "34313011061229",
+    "prod": "BOLSO PR HANDBAG BROWN",
+    "var": "BIG",
+    "cant": 4,
+    "cu": 50.0,
+    "pant": null
+   },
+   {
+    "sku": "38493492975747",
+    "prod": "BRAZALETE LV INITIALES",
+    "var": "Stainless steel",
+    "cant": 2,
+    "cu": 0.0,
+    "pant": null
+   },
+   {
+    "sku": "14401522887469",
+    "prod": "CINTO GC WHITE",
+    "var": "HIGH QUALITY",
+    "cant": 4,
+    "cu": 8.0,
+    "pant": null
+   },
+   {
+    "sku": "21395876081765",
+    "prod": "COLLAR LV V GOLD",
+    "var": "43cm de largo con 6cm de extensión",
+    "cant": 4,
+    "cu": 0.0,
+    "pant": null
+   },
+   {
+    "sku": "60170081348973",
+    "prod": "COLLAR T COLGANTE ESLABON GOLD",
+    "var": "46cm de largo con 5.5cm de extensión",
+    "cant": 4,
+    "cu": 0.0,
+    "pant": null
+   },
+   {
+    "sku": "14401522754701",
+    "prod": "LENTES GC ALL BLACK",
+    "var": "",
+    "cant": 4,
+    "cu": 42.0,
+    "pant": null
+   },
+   {
+    "sku": "45854471076461",
+    "prod": "PANTALON LW MEZCLILLA",
+    "var": "S",
+    "cant": 2,
+    "cu": 0.0,
+    "pant": null
+   },
+   {
+    "sku": "82932047388428",
+    "prod": "PULSERA GC LOGO",
+    "var": "20cm",
+    "cant": 2,
+    "cu": 12.8,
+    "pant": null
+   },
+   {
+    "sku": "33644561748045",
+    "prod": "SOMBRERO MM DENIM BLUE",
+    "var": "",
+    "cant": 2,
+    "cu": 9.8,
+    "pant": null
+   },
+   {
+    "sku": "78755605790372",
+    "prod": "SUETER F CUELLO ALTO LOGOS",
+    "var": "M",
+    "cant": 2,
+    "cu": 0.0,
+    "pant": null
+   },
+   {
+    "sku": "77137551286061",
+    "prod": "TARJETERO CC CLASSIC",
+    "var": "",
+    "cant": 2,
+    "cu": 19.0,
+    "pant": null
+   },
+   {
+    "sku": "64e78e725d8db",
+    "prod": "ARETES CD CON PERLA GOLD DR",
+    "var": "",
+    "cant": 10,
+    "cu": 6.08,
+    "pant": null
+   },
+   {
+    "sku": "665bb4e678422",
+    "prod": "ARETES CD GOLD",
+    "var": "COPPER",
+    "cant": 4,
+    "cu": 7.0,
+    "pant": null
+   },
+   {
+    "sku": "38332091513773",
+    "prod": "ARETES LOGO CC GOLD CON ZIRCONIAS",
+    "var": "",
+    "cant": 12,
+    "cu": 3.78,
+    "pant": null
+   },
+   {
+    "sku": "63e0bd172995f-1",
+    "prod": "ARETES LV GOLD",
+    "var": "Regular",
+    "cant": 4,
+    "cu": 5.18,
+    "pant": null
+   },
+   {
+    "sku": "665bd4b01f958",
+    "prod": "ARETES PR SILVER",
+    "var": "BIG (3.5cm x 2.3cm)",
+    "cant": 5,
+    "cu": 6.8,
+    "pant": null
+   },
+   {
+    "sku": "42101481043501",
+    "prod": "BOLSA CC Nº25",
+    "var": "HIGH QUALITY",
+    "cant": 10,
+    "cu": 66.0,
+    "pant": null
+   },
+   {
+    "sku": "98269341115213",
+    "prod": "BOLSA CC Nº25 BURDEOS",
+    "var": "",
+    "cant": 3,
+    "cu": 66.0,
+    "pant": null
+   },
+   {
+    "sku": "13863311065325",
+    "prod": "BOLSO CD MESSENGER SADDLE BLACK",
+    "var": "",
+    "cant": 1,
+    "cu": 49.0,
+    "pant": null
+   },
+   {
+    "sku": "62809482933772",
+    "prod": "BOLSO CD MESSENGER SADDLE BLUE",
+    "var": "20cm de largo x 14cm de alto x 5cm de ancho",
+    "cant": 1,
+    "cu": 49.0,
+    "pant": null
+   },
+   {
+    "sku": "14401521907821",
+    "prod": "BOLSO GC SHOULDER BLACK",
+    "var": "",
+    "cant": 4,
+    "cu": 56.0,
+    "pant": null
+   },
+   {
+    "sku": "41889241578253",
+    "prod": "BRAZALETE CD ZIRCONIAS GOLD-BLACK",
+    "var": "High quality",
+    "cant": 2,
+    "cu": 10.8,
+    "pant": null
+   },
+   {
+    "sku": "41353991048077",
+    "prod": "CINTO C TRIOMPHE BLACK",
+    "var": "HIGH QUALITY",
+    "cant": 15,
+    "cu": 7.5,
+    "pant": null
+   },
+   {
+    "sku": "41353991156557",
+    "prod": "CINTO C TRIOMPHE BURDEOS",
+    "var": "HIGH QUALITY",
+    "cant": 14,
+    "cu": 7.5,
+    "pant": null
+   },
+   {
+    "sku": "43728071667212",
+    "prod": "CINTO H KELLY BLACK",
+    "var": "AJUSTABLE",
+    "cant": 5,
+    "cu": 5.8,
+    "pant": null
+   },
+   {
+    "sku": "60170081006029",
+    "prod": "COLLAR DE CUENTAS GOLD",
+    "var": "42cm de largo",
+    "cant": 2,
+    "cu": 0.0,
+    "pant": null
+   },
+   {
+    "sku": "34876761146797",
+    "prod": "COLLAR DE CUENTAS PINK T",
+    "var": "",
+    "cant": 2,
+    "cu": 9.8,
+    "pant": null
+   },
+   {
+    "sku": "664fc85ecbb14",
+    "prod": "LENTES C BROWN",
+    "var": "Regular",
+    "cant": 4,
+    "cu": 8.5,
+    "pant": null
+   },
+   {
+    "sku": "11915826071979",
+    "prod": "LENTES LV EVIDENCE",
+    "var": "HIGH QUALITY",
+    "cant": 2,
+    "cu": 9.0,
+    "pant": null
+   },
+   {
+    "sku": "38332092017357",
+    "prod": "LENTES LV MILIONAIRES SQUARE",
+    "var": "",
+    "cant": 1,
+    "cu": 30.0,
+    "pant": null
+   },
+   {
+    "sku": "43026586435724",
+    "prod": "LENTES YSL SQUARE",
+    "var": "HIGH QUALITY",
+    "cant": 2,
+    "cu": 8.0,
+    "pant": null
+   },
+   {
+    "sku": "646f84740b09f",
+    "prod": "PULSERA COCO GOLD",
+    "var": "17cm",
+    "cant": 2,
+    "cu": 14.0,
+    "pant": null
+   },
+   {
+    "sku": "98043701347981",
+    "prod": "PULSERA DE TENNIS ESSENTIAL SILVER",
+    "var": "17.5",
+    "cant": 15,
+    "cu": 4.98,
+    "pant": null
+   },
+   {
+    "sku": "668eee4272e66",
+    "prod": "PULSERA ESLABONES GOLD",
+    "var": "High Quality 20.5cm",
+    "cant": 5,
+    "cu": 15.0,
+    "pant": null
+   },
+   {
+    "sku": "65633606294029",
+    "prod": "PULSERA YSL GRABADO GOLD",
+    "var": "19.5cm",
+    "cant": 2,
+    "cu": 0.0,
+    "pant": null
+   },
+   {
+    "sku": "41144179696451",
+    "prod": "PULSERA YSL GRABADO SILVER",
+    "var": "19.5cm",
+    "cant": 2,
+    "cu": 0.0,
     "pant": null
    }
   ]

@@ -103,7 +103,7 @@
  ],
  "CYNTHIA180926": [
   {
-   "fila": 71,
+   "fila": 72,
    "prod": "COLLAR SMILE CON ZIRCONIA SILVER",
    "var": "40.5cm",
    "sku": "646f84bdcd369",
@@ -113,7 +113,68 @@
    "color": "rojo"
   }
  ],
- "HAIFENG121026": [],
+ "HAIFENG121026": [
+  {
+   "fila": 94,
+   "prod": "ANILLO SIXTEEN STONE GOLD/RED",
+   "var": "9",
+   "sku": "76843721024525",
+   "qty": 2,
+   "cu": 6.0,
+   "tot": 12.0,
+   "color": "rojo"
+  },
+  {
+   "fila": 225,
+   "prod": "LENTES EYEWEAR BROWN MM",
+   "var": "",
+   "sku": "67201531268621",
+   "qty": 2,
+   "cu": 42.0,
+   "tot": 84.0,
+   "color": "rojo"
+  },
+  {
+   "fila": 228,
+   "prod": "PULSERA BV ROSEGOLD WHITE CON ZIRCONIA",
+   "var": "high quality",
+   "sku": "22351461089709",
+   "qty": 2,
+   "cu": 8.0,
+   "tot": 16.0,
+   "color": "rojo"
+  },
+  {
+   "fila": 277,
+   "prod": "PULSERA LV DAMIER MONOGRAM",
+   "var": "18CM",
+   "sku": "17964142743629",
+   "qty": 1,
+   "cu": 15.0,
+   "tot": 15.0,
+   "color": "rojo"
+  },
+  {
+   "fila": 278,
+   "prod": "PULSERA LV IDYLLE BLOSSOM GOLD",
+   "var": "",
+   "sku": "14512841047597",
+   "qty": 2,
+   "cu": 11.0,
+   "tot": 22.0,
+   "color": "rojo"
+  },
+  {
+   "fila": 279,
+   "prod": "PULSERA LV MONOGRAM BOLD SOO",
+   "var": "",
+   "sku": "17964141219949",
+   "qty": 2,
+   "cu": 8.99,
+   "tot": 17.98,
+   "color": "rojo"
+  }
+ ],
  "ZOEY231026": [],
  "NANCY241026": [],
  "HAIFENG271026": [
@@ -248,5 +309,6 @@
    "color": "rojo"
   }
  ],
- "HAIFENG191126": []
+ "HAIFENG191126": [],
+ "CYNTHIA131126": []
 }

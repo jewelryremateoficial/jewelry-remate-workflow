@@ -1,5 +1,5 @@
 {
- "generado": "2026-11-26",
+ "generado": "2026-12-01",
  "fuente": "INFORME DE INVERSION 2026 — hojas INVERSION PROVEEDORES y SHOP AND CROSS 2026",
  "nota": "El mes es el mes en que se PAGO, no el del nombre de la orden. Alibaba sale enlace por enlace. La aduana de cada orden se reparte entre los meses en que la hoja la registra.",
  "mes": {
@@ -67,11 +67,18 @@
    "ordenes": 7
   },
   "2026-11": {
-   "ali": 346805.57,
-   "adu": 19499.24,
+   "ali": 386410.61,
+   "adu": 18902.42,
    "usd": 16361.07,
-   "enlaces": 26,
-   "ordenes": 5
+   "enlaces": 27,
+   "ordenes": 6
+  },
+  "2026-12": {
+   "ali": 19659.8,
+   "adu": 4278.27,
+   "usd": 0.0,
+   "enlaces": 1,
+   "ordenes": 1
   }
  }
 }

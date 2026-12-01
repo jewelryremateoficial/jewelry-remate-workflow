@@ -1,54 +1,22 @@
 {
- "CYNTHIA180926": [
-  {
-   "prod": "ARETES CD SILVER",
-   "var": "STAINLESS STEEL",
-   "sku": "61924901099789",
-   "qty": 2,
-   "stock24": 2,
-   "stockhoy": 2
-  },
-  {
-   "prod": "SUETER PR BLACK CON PLACA DEL LOGO",
-   "var": "M",
-   "sku": "98269351593262",
-   "qty": 1,
-   "stock24": 2,
-   "stockhoy": 2
-  },
-  {
-   "prod": "ARETES LV LOGO ROUND GOLD",
-   "var": "Regular",
-   "sku": "43728113631628",
-   "qty": 5,
-   "stock24": 0,
-   "stockhoy": 0
-  }
- ],
  "HAIFENG121026": [
   {
-   "prod": "ARETES SCREW LOVE SILVER",
-   "var": "MEDIUM",
-   "sku": "665bb7668ef3c",
-   "qty": 3,
-   "stock24": 4,
-   "stockhoy": 4
+   "prod": "ARETES CD DISCO SILVER",
+   "var": "Copper alloy",
+   "sku": "36196401893261",
+   "qty": 4,
+   "stock26": 0,
+   "stockhoy": 0,
+   "vendidas": 0
   },
   {
-   "prod": "ARETES TRÉBOL ROSE GOLD RED",
-   "var": "",
-   "sku": "6617849bc365a",
-   "qty": 2,
-   "stock24": 3,
-   "stockhoy": 3
-  },
-  {
-   "prod": "ARETES TRES AROS",
-   "var": "",
-   "sku": "665bb7808142d",
-   "qty": 8,
-   "stock24": 8,
-   "stockhoy": 8
+   "prod": "PULSERA CLIC H GOLD BLACK",
+   "var": "16.8 cm",
+   "sku": "63e0c23442e74",
+   "qty": 4,
+   "stock26": 1,
+   "stockhoy": 0,
+   "vendidas": 1
   }
  ]
 }

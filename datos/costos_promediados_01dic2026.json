@@ -1,0 +1,409 @@
+{
+ "fecha": "2026-12-01",
+ "cambios": [
+  {
+   "prod": "ANILLO LOCK GOLD-SILVER CON ZIRCONIAS",
+   "var": "7",
+   "sku": "43047206289548",
+   "activo": true,
+   "antes": 323.78,
+   "nuevo": 313.89,
+   "ultima_compra": "CYNTHIA180926",
+   "compras": 3
+  },
+  {
+   "prod": "ANILLO T LOVESTRUCK SILVER-ROSE GOLD",
+   "var": "6",
+   "sku": "34876761335341",
+   "activo": true,
+   "antes": 232.58,
+   "nuevo": 225.2,
+   "ultima_compra": "CYNTHIA180926",
+   "compras": 4
+  },
+  {
+   "prod": "ARETES CD COLGANTES",
+   "var": "",
+   "sku": "8275727247244",
+   "activo": true,
+   "antes": 233.21,
+   "nuevo": 226.36,
+   "ultima_compra": "CYNTHIA180926",
+   "compras": 4
+  },
+  {
+   "prod": "ARETES CD SILVER",
+   "var": "STAINLESS STEEL",
+   "sku": "61924901099789",
+   "activo": true,
+   "antes": 77.99,
+   "nuevo": 121.48,
+   "ultima_compra": "CYNTHIA180926",
+   "compras": 2
+  },
+  {
+   "prod": "BOLSO CC MINI KELLY BURDEOS",
+   "var": "",
+   "sku": "98269351344877",
+   "activo": true,
+   "antes": 1396.33,
+   "nuevo": 1348.5,
+   "ultima_compra": "CYNTHIA180926",
+   "compras": 6
+  },
+  {
+   "prod": "BOLSO DE VIAJE G BOWLING 55 BLACK",
+   "var": "53cm",
+   "sku": "11915826415147",
+   "activo": true,
+   "antes": 2262.14,
+   "nuevo": 2191.52,
+   "ultima_compra": "CYNTHIA180926",
+   "compras": 2
+  },
+  {
+   "prod": "BOLSO MM DENIM BLUE",
+   "var": "big",
+   "sku": "61695482375727",
+   "activo": true,
+   "antes": null,
+   "nuevo": 1531.81,
+   "ultima_compra": "CYNTHIA180926",
+   "compras": 1
+  },
+  {
+   "prod": "GORRA MM BROWN",
+   "var": "",
+   "sku": "33644562259373",
+   "activo": true,
+   "antes": 233.96,
+   "nuevo": 220.26,
+   "ultima_compra": "CYNTHIA180926",
+   "compras": 3
+  },
+  {
+   "prod": "PULSERA DE TENNIS ESSENTIAL SILVER",
+   "var": "16.5",
+   "sku": "98043701215213",
+   "activo": true,
+   "antes": 127.38,
+   "nuevo": 123.16,
+   "ultima_compra": "CYNTHIA180926",
+   "compras": 4
+  },
+  {
+   "prod": "PULSERA ESLABONES GOLD",
+   "var": "High Quality 17.5cm",
+   "sku": "668eee41bab7a",
+   "activo": true,
+   "antes": 358.74,
+   "nuevo": 348.09,
+   "ultima_compra": "CYNTHIA180926",
+   "compras": 6
+  },
+  {
+   "prod": "PULSERA KNOT GOLD",
+   "var": "16CM",
+   "sku": "43267331015245",
+   "activo": true,
+   "antes": 415.31,
+   "nuevo": 402.26,
+   "ultima_compra": "CYNTHIA180926",
+   "compras": 3
+  },
+  {
+   "prod": "SOMBRERO MM DENIM BLUE",
+   "var": "",
+   "sku": "33644561748045",
+   "activo": true,
+   "antes": 254.76,
+   "nuevo": 244.79,
+   "ultima_compra": "CYNTHIA180926",
+   "compras": 4
+  },
+  {
+   "prod": "TARJETERO G GREEN",
+   "var": "10.5cm de largo x 7.6cm de alto",
+   "sku": "66f1ed306f6b4",
+   "activo": true,
+   "antes": 698.29,
+   "nuevo": 673.84,
+   "ultima_compra": "CYNTHIA180926",
+   "compras": 2
+  },
+  {
+   "prod": "TRAJE DE BAÑO COMPLETO VC",
+   "var": "M",
+   "sku": "43026765774988",
+   "activo": true,
+   "antes": 332.16,
+   "nuevo": 322.26,
+   "ultima_compra": "CYNTHIA180926",
+   "compras": 3
+  },
+  {
+   "prod": "TRAJE DE BAÑO GC",
+   "var": "M",
+   "sku": "43026767806604",
+   "activo": true,
+   "antes": 280.33,
+   "nuevo": 270.95,
+   "ultima_compra": "CYNTHIA180926",
+   "compras": 3
+  },
+  {
+   "prod": "ANILLO COCO ROSE GOLD",
+   "var": "9",
+   "sku": "63e0b73256de0",
+   "activo": true,
+   "antes": 36.0,
+   "nuevo": 38.09,
+   "ultima_compra": "HAIFENG121026",
+   "compras": 2
+  },
+  {
+   "prod": "ANILLO MOVE PAVE GOLD",
+   "var": "7",
+   "sku": "15554121148621",
+   "activo": true,
+   "antes": 136.0,
+   "nuevo": 141.37,
+   "ultima_compra": "HAIFENG121026",
+   "compras": 3
+  },
+  {
+   "prod": "ANILLO MOVE UNO SILVER ZIRCONIAS",
+   "var": "7",
+   "sku": "89246883414157",
+   "activo": true,
+   "antes": 118.38,
+   "nuevo": 128.43,
+   "ultima_compra": "HAIFENG121026",
+   "compras": 3
+  },
+  {
+   "prod": "ANILLO MOVE UNO SILVER ZIRCONIAS",
+   "var": "8",
+   "sku": "89246883546925",
+   "activo": true,
+   "antes": 118.38,
+   "nuevo": 125.92,
+   "ultima_compra": "HAIFENG121026",
+   "compras": 3
+  },
+  {
+   "prod": "ANILLO OLYMPE GOLD-BLACK",
+   "var": "8",
+   "sku": "86347031552269",
+   "activo": true,
+   "antes": 189.62,
+   "nuevo": 171.82,
+   "ultima_compra": "HAIFENG121026",
+   "compras": 2
+  },
+  {
+   "prod": "ARETES BLOSSOM COLGANTES ROSEGOLD",
+   "var": "",
+   "sku": "81078751345773",
+   "activo": true,
+   "antes": 230.88,
+   "nuevo": 217.5,
+   "ultima_compra": "HAIFENG121026",
+   "compras": 2
+  },
+  {
+   "prod": "ARETES F GRAPHY BLACK",
+   "var": "1.8cm",
+   "sku": "36196401342445",
+   "activo": true,
+   "antes": 187.58,
+   "nuevo": 179.36,
+   "ultima_compra": "HAIFENG121026",
+   "compras": 2
+  },
+  {
+   "prod": "ARETES FR GANCINI GOLD",
+   "var": "1.8cm",
+   "sku": "36196401703437",
+   "activo": true,
+   "antes": 145.68,
+   "nuevo": 180.43,
+   "ultima_compra": "HAIFENG121026",
+   "compras": 2
+  },
+  {
+   "prod": "ARETES MOVE UNO GOLD ZIRCONIAS",
+   "var": "",
+   "sku": "15554123464493",
+   "activo": true,
+   "antes": 160.05,
+   "nuevo": 167.78,
+   "ultima_compra": "HAIFENG121026",
+   "compras": 3
+  },
+  {
+   "prod": "BRAZALETE CD BLACK",
+   "var": "AJUSTABLE",
+   "sku": "64e78ca4a13f0",
+   "activo": true,
+   "antes": 131.41,
+   "nuevo": 127.31,
+   "ultima_compra": "HAIFENG121026",
+   "compras": 1
+  },
+  {
+   "prod": "PULSERA CLAIR D LUNE SILVER CD",
+   "var": "14cm largo con 5cm de extensión dije 1cm",
+   "sku": "66075802307342",
+   "activo": true,
+   "antes": 83.33,
+   "nuevo": 105.32,
+   "ultima_compra": "HAIFENG121026",
+   "compras": 2
+  },
+  {
+   "prod": "MONEDERO G PM BLACK",
+   "var": "",
+   "sku": "62745761085613",
+   "activo": true,
+   "antes": 311.84,
+   "nuevo": 375.48,
+   "ultima_compra": "CYNTHIA180926",
+   "compras": 3
+  },
+  {
+   "prod": "ARETES LV LOGO ROUND GOLD (Copia)",
+   "var": "Regular",
+   "sku": "43728113631628",
+   "activo": false,
+   "antes": 99.99,
+   "nuevo": 95.95,
+   "ultima_compra": "CYNTHIA180926",
+   "compras": 4
+  },
+  {
+   "prod": "BOLSO G YELLOW",
+   "var": "NOMBRE AQUI",
+   "sku": "42424108822045",
+   "activo": false,
+   "antes": null,
+   "nuevo": 1154.75,
+   "ultima_compra": "CYNTHIA180926",
+   "compras": 1
+  },
+  {
+   "prod": "CARTERA LW ANAGRAM",
+   "var": "NOMBRE AQUI",
+   "sku": "74193393263538",
+   "activo": false,
+   "antes": null,
+   "nuevo": 871.95,
+   "ultima_compra": "CYNTHIA180926",
+   "compras": 1
+  },
+  {
+   "prod": "CARTERA LW ANAGRAM BEIGE",
+   "var": "NOMBRE AQUI",
+   "sku": "37477657868222",
+   "activo": false,
+   "antes": null,
+   "nuevo": 777.69,
+   "ultima_compra": "CYNTHIA180926",
+   "compras": 1
+  },
+  {
+   "prod": "ARRACADAS T SIXTEEN STONE SILVER",
+   "var": "NOMBRE AQUI",
+   "sku": "87082008446487",
+   "activo": false,
+   "antes": null,
+   "nuevo": 226.5,
+   "ultima_compra": "ZOEY231026",
+   "compras": 1
+  },
+  {
+   "prod": "COLLAR CD MY DIOR GOLD",
+   "var": "NOMBRE AQUI",
+   "sku": "30402435609386",
+   "activo": false,
+   "antes": null,
+   "nuevo": 226.5,
+   "ultima_compra": "ZOEY231026",
+   "compras": 1
+  },
+  {
+   "prod": "COLLAR CD MY DIOR SILVER",
+   "var": "NOMBRE AQUI",
+   "sku": "53137861369517",
+   "activo": false,
+   "antes": null,
+   "nuevo": 226.5,
+   "ultima_compra": "ZOEY231026",
+   "compras": 1
+  },
+  {
+   "prod": "COLLAR L VOLT SILVER",
+   "var": "NOMBRE AQUI",
+   "sku": "42206044009830",
+   "activo": false,
+   "antes": null,
+   "nuevo": 151.0,
+   "ultima_compra": "ZOEY231026",
+   "compras": 1
+  },
+  {
+   "prod": "COLLAR T OLIVE",
+   "var": "NOMBRE AQUI",
+   "sku": "16503220594786",
+   "activo": false,
+   "antes": null,
+   "nuevo": 201.33,
+   "ultima_compra": "ZOEY231026",
+   "compras": 1
+  },
+  {
+   "prod": "PULSERA T RETURN GOLD",
+   "var": "NOMBRE AQUI",
+   "sku": "49390762389530",
+   "activo": false,
+   "antes": null,
+   "nuevo": 226.5,
+   "ultima_compra": "ZOEY231026",
+   "compras": 1
+  }
+ ],
+ "cambiados_a_mano_no_tocados": [
+  {
+   "prod": "ANILLO SIXTEEN STONE",
+   "var": "HIGH QUALITY 7",
+   "sku": "43047226572940",
+   "yo_puse": 129.3,
+   "alguien_puso": 124.99,
+   "promedio": 129.04
+  },
+  {
+   "prod": "COLLAR TRES AROS ROSEGOLD",
+   "var": "39.5cm de largo con extensión de 3cm",
+   "sku": "15489301069581",
+   "yo_puse": 629.89,
+   "alguien_puso": 145.82,
+   "promedio": 629.89
+  },
+  {
+   "prod": "PULSERA T DE CUENTAS LOVE",
+   "var": "16cm",
+   "sku": "56481473296780",
+   "yo_puse": 168.82,
+   "alguien_puso": 145.82,
+   "promedio": 164.22
+  },
+  {
+   "prod": "ANILLO T SIXTEEN STONE ROSE GOLD",
+   "var": "6",
+   "sku": "71288021336845",
+   "yo_puse": 169.63,
+   "alguien_puso": 124.99,
+   "promedio": 169.63
+  }
+ ]
+}
