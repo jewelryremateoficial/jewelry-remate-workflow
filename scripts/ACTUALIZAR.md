@@ -91,6 +91,11 @@ camino" y se anota en `datos/no_llegaron.json`). Cualquier otro color = sigue en
    de los renglones contra el TOTAL ODC del encabezado.
 3. `python3 scripts/transito_desde_odc.py` — reescribe esas ordenes en `transit_base.json`.
 
+**Ordenes cerradas a mano** (`datos/ordenes_cerradas.json`, 1 dic 2026): cuando Reyna dice que una
+orden "ya llego completa" aunque la hoja no este toda en verde, se anota ahi. Todo lo que no esta
+en rojo se da por llegado y nada queda en camino; `parciales` guarda los SKU que llegaron con menos
+piezas de las pedidas (HAIFENG121026: PULSERA CLIC H SILVER WHITE, 8 de 12).
+
 **El cruce contra EasyScan.** En Shopify: EasyScan -> Reports & analytics -> Activity logs ->
 pestana *Inventory reports*. Cada subida trae fecha, productos, piezas y la nota de quien subio
 y de que orden ("CELESTECYNTHIA180926"). No se puede leer por API (es un iframe de es.506.io):

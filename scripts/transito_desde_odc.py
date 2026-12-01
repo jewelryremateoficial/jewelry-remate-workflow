@@ -36,6 +36,13 @@ SIN_SUBIR = ({k: {x['sku'] for x in v} for k, v in json.load(open(_f)).items()}
              if os.path.isfile(_f) else {})
 
 
+# Ordenes que Reyna ya dio por CERRADAS aunque la hoja no este toda en verde
+# (datos/ordenes_cerradas.json): todo lo que no esta en rojo ya llego y nada queda en camino.
+# 'parciales' = SKU que llegaron con menos piezas de las pedidas.
+_c = os.path.join(REPO, 'datos', 'ordenes_cerradas.json')
+CERRADAS = json.load(open(_c)) if os.path.isfile(_c) else {}
+
+
 def lineas(orden):
     o = oc.leer(os.path.join(DIR, orden + '.json'))
     ok, rojas, fuera = [], [], []
@@ -47,6 +54,10 @@ def lineas(orden):
         if l['qty'] <= 0:
             fuera.append(l); continue
         llego = l['color'] == 'verde'
+        if orden in CERRADAS:
+            ok.append({'title': l['prod'] or 'PRODUCTO NUEVO', 'variant': l['var'], 'sku': l['sku'],
+                       'qty': CERRADAS[orden].get('parciales', {}).get(l['sku'], l['qty']), 'arrived': True})
+            continue
         # Verde en la hoja pero todavia SIN subir en EasyScan/Shopify: se queda en camino.
         # Si se diera por llegado, esas piezas no estarian ni en stock ni en camino y la
         # orden sugerida las volveria a pedir. La lista sale del cruce contra el stock y

@@ -370,6 +370,16 @@
    "nuevo": 226.5,
    "ultima_compra": "ZOEY231026",
    "compras": 1
+  },
+  {
+   "prod": "ARETES CD DISCO SILVER",
+   "var": "Copper alloy",
+   "sku": "36196401893261",
+   "activo": true,
+   "antes": 208.42,
+   "nuevo": 166.55,
+   "ultima_compra": "HAIFENG121026",
+   "compras": null
   }
  ],
  "cambiados_a_mano_no_tocados": [

@@ -37,7 +37,7 @@ NM = {m: i + 1 for i, m in enumerate(MESES.split('|'))}
 REN = {'RITA': 'RITA300926', 'HAIFENG120827': 'HAIFENG120826',
        'HAIFENG MAYOREO': 'HAIFENG290926 MAYOREO', 'HAIFENG271026 EXPRESS': 'HAIFENG271026',
        # 26 nov 2026: pagos capturados solo como "CYNTHIA" (2,000 USD PayPal + 1,000 USD Flylink);
-       # son de la CYNTHIA131126, cuya ODC suma 2,946.58 USD. Confirmar con Reyna.
+       # son de la CYNTHIA131126 (Reyna lo confirmo el 1 dic 2026; aun no le pone la clave completa en el informe).
        'CYNTHIA': 'CYNTHIA131126'}
 MEDIOS = {'FLYLINK', 'PAYPAL', 'ALIBABA', 'WISE', 'TRANSFERENCIA'}
 
