@@ -42867,657 +42867,657 @@
  },
  "HAIFENG271026": {
   "proveedor": "HAIFENG",
-  "costo": 1550.6,
+  "costo": 1429.77,
   "shipping": 0.0,
   "sc": 0,
   "cajas": null,
   "lineas": [
    {
-    "sku": "",
-    "prod": "PRODUCTO NUEVO",
+    "sku": "86458172938877",
+    "prod": "COLLAR T HEART PICASSO",
     "var": "",
     "cant": 2,
     "cu": 4.99,
     "pant": null
    },
    {
-    "sku": "",
-    "prod": "PRODUCTO NUEVO",
+    "sku": "51126641661722",
+    "prod": "COLLAR T DROP ELSA SILVER",
     "var": "",
     "cant": 4,
     "cu": 6.0,
     "pant": null
    },
    {
-    "sku": "",
-    "prod": "PRODUCTO NUEVO",
+    "sku": "76089959409843",
+    "prod": "COLLAR T DROP ELSA GOLD",
     "var": "",
     "cant": 3,
     "cu": 6.0,
     "pant": null
    },
    {
-    "sku": "",
-    "prod": "PRODUCTO NUEVO",
+    "sku": "41607896167628",
+    "prod": "ARETES T HUGGIE",
     "var": "",
     "cant": 3,
     "cu": 7.0,
     "pant": null
    },
    {
-    "sku": "",
-    "prod": "PRODUCTO NUEVO",
+    "sku": "63869522466905",
+    "prod": "ARETES T LEAF GOLD",
     "var": "",
     "cant": 2,
     "cu": 9.0,
     "pant": null
    },
    {
-    "sku": "",
-    "prod": "PRODUCTO NUEVO",
+    "sku": "57858802516873",
+    "prod": "ARETES T DESVIACION GOLD",
     "var": "",
     "cant": 2,
     "cu": 7.0,
     "pant": null
    },
    {
-    "sku": "",
-    "prod": "PRODUCTO NUEVO",
+    "sku": "15492857078506",
+    "prod": "ARETES T BIRD SILVER",
+    "var": "",
+    "cant": 3,
+    "cu": 6.99,
+    "pant": null
+   },
+   {
+    "sku": "37057895441081",
+    "prod": "ARETES TEARDROP GOLD",
     "var": "",
     "cant": 3,
     "cu": 8.0,
     "pant": null
    },
    {
-    "sku": "",
-    "prod": "PRODUCTO NUEVO",
-    "var": "",
-    "cant": 3,
-    "cu": 8.9,
-    "pant": null
-   },
-   {
-    "sku": "",
-    "prod": "PRODUCTO NUEVO (PULSERA)",
+    "sku": "98644736150776",
+    "prod": "PULSERA LOCK GOLD CON ZIRCONIAS",
     "var": "",
     "cant": 2,
     "cu": 15.0,
     "pant": null
    },
    {
-    "sku": "",
-    "prod": "PRODUCTO NUEVO (PULSERA)",
+    "sku": "81581103912212",
+    "prod": "PULSERA T PEARLS YARD",
     "var": "",
     "cant": 3,
     "cu": 11.0,
     "pant": null
    },
    {
-    "sku": "",
-    "prod": "PRODUCTO NUEVO (PULSERA)",
+    "sku": "41933255827321",
+    "prod": "PULSERA T BIRD ANCHA",
     "var": "",
     "cant": 3,
     "cu": 18.0,
     "pant": null
    },
    {
-    "sku": "",
-    "prod": "PRODUCTO NUEVO (PULSERA)",
+    "sku": "75870099330205",
+    "prod": "PULSERA T ROCK",
     "var": "",
     "cant": 3,
     "cu": 15.0,
     "pant": null
    },
    {
-    "sku": "",
-    "prod": "PRODUCTO NUEVO (ANILLO)",
+    "sku": "94459733511946",
+    "prod": "ANILLO T ARGOLLA SILVER",
     "var": "6",
     "cant": 2,
     "cu": 7.0,
     "pant": null
    },
    {
-    "sku": "",
-    "prod": "PRODUCTO NUEVO (ANILLO)",
+    "sku": "36033719225243",
+    "prod": "ANILLO T ARGOLLA SILVER",
     "var": "7",
     "cant": 2,
     "cu": 7.0,
     "pant": null
    },
    {
-    "sku": "",
-    "prod": "PRODUCTO NUEVO (ANILLO)",
+    "sku": "18371796704791",
+    "prod": "ANILLO T HARMONY SILVER",
     "var": "6",
     "cant": 2,
     "cu": 7.0,
     "pant": null
    },
    {
-    "sku": "",
-    "prod": "PRODUCTO NUEVO",
+    "sku": "21540699599252",
+    "prod": "ANILLO T HARMONY SILVER",
     "var": "7",
     "cant": 2,
     "cu": 7.0,
     "pant": null
    },
    {
-    "sku": "",
-    "prod": "PRODUCTO NUEVO (ANILLO)",
+    "sku": "64147160717553",
+    "prod": "ANILLO T LEAF SILVER",
     "var": "",
     "cant": 2,
     "cu": 9.0,
     "pant": null
    },
    {
-    "sku": "",
-    "prod": "PRODUCTO NUEVO (ANILLO)",
+    "sku": "22512687069679",
+    "prod": "ANILLO T PALOMA SILVER",
     "var": "6",
     "cant": 2,
     "cu": 7.0,
     "pant": null
    },
    {
-    "sku": "",
-    "prod": "PRODUCTO NUEVO (ANILLO)",
+    "sku": "85892640141043",
+    "prod": "ANILLO T PALOMA SILVER",
     "var": "7",
     "cant": 2,
     "cu": 7.0,
     "pant": null
    },
    {
-    "sku": "",
-    "prod": "PRODUCTO NUEVO (ANILLO)",
+    "sku": "39342990189522",
+    "prod": "ANILLO T SOLESTE GOLD",
     "var": "6",
     "cant": 2,
     "cu": 7.0,
     "pant": null
    },
    {
-    "sku": "",
-    "prod": "PRODUCTO NUEVO (ANILLO)",
+    "sku": "41109155742630",
+    "prod": "ANILLO T SOLESTE GOLD",
     "var": "7",
     "cant": 2,
     "cu": 7.0,
     "pant": null
    },
    {
-    "sku": "",
-    "prod": "PRODUCTO NUEVO (ANILLO)",
+    "sku": "22124328217264",
+    "prod": "ANILLO T HOOP GOLD",
     "var": "6",
     "cant": 2,
     "cu": 6.0,
     "pant": null
    },
    {
-    "sku": "",
-    "prod": "PRODUCTO NUEVO (ANILLO)",
+    "sku": "30661889623552",
+    "prod": "ANILLO T HOOP GOLD",
     "var": "7",
     "cant": 2,
     "cu": 6.0,
     "pant": null
    },
    {
-    "sku": "",
-    "prod": "PRODUCTO NUEVO (ANILLO)",
+    "sku": "38285348774161",
+    "prod": "ANILLO T ALAS ANGOSTO",
     "var": "6",
     "cant": 2,
     "cu": 6.5,
     "pant": null
    },
    {
-    "sku": "",
-    "prod": "PRODUCTO NUEVO (ANILLO)",
+    "sku": "98134150009484",
+    "prod": "ANILLO T ALAS ANGOSTO",
     "var": "7",
     "cant": 2,
     "cu": 6.5,
     "pant": null
    },
    {
-    "sku": "",
-    "prod": "PRODUCTO NUEVO (ANILLO)",
+    "sku": "88082431564528",
+    "prod": "ANILLO LOVE UNLIMITED GOLD ZIRCONIAS",
     "var": "6",
     "cant": 3,
     "cu": 5.0,
     "pant": null
    },
    {
-    "sku": "",
-    "prod": "PRODUCTO NUEVO (ANILLO)",
+    "sku": "69106907227592",
+    "prod": "ANILLO LOVE UNLIMITED GOLD ZIRCONIAS",
     "var": "7",
     "cant": 3,
     "cu": 5.0,
     "pant": null
    },
    {
-    "sku": "",
-    "prod": "PRODUCTO NUEVO (ANILLO)",
+    "sku": "22468317524256",
+    "prod": "ANILLO LOVE UNLIMITED GOLD ZIRCONIAS",
     "var": "8",
     "cant": 3,
     "cu": 5.0,
     "pant": null
    },
    {
-    "sku": "",
-    "prod": "PRODUCTO NUEVO (ANILLO)",
+    "sku": "30419730047052",
+    "prod": "ANILLO LOVE UNLIMITED SILVER ZIRCONIAS",
     "var": "6",
     "cant": 3,
     "cu": 5.0,
     "pant": null
    },
    {
-    "sku": "",
-    "prod": "PRODUCTO NUEVO (ANILLO)",
+    "sku": "36910177013888",
+    "prod": "ANILLO LOVE UNLIMITED SILVER ZIRCONIAS",
     "var": "7",
     "cant": 3,
     "cu": 5.0,
     "pant": null
    },
    {
-    "sku": "",
-    "prod": "PRODUCTO NUEVO (ANILLO)",
+    "sku": "52889194506919",
+    "prod": "ANILLO LOVE UNLIMITED SILVER ZIRCONIAS",
     "var": "8",
     "cant": 3,
     "cu": 5.0,
     "pant": null
    },
    {
-    "sku": "",
-    "prod": "PRODUCTO NUEVO (ANILLO)",
+    "sku": "70063913914605",
+    "prod": "ANILLO LOVE UNLIMITED ROSE GOLD ZIRCONIAS",
     "var": "7",
     "cant": 3,
     "cu": 5.0,
     "pant": null
    },
    {
-    "sku": "",
-    "prod": "PRODUCTO NUEVO (ANILLO)",
+    "sku": "70692484602479",
+    "prod": "ANILLO C ETINCELLE",
     "var": "7",
     "cant": 2,
     "cu": 7.0,
     "pant": null
    },
    {
-    "sku": "",
-    "prod": "PRODUCTO NUEVO (ANILLO)",
+    "sku": "57286730900825",
+    "prod": "ANILLO C ETINCELLE",
     "var": "8",
     "cant": 2,
     "cu": 7.0,
     "pant": null
    },
    {
-    "sku": "",
-    "prod": "PRODUCTO NUEVO (PULSERA)",
+    "sku": "51122827167946",
+    "prod": "BRAZALETE LOVE SILVER",
     "var": "16",
     "cant": 3,
     "cu": 5.0,
     "pant": null
    },
    {
-    "sku": "",
-    "prod": "PRODUCTO NUEVO (PULSERA)",
+    "sku": "48100445186728",
+    "prod": "BRAZALETE LOVE SILVER",
     "var": "19",
     "cant": 3,
     "cu": 5.0,
     "pant": null
    },
    {
-    "sku": "",
-    "prod": "PRODUCTO NUEVO (ANILLO)",
+    "sku": "16905313124863",
+    "prod": "ANILLO CD MY DIOR SILVER",
     "var": "7",
     "cant": 2,
     "cu": 8.99,
     "pant": null
    },
    {
-    "sku": "",
-    "prod": "PRODUCTO NUEVO (ANILLO)",
+    "sku": "28155218730653",
+    "prod": "ANILLO CD MY DIOR SILVER",
     "var": "8",
     "cant": 2,
     "cu": 8.99,
     "pant": null
    },
    {
-    "sku": "",
-    "prod": "PRODUCTO NUEVO (PULSERA)",
+    "sku": "68095369024186",
+    "prod": "PULSERA CD MY DIOR SILVER",
     "var": "",
     "cant": 2,
     "cu": 18.0,
     "pant": null
    },
    {
-    "sku": "",
-    "prod": "PRODUCTO NUEVO (ANILLO)",
+    "sku": "57206157235262",
+    "prod": "ANILLO CD MY DIOR GOLD",
     "var": "6",
     "cant": 2,
     "cu": 8.99,
     "pant": null
    },
    {
-    "sku": "",
-    "prod": "PRODUCTO NUEVO (ANILLO)",
+    "sku": "27332972340335",
+    "prod": "ANILLO CD MY DIOR GOLD",
     "var": "7",
     "cant": 2,
     "cu": 8.99,
     "pant": null
    },
    {
-    "sku": "",
-    "prod": "PRODUCTO NUEVO (ANILLO)",
+    "sku": "91423153063887",
+    "prod": "ANILLO CD MY DIOR GOLD-BLACK",
     "var": "7",
     "cant": 2,
     "cu": 8.99,
     "pant": null
    },
    {
-    "sku": "",
-    "prod": "PRODUCTO NUEVO (ANILLO)",
+    "sku": "24069960070109",
+    "prod": "ANILLO CD MY DIOR GOLD-BLACK",
     "var": "8",
     "cant": 2,
     "cu": 8.99,
     "pant": null
    },
    {
-    "sku": "",
-    "prod": "PRODUCTO NUEVO (PULSERA)",
+    "sku": "33917253392647",
+    "prod": "PULSERA CD MY DIOR GOLD-BLACK",
     "var": "",
     "cant": 2,
     "cu": 18.0,
     "pant": null
    },
    {
-    "sku": "",
-    "prod": "PRODUCTO NUEVO (ANILLO)",
+    "sku": "69577443456008",
+    "prod": "ANILLO CD VENTS SILVER",
     "var": "",
     "cant": 2,
     "cu": 6.99,
     "pant": null
    },
    {
-    "sku": "",
-    "prod": "PRODUCTO NUEVO (ANILLO)",
+    "sku": "28046442297585",
+    "prod": "ANILLO CD VENTS GOLD",
     "var": "",
     "cant": 2,
     "cu": 6.99,
     "pant": null
    },
    {
-    "sku": "",
-    "prod": "PRODUCTO NUEVO",
+    "sku": "55236544721088",
+    "prod": "ARETES CD VENTS GOLD",
     "var": "",
     "cant": 2,
     "cu": 6.99,
     "pant": null
    },
    {
-    "sku": "",
-    "prod": "PRODUCTO NUEVO (PULSERA)",
+    "sku": "90374583197982",
+    "prod": "PULSERA CD VENTS GOLD",
     "var": "",
     "cant": 2,
     "cu": 10.0,
     "pant": null
    },
    {
-    "sku": "",
-    "prod": "PRODUCTO NUEVO (PULSERA)",
+    "sku": "82397835418537",
+    "prod": "BRAZALETE CD VENTS GOLD",
     "var": "",
     "cant": 2,
     "cu": 9.0,
     "pant": null
    },
    {
-    "sku": "",
-    "prod": "PRODUCTO NUEVO (PULSERA)",
+    "sku": "49082196289379",
+    "prod": "PULSERA CD VENTS STARS SILVER",
     "var": "",
     "cant": 2,
     "cu": 13.0,
     "pant": null
    },
    {
-    "sku": "",
-    "prod": "PRODUCTO NUEVO",
+    "sku": "40038960292635",
+    "prod": "ARETES CD MY DIOR SILVER",
     "var": "",
     "cant": 3,
     "cu": 11.0,
     "pant": null
    },
    {
-    "sku": "",
-    "prod": "PRODUCTO NUEVO (PULSERA)",
+    "sku": "36371349142489",
+    "prod": "PULSERA VF ALHAMBRA MOTIFS",
     "var": "",
     "cant": 3,
     "cu": 7.0,
     "pant": null
    },
    {
-    "sku": "",
-    "prod": "PRODUCTO NUEVO (PULSERA)",
+    "sku": "19275977108060",
+    "prod": "PULSERA VF ROSE GOLD CLOVER",
     "var": "",
     "cant": 3,
     "cu": 7.0,
     "pant": null
    },
    {
-    "sku": "",
-    "prod": "PRODUCTO NUEVO (PULSERA)",
+    "sku": "56543815510617",
+    "prod": "PULSERA VF SWEET SILVER",
     "var": "",
     "cant": 2,
     "cu": 4.0,
     "pant": null
    },
    {
-    "sku": "",
-    "prod": "PRODUCTO NUEVO (PULSERA)",
+    "sku": "78531144488036",
+    "prod": "PULSERA VF SILVER BABY BLUE",
     "var": "",
     "cant": 3,
     "cu": 7.0,
     "pant": null
    },
    {
-    "sku": "",
-    "prod": "PRODUCTO NUEVO",
+    "sku": "68582937719233",
+    "prod": "ARETES VF MARIPOSA SILVER PINK",
     "var": "",
     "cant": 3,
     "cu": 7.0,
     "pant": null
    },
    {
-    "sku": "",
-    "prod": "PRODUCTO NUEVO (ANILLO)",
+    "sku": "43761196740113",
+    "prod": "ANILLO BV PAVE SILVER",
     "var": "7",
     "cant": 2,
     "cu": 7.0,
     "pant": null
    },
    {
-    "sku": "",
-    "prod": "PRODUCTO NUEVO (ANILLO)",
+    "sku": "45773256192896",
+    "prod": "ANILLO BV PAVE SILVER",
     "var": "8",
     "cant": 2,
     "cu": 7.0,
     "pant": null
    },
    {
-    "sku": "",
-    "prod": "PRODUCTO NUEVO (PULSERA)",
+    "sku": "97536438068527",
+    "prod": "PULSERA BV DIVAS MULTI ROSE GOLD",
     "var": "",
     "cant": 2,
     "cu": 10.0,
     "pant": null
    },
    {
-    "sku": "",
-    "prod": "PRODUCTO NUEVO (PULSERA)",
+    "sku": "17462389392728",
+    "prod": "PULSERA BV SAVE SILVER BLACK",
     "var": "",
     "cant": 2,
     "cu": 7.0,
     "pant": null
    },
    {
-    "sku": "",
-    "prod": "PRODUCTO NUEVO (ARETES)",
+    "sku": "25162238568094",
+    "prod": "ARETES BV.ZERO1 SILVER",
     "var": "",
     "cant": 3,
     "cu": 7.0,
     "pant": null
    },
    {
-    "sku": "",
-    "prod": "PRODUCTO NUEVO (ARETES)",
+    "sku": "57446147584608",
+    "prod": "ARETES BV.ZERO1 GOLD",
     "var": "",
     "cant": 3,
     "cu": 7.0,
     "pant": null
    },
    {
-    "sku": "",
-    "prod": "PRODUCTO NUEVO (ARETES)",
+    "sku": "43472314229956",
+    "prod": "ARETES BV TUBOGAS",
     "var": "",
     "cant": 3,
     "cu": 8.0,
     "pant": null
    },
    {
-    "sku": "",
-    "prod": "PRODUCTO NUEVO (PULSERA)",
+    "sku": "66073593538137",
+    "prod": "PULSERA CC COMETE GEODE",
     "var": "",
     "cant": 2,
     "cu": 12.0,
     "pant": null
    },
    {
-    "sku": "",
-    "prod": "PRODUCTO NUEVO (COLLAR)",
+    "sku": "21989829951046",
+    "prod": "COLLAR CC CRUSH SUPPLE",
     "var": "",
     "cant": 2,
     "cu": 48.0,
     "pant": null
    },
    {
-    "sku": "",
-    "prod": "PRODUCTO NUEVO (COLLAR)",
+    "sku": "15082445054132",
+    "prod": "COLLAR LV IDYLLE SILVER",
     "var": "",
     "cant": 2,
     "cu": 7.0,
     "pant": null
    },
    {
-    "sku": "",
-    "prod": "PRODUCTO NUEVO (ARETES)",
+    "sku": "24721870974750",
+    "prod": "ARETES L VOLT SILVER",
     "var": "",
     "cant": 3,
     "cu": 7.0,
     "pant": null
    },
    {
-    "sku": "",
-    "prod": "PRODUCTO NUEVO (ARETES)",
+    "sku": "12632493336574",
+    "prod": "ARETES L VOLT GOLD",
     "var": "",
     "cant": 3,
     "cu": 7.0,
     "pant": null
    },
    {
-    "sku": "",
-    "prod": "PRODUCTO NUEVO (ARETES)",
+    "sku": "57752883380879",
+    "prod": "ARETES L LONG BLOSSOM",
     "var": "",
     "cant": 2,
     "cu": 11.0,
     "pant": null
    },
    {
-    "sku": "",
-    "prod": "PRODUCTO NUEVO (ARETES)",
+    "sku": "15441562135709",
+    "prod": "ARETES L BOTOM EMPREINTE SILVER",
     "var": "",
     "cant": 3,
     "cu": 8.0,
     "pant": null
    },
    {
-    "sku": "",
-    "prod": "PRODUCTO NUEVO (PULSERA)",
+    "sku": "55857467121581",
+    "prod": "PULSERA L LOCKIT BLACK",
     "var": "",
     "cant": 2,
     "cu": 7.0,
     "pant": null
    },
    {
-    "sku": "",
-    "prod": "PRODUCTO NUEVO",
+    "sku": "58240390832241",
+    "prod": "PULSERA T TITAN PHARRELL",
     "var": "",
     "cant": 2,
-    "cu": 10.0,
+    "cu": 0.0,
     "pant": null
    },
    {
-    "sku": "",
-    "prod": "PRODUCTO NUEVO",
+    "sku": "75552127818959",
+    "prod": "PULSERA T ESLABONES BLACK HARDWAR",
     "var": "",
     "cant": 2,
-    "cu": 12.0,
+    "cu": 0.0,
     "pant": null
    },
    {
-    "sku": "",
-    "prod": "PRODUCTO NUEVO",
+    "sku": "26124746495815",
+    "prod": "COLLAR CD MEDALLON",
     "var": "",
     "cant": 2,
-    "cu": 6.8,
+    "cu": 0.0,
     "pant": null
    },
    {
     "sku": "",
-    "prod": "PRODUCTO NUEVO (gisel)",
+    "prod": "gisel",
     "var": "",
     "cant": 1,
-    "cu": 8.0,
+    "cu": 0.0,
     "pant": null
    },
    {
     "sku": "",
-    "prod": "PRODUCTO NUEVO (gisel)",
+    "prod": "gisel",
     "var": "16cm",
     "cant": 1,
-    "cu": 4.5,
+    "cu": 0.0,
     "pant": null
    },
    {
     "sku": "",
-    "prod": "PRODUCTO NUEVO (gisel)",
+    "prod": "gisel",
     "var": "16cm",
     "cant": 1,
-    "cu": 4.5,
+    "cu": 0.0,
     "pant": null
    },
    {
     "sku": "",
-    "prod": "PRODUCTO NUEVO (gisel)",
+    "prod": "gisel",
     "var": "16cm",
     "cant": 1,
-    "cu": 4.5,
+    "cu": 0.0,
     "pant": null
    },
    {
     "sku": "",
-    "prod": "PRODUCTO NUEVO (elena y celeste)",
+    "prod": "elena y celeste",
     "var": "16cm",
     "cant": 3,
-    "cu": 5.0,
+    "cu": 0.0,
     "pant": null
    },
    {
     "sku": "",
-    "prod": "PRODUCTO NUEVO (elena y celeste)",
+    "prod": "elena y celeste",
     "var": "",
     "cant": 3,
-    "cu": 5.0,
+    "cu": 0.0,
     "pant": null
    },
    {
     "sku": "",
-    "prod": "PRODUCTO NUEVO (celeste)",
+    "prod": "celeste",
     "var": "",
     "cant": 1,
-    "cu": 6.0,
+    "cu": 0.0,
     "pant": null
    }
   ]

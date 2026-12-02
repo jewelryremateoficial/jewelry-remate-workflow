@@ -1,0 +1,762 @@
+{
+ "fecha": "2026-12-02",
+ "motivo": "HAIFENG271026 EXPRESS llego (74 renglones en verde) y productos nuevos de ZOEY231026 dados de alta (costo estimado, siguen en camino)",
+ "cambios": [
+  {
+   "iid": "gid://shopify/InventoryItem/70362541359405",
+   "sku": "42724127938032",
+   "prod": "BLUSA LW TANK TOP",
+   "var": "L",
+   "antes": null,
+   "nuevo": 302.0,
+   "estimada": true
+  },
+  {
+   "iid": "gid://shopify/InventoryItem/70351642853677",
+   "sku": "43761196740113",
+   "prod": "ANILLO BV PAVE SILVER",
+   "var": "7",
+   "antes": null,
+   "nuevo": 148.66,
+   "estimada": false
+  },
+  {
+   "iid": "gid://shopify/InventoryItem/70351642886445",
+   "sku": "45773256192896",
+   "prod": "ANILLO BV PAVE SILVER",
+   "var": "8",
+   "antes": null,
+   "nuevo": 148.66,
+   "estimada": false
+  },
+  {
+   "iid": "gid://shopify/InventoryItem/70351642919213",
+   "sku": "70692484602479",
+   "prod": "ANILLO C ETINCELLE",
+   "var": "7",
+   "antes": null,
+   "nuevo": 148.66,
+   "estimada": false
+  },
+  {
+   "iid": "gid://shopify/InventoryItem/70351642951981",
+   "sku": "57286730900825",
+   "prod": "ANILLO C ETINCELLE",
+   "var": "8",
+   "antes": null,
+   "nuevo": 148.66,
+   "estimada": false
+  },
+  {
+   "iid": "gid://shopify/InventoryItem/70351643017517",
+   "sku": "57206157235262",
+   "prod": "ANILLO CD MY DIOR GOLD",
+   "var": "6",
+   "antes": null,
+   "nuevo": 190.93,
+   "estimada": false
+  },
+  {
+   "iid": "gid://shopify/InventoryItem/70351643050285",
+   "sku": "27332972340335",
+   "prod": "ANILLO CD MY DIOR GOLD",
+   "var": "7",
+   "antes": null,
+   "nuevo": 190.93,
+   "estimada": false
+  },
+  {
+   "iid": "gid://shopify/InventoryItem/70351643083053",
+   "sku": "91423153063887",
+   "prod": "ANILLO CD MY DIOR GOLD-BLACK",
+   "var": "7",
+   "antes": null,
+   "nuevo": 190.93,
+   "estimada": false
+  },
+  {
+   "iid": "gid://shopify/InventoryItem/70351643115821",
+   "sku": "24069960070109",
+   "prod": "ANILLO CD MY DIOR GOLD-BLACK",
+   "var": "8",
+   "antes": null,
+   "nuevo": 190.93,
+   "estimada": false
+  },
+  {
+   "iid": "gid://shopify/InventoryItem/70351643148589",
+   "sku": "16905313124863",
+   "prod": "ANILLO CD MY DIOR SILVER",
+   "var": "7",
+   "antes": null,
+   "nuevo": 190.93,
+   "estimada": false
+  },
+  {
+   "iid": "gid://shopify/InventoryItem/70351643181357",
+   "sku": "28155218730653",
+   "prod": "ANILLO CD MY DIOR SILVER",
+   "var": "8",
+   "antes": null,
+   "nuevo": 190.93,
+   "estimada": false
+  },
+  {
+   "iid": "gid://shopify/InventoryItem/70351643214125",
+   "sku": "28046442297585",
+   "prod": "ANILLO CD VENTS GOLD",
+   "var": "NOMBRE AQUI",
+   "antes": null,
+   "nuevo": 148.45,
+   "estimada": false
+  },
+  {
+   "iid": "gid://shopify/InventoryItem/70351643246893",
+   "sku": "69577443456008",
+   "prod": "ANILLO CD VENTS SILVER",
+   "var": "NOMBRE AQUI",
+   "antes": null,
+   "nuevo": 148.45,
+   "estimada": false
+  },
+  {
+   "iid": "gid://shopify/InventoryItem/70351643279661",
+   "sku": "88082431564528",
+   "prod": "ANILLO LOVE UNLIMITED GOLD ZIRCONIAS",
+   "var": "6",
+   "antes": null,
+   "nuevo": 106.19,
+   "estimada": false
+  },
+  {
+   "iid": "gid://shopify/InventoryItem/70351643312429",
+   "sku": "69106907227592",
+   "prod": "ANILLO LOVE UNLIMITED GOLD ZIRCONIAS",
+   "var": "7",
+   "antes": null,
+   "nuevo": 106.19,
+   "estimada": false
+  },
+  {
+   "iid": "gid://shopify/InventoryItem/70351643345197",
+   "sku": "22468317524256",
+   "prod": "ANILLO LOVE UNLIMITED GOLD ZIRCONIAS",
+   "var": "8",
+   "antes": null,
+   "nuevo": 106.19,
+   "estimada": false
+  },
+  {
+   "iid": "gid://shopify/InventoryItem/70351643377965",
+   "sku": "70063913914605",
+   "prod": "ANILLO LOVE UNLIMITED ROSE GOLD ZIRCONIAS",
+   "var": "7",
+   "antes": null,
+   "nuevo": 106.19,
+   "estimada": false
+  },
+  {
+   "iid": "gid://shopify/InventoryItem/70351643410733",
+   "sku": "30419730047052",
+   "prod": "ANILLO LOVE UNLIMITED SILVER ZIRCONIAS",
+   "var": "6",
+   "antes": null,
+   "nuevo": 106.19,
+   "estimada": false
+  },
+  {
+   "iid": "gid://shopify/InventoryItem/70351643443501",
+   "sku": "36910177013888",
+   "prod": "ANILLO LOVE UNLIMITED SILVER ZIRCONIAS",
+   "var": "7",
+   "antes": null,
+   "nuevo": 106.19,
+   "estimada": false
+  },
+  {
+   "iid": "gid://shopify/InventoryItem/70351643476269",
+   "sku": "52889194506919",
+   "prod": "ANILLO LOVE UNLIMITED SILVER ZIRCONIAS",
+   "var": "8",
+   "antes": null,
+   "nuevo": 106.19,
+   "estimada": false
+  },
+  {
+   "iid": "gid://shopify/InventoryItem/70351643509037",
+   "sku": "38285348774161",
+   "prod": "ANILLO T ALAS ANGOSTO",
+   "var": "6",
+   "antes": null,
+   "nuevo": 138.04,
+   "estimada": false
+  },
+  {
+   "iid": "gid://shopify/InventoryItem/70351643541805",
+   "sku": "98134150009484",
+   "prod": "ANILLO T ALAS ANGOSTO",
+   "var": "7",
+   "antes": null,
+   "nuevo": 138.04,
+   "estimada": false
+  },
+  {
+   "iid": "gid://shopify/InventoryItem/70351643574573",
+   "sku": "94459733511946",
+   "prod": "ANILLO T ARGOLLA SILVER",
+   "var": "6",
+   "antes": null,
+   "nuevo": 148.66,
+   "estimada": false
+  },
+  {
+   "iid": "gid://shopify/InventoryItem/70351643607341",
+   "sku": "36033719225243",
+   "prod": "ANILLO T ARGOLLA SILVER",
+   "var": "7",
+   "antes": null,
+   "nuevo": 148.66,
+   "estimada": false
+  },
+  {
+   "iid": "gid://shopify/InventoryItem/70351643836717",
+   "sku": "18371796704791",
+   "prod": "ANILLO T HARMONY SILVER",
+   "var": "6",
+   "antes": null,
+   "nuevo": 148.66,
+   "estimada": false
+  },
+  {
+   "iid": "gid://shopify/InventoryItem/70351643869485",
+   "sku": "21540699599252",
+   "prod": "ANILLO T HARMONY SILVER",
+   "var": "7",
+   "antes": null,
+   "nuevo": 148.66,
+   "estimada": false
+  },
+  {
+   "iid": "gid://shopify/InventoryItem/70351643935021",
+   "sku": "22124328217264",
+   "prod": "ANILLO T HOOP GOLD",
+   "var": "6",
+   "antes": null,
+   "nuevo": 127.43,
+   "estimada": false
+  },
+  {
+   "iid": "gid://shopify/InventoryItem/70351643967789",
+   "sku": "30661889623552",
+   "prod": "ANILLO T HOOP GOLD",
+   "var": "7",
+   "antes": null,
+   "nuevo": 127.43,
+   "estimada": false
+  },
+  {
+   "iid": "gid://shopify/InventoryItem/70351644000557",
+   "sku": "64147160717553",
+   "prod": "ANILLO T LEAF SILVER",
+   "var": "NOMBRE AQUI",
+   "antes": null,
+   "nuevo": 191.14,
+   "estimada": false
+  },
+  {
+   "iid": "gid://shopify/InventoryItem/70351644033325",
+   "sku": "22512687069679",
+   "prod": "ANILLO T PALOMA SILVER",
+   "var": "6",
+   "antes": null,
+   "nuevo": 148.66,
+   "estimada": false
+  },
+  {
+   "iid": "gid://shopify/InventoryItem/70351644066093",
+   "sku": "85892640141043",
+   "prod": "ANILLO T PALOMA SILVER",
+   "var": "7",
+   "antes": null,
+   "nuevo": 148.66,
+   "estimada": false
+  },
+  {
+   "iid": "gid://shopify/InventoryItem/70351644098861",
+   "sku": "39342990189522",
+   "prod": "ANILLO T SOLESTE GOLD",
+   "var": "6",
+   "antes": null,
+   "nuevo": 148.66,
+   "estimada": false
+  },
+  {
+   "iid": "gid://shopify/InventoryItem/70351644131629",
+   "sku": "41109155742630",
+   "prod": "ANILLO T SOLESTE GOLD",
+   "var": "7",
+   "antes": null,
+   "nuevo": 148.66,
+   "estimada": false
+  },
+  {
+   "iid": "gid://shopify/InventoryItem/70351644164397",
+   "sku": "43472314229956",
+   "prod": "ARETES BV TUBOGAS",
+   "var": "NOMBRE AQUI",
+   "antes": null,
+   "nuevo": 169.9,
+   "estimada": false
+  },
+  {
+   "iid": "gid://shopify/InventoryItem/70351644197165",
+   "sku": "57446147584608",
+   "prod": "ARETES BV.ZERO1 GOLD",
+   "var": "NOMBRE AQUI",
+   "antes": null,
+   "nuevo": 148.66,
+   "estimada": false
+  },
+  {
+   "iid": "gid://shopify/InventoryItem/70351644229933",
+   "sku": "25162238568094",
+   "prod": "ARETES BV.ZERO1 SILVER",
+   "var": "NOMBRE AQUI",
+   "antes": null,
+   "nuevo": 148.66,
+   "estimada": false
+  },
+  {
+   "iid": "gid://shopify/InventoryItem/70351644262701",
+   "sku": "40038960292635",
+   "prod": "ARETES CD MY DIOR SILVER",
+   "var": "NOMBRE AQUI",
+   "antes": null,
+   "nuevo": 233.61,
+   "estimada": false
+  },
+  {
+   "iid": "gid://shopify/InventoryItem/70351644295469",
+   "sku": "55236544721088",
+   "prod": "ARETES CD VENTS GOLD",
+   "var": "NOMBRE AQUI",
+   "antes": null,
+   "nuevo": 148.45,
+   "estimada": false
+  },
+  {
+   "iid": "gid://shopify/InventoryItem/70351644361005",
+   "sku": "15441562135709",
+   "prod": "ARETES L BOTOM EMPREINTE SILVER",
+   "var": "NOMBRE AQUI",
+   "antes": null,
+   "nuevo": 169.9,
+   "estimada": false
+  },
+  {
+   "iid": "gid://shopify/InventoryItem/70351644393773",
+   "sku": "57752883380879",
+   "prod": "ARETES L LONG BLOSSOM",
+   "var": "NOMBRE AQUI",
+   "antes": null,
+   "nuevo": 233.61,
+   "estimada": false
+  },
+  {
+   "iid": "gid://shopify/InventoryItem/70351644885293",
+   "sku": "12632493336574",
+   "prod": "ARETES L VOLT GOLD",
+   "var": "NOMBRE AQUI",
+   "antes": null,
+   "nuevo": 148.66,
+   "estimada": false
+  },
+  {
+   "iid": "gid://shopify/InventoryItem/70351644918061",
+   "sku": "24721870974750",
+   "prod": "ARETES L VOLT SILVER",
+   "var": "NOMBRE AQUI",
+   "antes": null,
+   "nuevo": 148.66,
+   "estimada": false
+  },
+  {
+   "iid": "gid://shopify/InventoryItem/70356854735149",
+   "sku": "15492857078506",
+   "prod": "ARETES T BIRD SILVER",
+   "var": "NOMBRE AQUI",
+   "antes": null,
+   "nuevo": 148.45,
+   "estimada": false
+  },
+  {
+   "iid": "gid://shopify/InventoryItem/70351645016365",
+   "sku": "57858802516873",
+   "prod": "ARETES T DESVIACION GOLD",
+   "var": "NOMBRE AQUI",
+   "antes": null,
+   "nuevo": 148.66,
+   "estimada": false
+  },
+  {
+   "iid": "gid://shopify/InventoryItem/70351645049133",
+   "sku": "41607896167628",
+   "prod": "ARETES T HUGGIE",
+   "var": "NOMBRE AQUI",
+   "antes": null,
+   "nuevo": 148.66,
+   "estimada": false
+  },
+  {
+   "iid": "gid://shopify/InventoryItem/70351645081901",
+   "sku": "63869522466905",
+   "prod": "ARETES T LEAF GOLD",
+   "var": "NOMBRE AQUI",
+   "antes": null,
+   "nuevo": 191.14,
+   "estimada": false
+  },
+  {
+   "iid": "gid://shopify/InventoryItem/70351645114669",
+   "sku": "37057895441081",
+   "prod": "ARETES TEARDROP GOLD",
+   "var": "NOMBRE AQUI",
+   "antes": null,
+   "nuevo": 169.9,
+   "estimada": false
+  },
+  {
+   "iid": "gid://shopify/InventoryItem/70351645147437",
+   "sku": "68582937719233",
+   "prod": "ARETES VF MARIPOSA SILVER PINK",
+   "var": "NOMBRE AQUI",
+   "antes": null,
+   "nuevo": 148.66,
+   "estimada": false
+  },
+  {
+   "iid": "gid://shopify/InventoryItem/70351645311277",
+   "sku": "82397835418537",
+   "prod": "BRAZALETE CD VENTS GOLD",
+   "var": "NOMBRE AQUI",
+   "antes": null,
+   "nuevo": 191.14,
+   "estimada": false
+  },
+  {
+   "iid": "gid://shopify/InventoryItem/70351645344045",
+   "sku": "51122827167946",
+   "prod": "BRAZALETE LOVE SILVER",
+   "var": "16",
+   "antes": null,
+   "nuevo": 106.19,
+   "estimada": false
+  },
+  {
+   "iid": "gid://shopify/InventoryItem/70351645376813",
+   "sku": "48100445186728",
+   "prod": "BRAZALETE LOVE SILVER",
+   "var": "19",
+   "antes": null,
+   "nuevo": 106.19,
+   "estimada": false
+  },
+  {
+   "iid": "gid://shopify/InventoryItem/70351645409581",
+   "sku": "21989829951046",
+   "prod": "COLLAR CC CRUSH SUPPLE",
+   "var": "NOMBRE AQUI",
+   "antes": null,
+   "nuevo": 1019.4,
+   "estimada": false
+  },
+  {
+   "iid": "gid://shopify/InventoryItem/70351645507885",
+   "sku": "15082445054132",
+   "prod": "COLLAR LV IDYLLE SILVER",
+   "var": "NOMBRE AQUI",
+   "antes": null,
+   "nuevo": 148.66,
+   "estimada": false
+  },
+  {
+   "iid": "gid://shopify/InventoryItem/70351645966637",
+   "sku": "76089959409843",
+   "prod": "COLLAR T DROP ELSA GOLD",
+   "var": "NOMBRE AQUI",
+   "antes": null,
+   "nuevo": 127.43,
+   "estimada": false
+  },
+  {
+   "iid": "gid://shopify/InventoryItem/70351645999405",
+   "sku": "51126641661722",
+   "prod": "COLLAR T DROP ELSA SILVER",
+   "var": "NOMBRE AQUI",
+   "antes": null,
+   "nuevo": 127.43,
+   "estimada": false
+  },
+  {
+   "iid": "gid://shopify/InventoryItem/70351646032173",
+   "sku": "86458172938877",
+   "prod": "COLLAR T HEART PICASSO",
+   "var": "NOMBRE AQUI",
+   "antes": null,
+   "nuevo": 105.98,
+   "estimada": false
+  },
+  {
+   "iid": "gid://shopify/InventoryItem/70351646064941",
+   "sku": "97536438068527",
+   "prod": "PULSERA BV DIVAS MULTI ROSE GOLD",
+   "var": "NOMBRE AQUI",
+   "antes": null,
+   "nuevo": 212.38,
+   "estimada": false
+  },
+  {
+   "iid": "gid://shopify/InventoryItem/70351646097709",
+   "sku": "17462389392728",
+   "prod": "PULSERA BV SAVE SILVER BLACK",
+   "var": "NOMBRE AQUI",
+   "antes": null,
+   "nuevo": 148.66,
+   "estimada": false
+  },
+  {
+   "iid": "gid://shopify/InventoryItem/70351646130477",
+   "sku": "66073593538137",
+   "prod": "PULSERA CC COMETE GEODE",
+   "var": "NOMBRE AQUI",
+   "antes": null,
+   "nuevo": 254.85,
+   "estimada": false
+  },
+  {
+   "iid": "gid://shopify/InventoryItem/70351646163245",
+   "sku": "33917253392647",
+   "prod": "PULSERA CD MY DIOR GOLD-BLACK",
+   "var": "NOMBRE AQUI",
+   "antes": null,
+   "nuevo": 382.28,
+   "estimada": false
+  },
+  {
+   "iid": "gid://shopify/InventoryItem/70351646196013",
+   "sku": "68095369024186",
+   "prod": "PULSERA CD MY DIOR SILVER",
+   "var": "NOMBRE AQUI",
+   "antes": null,
+   "nuevo": 382.28,
+   "estimada": false
+  },
+  {
+   "iid": "gid://shopify/InventoryItem/70351646228781",
+   "sku": "90374583197982",
+   "prod": "PULSERA CD VENTS GOLD",
+   "var": "NOMBRE AQUI",
+   "antes": null,
+   "nuevo": 212.38,
+   "estimada": false
+  },
+  {
+   "iid": "gid://shopify/InventoryItem/70351646261549",
+   "sku": "49082196289379",
+   "prod": "PULSERA CD VENTS STARS SILVER",
+   "var": "NOMBRE AQUI",
+   "antes": null,
+   "nuevo": 276.09,
+   "estimada": false
+  },
+  {
+   "iid": "gid://shopify/InventoryItem/70351646294317",
+   "sku": "55857467121581",
+   "prod": "PULSERA L LOCKIT BLACK",
+   "var": "NOMBRE AQUI",
+   "antes": null,
+   "nuevo": 148.66,
+   "estimada": false
+  },
+  {
+   "iid": "gid://shopify/InventoryItem/70351646327085",
+   "sku": "98644736150776",
+   "prod": "PULSERA LOCK GOLD CON ZIRCONIAS",
+   "var": "NOMBRE AQUI",
+   "antes": null,
+   "nuevo": 318.56,
+   "estimada": false
+  },
+  {
+   "iid": "gid://shopify/InventoryItem/70351647080749",
+   "sku": "41933255827321",
+   "prod": "PULSERA T BIRD ANCHA",
+   "var": "NOMBRE AQUI",
+   "antes": null,
+   "nuevo": 382.28,
+   "estimada": false
+  },
+  {
+   "iid": "gid://shopify/InventoryItem/70351647179053",
+   "sku": "81581103912212",
+   "prod": "PULSERA T PEARLS YARD",
+   "var": "NOMBRE AQUI",
+   "antes": null,
+   "nuevo": 233.61,
+   "estimada": false
+  },
+  {
+   "iid": "gid://shopify/InventoryItem/70351647211821",
+   "sku": "75870099330205",
+   "prod": "PULSERA T ROCK",
+   "var": "NOMBRE AQUI",
+   "antes": null,
+   "nuevo": 318.56,
+   "estimada": false
+  },
+  {
+   "iid": "gid://shopify/InventoryItem/70351647277357",
+   "sku": "36371349142489",
+   "prod": "PULSERA VF ALHAMBRA MOTIFS",
+   "var": "NOMBRE AQUI",
+   "antes": null,
+   "nuevo": 148.66,
+   "estimada": false
+  },
+  {
+   "iid": "gid://shopify/InventoryItem/70351647310125",
+   "sku": "19275977108060",
+   "prod": "PULSERA VF ROSE GOLD CLOVER",
+   "var": "NOMBRE AQUI",
+   "antes": null,
+   "nuevo": 148.66,
+   "estimada": false
+  },
+  {
+   "iid": "gid://shopify/InventoryItem/70351647342893",
+   "sku": "78531144488036",
+   "prod": "PULSERA VF SILVER BABY BLUE",
+   "var": "NOMBRE AQUI",
+   "antes": null,
+   "nuevo": 148.66,
+   "estimada": false
+  },
+  {
+   "iid": "gid://shopify/InventoryItem/70351647375661",
+   "sku": "56543815510617",
+   "prod": "PULSERA VF SWEET SILVER",
+   "var": "NOMBRE AQUI",
+   "antes": null,
+   "nuevo": 84.95,
+   "estimada": false
+  },
+  {
+   "iid": "gid://shopify/InventoryItem/70362543423789",
+   "sku": "70839634385523",
+   "prod": "BLUSA MM MANGA LARGA ACANALADO",
+   "var": "M",
+   "antes": null,
+   "nuevo": 1207.99,
+   "estimada": true
+  },
+  {
+   "iid": "gid://shopify/InventoryItem/70362543391021",
+   "sku": "48983361298234",
+   "prod": "BLUSA MM MANGA LARGA ACANALADO",
+   "var": "S",
+   "antes": null,
+   "nuevo": 1207.99,
+   "estimada": true
+  },
+  {
+   "iid": "gid://shopify/InventoryItem/70362543325485",
+   "sku": "75742621605811",
+   "prod": "BLUSA MM TIRANTES WHITE",
+   "var": "M",
+   "antes": null,
+   "nuevo": 402.66,
+   "estimada": true
+  },
+  {
+   "iid": "gid://shopify/InventoryItem/70362543292717",
+   "sku": "91390623930553",
+   "prod": "BLUSA MM TIRANTES WHITE",
+   "var": "S",
+   "antes": null,
+   "nuevo": 402.66,
+   "estimada": true
+  },
+  {
+   "iid": "gid://shopify/InventoryItem/70362543358253",
+   "sku": "40935505766338",
+   "prod": "CAMISA MM FELPA TEXTURIZADA",
+   "var": "S",
+   "antes": null,
+   "nuevo": 1132.49,
+   "estimada": true
+  },
+  {
+   "iid": "gid://shopify/InventoryItem/70362543456557",
+   "sku": "49412582817174",
+   "prod": "CAMISA MM POPELINE",
+   "var": "M",
+   "antes": null,
+   "nuevo": 1107.32,
+   "estimada": true
+  },
+  {
+   "iid": "gid://shopify/InventoryItem/70362543259949",
+   "sku": "12759908303362",
+   "prod": "CHAMARRA L DOUBLE FACE",
+   "var": "L",
+   "antes": null,
+   "nuevo": 2139.15,
+   "estimada": true
+  },
+  {
+   "iid": "gid://shopify/InventoryItem/70362543161645",
+   "sku": "20571021320698",
+   "prod": "SUETER CD TEJIDO",
+   "var": "L",
+   "antes": null,
+   "nuevo": 1988.15,
+   "estimada": true
+  },
+  {
+   "iid": "gid://shopify/InventoryItem/70362543128877",
+   "sku": "48063737875164",
+   "prod": "TOP CD TIRANTES ENTALLADA",
+   "var": "M",
+   "antes": null,
+   "nuevo": 478.16,
+   "estimada": true
+  },
+  {
+   "iid": "gid://shopify/InventoryItem/70362543096109",
+   "sku": "36358395403665",
+   "prod": "TOP CD TIRANTES ENTALLADA",
+   "var": "S",
+   "antes": null,
+   "nuevo": 478.16,
+   "estimada": true
+  },
+  {
+   "iid": "gid://shopify/InventoryItem/70362543227181",
+   "sku": "48373311264074",
+   "prod": "TOP L SIN MANGAS BLACK",
+   "var": "M",
+   "antes": null,
+   "nuevo": 453.0,
+   "estimada": true
+  },
+  {
+   "iid": "gid://shopify/InventoryItem/70362543194413",
+   "sku": "81714876695155",
+   "prod": "TOP L SIN MANGAS BLACK",
+   "var": "S",
+   "antes": null,
+   "nuevo": 453.0,
+   "estimada": true
+  }
+ ]
+}
