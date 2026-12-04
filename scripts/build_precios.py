@@ -38,7 +38,8 @@ ALIBABA = 0.03     # comision fija de Alibaba
 # para que no se contradigan.
 ROAS = (3, 3.5, 4, 5)
 # Si alguna orden llegara a necesitar columnas distintas, se pone aqui y manda sobre ROAS.
-ROAS_POR_ORDEN = {}
+# MOLLY100626 lleva SOLO la columna ROAS 2 (Reyna, 4 dic 2026: "ponle roas 2 nomas a esa orden").
+ROAS_POR_ORDEN = {'MOLLY100626': (2,)}
 
 def roas_de(nombre):
     return ROAS_POR_ORDEN.get(nombre, ROAS)
