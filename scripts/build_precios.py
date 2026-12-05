@@ -41,6 +41,15 @@ ROAS = (3, 3.5, 4, 5)
 # MOLLY100626 lleva SOLO la columna ROAS 2 (Reyna, 4 dic 2026: "ponle roas 2 nomas a esa orden").
 ROAS_POR_ORDEN = {'MOLLY100626': (2,)}
 
+# COMPRA A LO REALMENTE PAGADO (Reyna, 5 dic 2026: "haz la orden de rita al tipo de cambio,
+# no uses 136,992, usa lo que realmente se pago 117,816; prorratea lo del envio y el total de la
+# orden de los articulos"). En estas ordenes la compra en pesos NO sale de TC 20: es lo pagado a
+# Alibaba segun el informe (producto + envio + comision), repartido entre los articulos con el
+# mismo peso de siempre (columna K). Se hace con un tipo de cambio efectivo = pagado MXN / compra
+# US de la tabla, asi la pagina, el Excel y costos.html (que lee 'tc') dan el mismo numero.
+# El Shop and Cross se sigue sumando aparte, como en todas.
+COMPRA_REAL = {'RITA300926'}
+
 def roas_de(nombre):
     return ROAS_POR_ORDEN.get(nombre, ROAS)
 
@@ -171,7 +180,7 @@ def calcula(o):
         filas.append(dict(l, F=F, G=G, H=H, I=I))
     tot_I = sum(f['I'] for f in filas) or 1
     for f in filas:
-        f['J'] = f['I'] * TC
+        f['J'] = f['I'] * o.get('tc', TC)
         f['K'] = f['I'] / tot_I
         f['L'] = sc * f['K']
         f['M'] = (f['J'] + f['L']) / f['cant'] if f['cant'] else 0
@@ -224,6 +233,15 @@ for nombre in sorted(ordenes, key=_clave):
     prov = o.get('proveedor', 'ZOEY')
     P = por_prov[prov]
     filas, tot_I = calcula(o)
+    if nombre in COMPRA_REAL:
+        _pag_mxn = inversion.get(_norm(nombre), {}).get('total_mxn')
+        if not _pag_mxn:
+            raise SystemExit('%s va a lo realmente pagado pero el informe no trae sus pagos' % nombre)
+        o['tc'] = _pag_mxn / tot_I
+        o['tc_real'] = True
+        filas, tot_I = calcula(o)
+        print('  Compra a lo pagado %-14s TC 20 -> %.4f   compra $%s MXN'
+              % (nombre, o['tc'], money(sum(f['J'] for f in filas))))
     # ---- ADUANA: lo pagado + lo que falta de las cajas sin pagar ----
     # La Shop and Cross se paga caja por caja. Lo que manda NO es si la mercancia ya llego, sino
     # si ya se pagaron todas las cajas (Eduardo, 10 sep 2026: ZOEY300726 llego a medias pero su
@@ -279,7 +297,7 @@ for nombre in sorted(ordenes, key=_clave):
     pct_sc = o['sc'] / compra_mxn if compra_mxn else 0     # J3 = L6/J6
     datos_js[nombre] = {
         'costo': round(o['costo'], 2), 'shipping': round(o['shipping'], 2),
-        'sc': round(o['sc'], 2), 'tc': TC, 'alibaba': o.get('alibaba', ALIBABA),
+        'sc': round(o['sc'], 2), 'tc': round(o.get('tc', TC), 8), 'alibaba': o.get('alibaba', ALIBABA),
         'roas': list(roas_de(nombre)),
         'lineas': [{'sku': f['sku'], 'prod': f['prod'], 'var': f['var'],
                     'cant': f['cant'], 'cu': round(f['cu'], 4),
@@ -360,7 +378,7 @@ for nombre in sorted(ordenes, key=_clave):
     <div class="dato"><span>Comisión Alibaba</span><b>3%%</b></div>
     <div class="dato"><span>Shop and Cross%s</span><b>$%s <i>MXN</i></b>%s</div>
     <div class="dato pct"><span>%% Shop and Cross</span><b>%.2f%%</b><i class="sub">aduana ÷ compra en pesos</i></div>
-    <div class="dato"><span>Tipo de cambio</span><b>%.0f</b></div>
+    <div class="dato"><span>Tipo de cambio</span><b>%s</b>%s</div>
     <div class="dato fuerte"><span>Costo total puesto</span><b>$%s <i>MXN</i></b></div>
     <div class="dato inv"><span>Lo que realmente se pagó</span><b>$%s <i>MXN</i></b><i class="sub">%s pagos a Alibaba</i></div>
   </div>
@@ -383,7 +401,10 @@ for nombre in sorted(ordenes, key=_clave):
                  (' <i class="sub">estimada</i>' if o.get('sc_estimado') else ''),
                  money(o['sc']),
                  ('<i class="sub">pagados $%s</i>' % money(o.get('sc_pagado', 0.0))) if o.get('sc_estimado') else '',
-                 pct_sc * 100, TC, money(costo_total_mxn, 0),
+                 pct_sc * 100,
+                 ('%.2f' % o['tc']) if o.get('tc_real') else ('%.0f' % TC),
+                 '<i class="sub">lo pagado ÷ compra en US</i>' if o.get('tc_real') else '',
+                 money(costo_total_mxn, 0),
                  money(inv_mxn, 0) if inv_mxn else '—', inv.get('pagos', '—'),
                  aviso,
                  ''.join('<th>ROAS %s</th>' % roas_txt(r) for r in _roas),
@@ -1094,7 +1115,7 @@ document.querySelectorAll('.desc').forEach(function(b){
       var COL_P=14+RO.length;                 // primera columna despues de los ROAS
       ws.getRow(7).values=['SKU','PRODUCTO','VARIANTE','CANTIDAD','COSTO UNITARIO (US)',
         'COSTO TOTAL (US)','COSTO CON ENVIO X TOTAL PCS (US)','% ALIBABA (US)',
-        'COSTO DE COMPRA ALIBABA (US)','COSTO DE COMPRA (MXN) TC=20','% SOBRE EL COSTO TOTAL (US)',
+        'COSTO DE COMPRA ALIBABA (US)','COSTO DE COMPRA (MXN) TC='+(d.tc==20?'20':(+d.tc).toFixed(2)),'% SOBRE EL COSTO TOTAL (US)',
         'SHOP AND CROSS (MXN)','COSTO UNIT TOTAL (MXN)']
         .concat(RO.map(function(r){return 'ROAS '+r;}))
         .concat(['PRECIO ACTUAL','PRECIO ANTIGUO']);

@@ -37,6 +37,7 @@ HOY = (datetime.date.fromisoformat(os.environ['OC_HOY'])
 DIAS_PARADO = 60   # sin una sola venta en 60 dias = parado de verdad
 LAG = 30          # dias estimados entre la fecha del ODC y la entrada a bodega
 TC = 20.0
+COMPRA_REAL = {'RITA300926'}      # ver build_precios.py (Reyna, 5 dic 2026)
 FLETE_HIST = 1.10 # el costo historico viene sin flete ni aduana; se le pone 10%
 
 ALIAS = {'CYNTHIA': 'CYNTHIA CAO', 'NANCY': 'NANCY VIP', 'M0LLY': 'MOLLY',
@@ -117,13 +118,17 @@ for k, o in ordenes.items():
         F = l['cu'] * l['cant']; G = F * pct
         I.append(F + G + (F + G) * 0.03)
     tot = sum(I) or 1
+    # Ordenes que van a lo realmente pagado y no a TC 20 (misma lista que build_precios.py).
+    _tc = TC
+    if k in COMPRA_REAL and inf['inv'].get(k, {}).get('mxn'):
+        _tc = inf['inv'][k]['mxn'] / tot
     meta[k] = {'prov': prov_de_orden(k) or (o.get('proveedor') or '?'),
                'fecha': f.isoformat(), 'lleg': lleg,
                'pzs': sum(l['cant'] for l in o['lineas'])}
     for l, Ii in zip(o['lineas'], I):
         if not l['sku'] or l['cant'] <= 0:
             continue
-        M = (Ii * TC + o['sc'] * (Ii / tot)) / l['cant']
+        M = (Ii * _tc + o['sc'] * (Ii / tot)) / l['cant']
         lotes[l['sku']].append({'orden': k, 'prov': meta[k]['prov'], 'lleg': lleg,
                                 'rest': l['cant'], 'q': l['cant'], 'M': M,
                                 'prod': l['prod'], 'var': l['var'], 'pact': l.get('pact')})
