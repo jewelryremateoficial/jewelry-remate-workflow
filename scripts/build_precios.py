@@ -362,6 +362,16 @@ for nombre in sorted(ordenes, key=_clave):
                  'se guarda en la lista de pendientes.</div>'
                  % (sin_sku, 's' if sin_sku > 1 else '', 'n' if sin_sku > 1 else ''))
 
+    # ENVIO ESTIMADO (Reyna, 7 dic 2026: "haz la tabla de precios de zoey estimado zoey 0212").
+    # La ODC todavia no trae el shipping, asi que la orden se guarda con 'shipping_estimado' y el
+    # porcentaje que ha promediado ese proveedor en el ano. Cuando la ODC ya traiga el envio real,
+    # se pone ese numero y se quita la marca.
+    if o.get('shipping_estimado'):
+        aviso = ('<div class="aviso">✈️ <b>Tabla estimada.</b> La ODC todavía no trae el envío: '
+                 'se usó <b>$%s US</b>, el <b>%.2f%%</b> del costo, que es lo que ha promediado %s en '
+                 'sus órdenes de 2026. Cuando llegue el envío real estos costos se ajustan.</div>'
+                 % (money(o['shipping']), o.get('shipping_pct_est', pct_ship) * 100, prov)) + aviso
+
     P['bloques'].append("""
 <section class="orden cerrada" id="%s">
   <div class="cab">
@@ -373,7 +383,7 @@ for nombre in sorted(ordenes, key=_clave):
   </div>
   <div class="resumen">
     <div class="dato"><span>Costo de la orden</span><b>$%s <i>US</i></b></div>
-    <div class="dato"><span>Shipping</span><b>$%s <i>US</i></b></div>
+    <div class="dato"><span>Shipping%s</span><b>$%s <i>US</i></b></div>
     <div class="dato pct"><span>%% de shipping</span><b>%.2f%%</b><i class="sub">shipping ÷ costo</i></div>
     <div class="dato"><span>Comisión Alibaba</span><b>3%%</b></div>
     <div class="dato"><span>Shop and Cross%s</span><b>$%s <i>MXN</i></b>%s</div>
@@ -396,7 +406,9 @@ for nombre in sorted(ordenes, key=_clave):
     </tr></thead>
     <tbody>%s</tbody>
   </table></div></div>
-</section>""" % (nombre, nombre, nombre, money(o['costo']), money(o['shipping']),
+</section>""" % (nombre, nombre, nombre, money(o['costo']),
+                 ' <i class="sub">estimado</i>' if o.get('shipping_estimado') else '',
+                 money(o['shipping']),
                  pct_ship * 100,
                  (' <i class="sub">estimada</i>' if o.get('sc_estimado') else ''),
                  money(o['sc']),
