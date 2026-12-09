@@ -42867,7 +42867,7 @@
  },
  "HAIFENG271026": {
   "proveedor": "HAIFENG",
-  "costo": 1429.77,
+  "costo": 1544.87,
   "shipping": 0.0,
   "sc": 0,
   "cajas": null,
@@ -43445,7 +43445,7 @@
     "prod": "PULSERA T TITAN PHARRELL",
     "var": "",
     "cant": 2,
-    "cu": 0.0,
+    "cu": 10.0,
     "pant": null
    },
    {
@@ -43453,7 +43453,7 @@
     "prod": "PULSERA T ESLABONES BLACK HARDWAR",
     "var": "",
     "cant": 2,
-    "cu": 0.0,
+    "cu": 12.0,
     "pant": null
    },
    {
@@ -43461,7 +43461,7 @@
     "prod": "COLLAR CD MEDALLON",
     "var": "",
     "cant": 2,
-    "cu": 0.0,
+    "cu": 6.8,
     "pant": null
    },
    {
@@ -43469,7 +43469,7 @@
     "prod": "gisel",
     "var": "",
     "cant": 1,
-    "cu": 0.0,
+    "cu": 8.0,
     "pant": null
    },
    {
@@ -43477,7 +43477,7 @@
     "prod": "gisel",
     "var": "16cm",
     "cant": 1,
-    "cu": 0.0,
+    "cu": 4.5,
     "pant": null
    },
    {
@@ -43485,7 +43485,7 @@
     "prod": "gisel",
     "var": "16cm",
     "cant": 1,
-    "cu": 0.0,
+    "cu": 4.5,
     "pant": null
    },
    {
@@ -43493,7 +43493,7 @@
     "prod": "gisel",
     "var": "16cm",
     "cant": 1,
-    "cu": 0.0,
+    "cu": 4.5,
     "pant": null
    },
    {
@@ -43501,7 +43501,7 @@
     "prod": "elena y celeste",
     "var": "16cm",
     "cant": 3,
-    "cu": 0.0,
+    "cu": 5.0,
     "pant": null
    },
    {
@@ -43509,7 +43509,7 @@
     "prod": "elena y celeste",
     "var": "",
     "cant": 3,
-    "cu": 0.0,
+    "cu": 5.0,
     "pant": null
    },
    {
@@ -43517,7 +43517,7 @@
     "prod": "celeste",
     "var": "",
     "cant": 1,
-    "cu": 0.0,
+    "cu": 6.0,
     "pant": null
    }
   ]
