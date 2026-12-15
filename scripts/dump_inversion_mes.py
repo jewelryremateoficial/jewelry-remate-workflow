@@ -38,7 +38,8 @@ MONTO = re.compile(r'\$\d{1,3}(?:,\d{3})*[.,]\d{2}|\d{1,3}(?:,\d{3})*\.\d{2}USD'
 # hoja de pagos son HAIFENG290926 MAYOREO y HAIFENG271026. Sin esto su aduana no cae en
 # ningun mes (24 nov 2026).
 TYPO = {'HAIFENG120827': 'HAIFENG120826', 'RITA': 'RITA300926',
-        'HAIFENG MAYOREO': 'HAIFENG290926 MAYOREO', 'HAIFENG271026 EXPRESS': 'HAIFENG271026'}
+        'HAIFENG MAYOREO': 'HAIFENG290926 MAYOREO', 'HAIFENG271026 EXPRESS': 'HAIFENG271026',
+        '84727020421': 'HAIFENG191126'}
 
 
 def num(x):

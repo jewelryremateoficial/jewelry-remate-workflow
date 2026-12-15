@@ -10692,11 +10692,9 @@
   ]
  },
  "ZOEY021226": {
-  "hoja": "ODC del Drive (1OcZUisDips9...), verificado contra TOTAL ODC el 7 dic 2026. El envio NO viene en la ODC: es estimado.",
-  "costo": 15232.0,
-  "shipping": 2888.59,
-  "shipping_estimado": true,
-  "shipping_pct_est": 0.189639,
+  "hoja": "ODC del Drive (1OcZUisDips9...), verificado contra TOTAL ODC el 15 dic 2026.",
+  "costo": 14134.0,
+  "shipping": 2261.44,
   "sc": 0,
   "cajas": null,
   "lineas": [
@@ -10704,7 +10702,7 @@
     "sku": "648cc5b7144c9",
     "prod": "ARETES MM MOÑO SILVER",
     "var": "REGULAR",
-    "cant": 6,
+    "cant": 3,
     "cu": 8.0,
     "pant": null
    },
@@ -10712,16 +10710,8 @@
     "sku": "28214351018381",
     "prod": "ARETES T PLATINUM",
     "var": "0.5cm",
-    "cant": 6,
+    "cant": 3,
     "cu": 7.0,
-    "pant": null
-   },
-   {
-    "sku": "93378841508909",
-    "prod": "BALLERINAS PR BLACK CON LOGO",
-    "var": "24MX/38EU",
-    "cant": 1,
-    "cu": 58.0,
     "pant": null
    },
    {
@@ -10730,14 +10720,6 @@
     "var": "23cm de largo x 18cm de alto x 7cm de ancho",
     "cant": 5,
     "cu": 20.0,
-    "pant": null
-   },
-   {
-    "sku": "64e78f2fafa3d",
-    "prod": "BOLSA YSL WHITE",
-    "var": "24cm x 15cm",
-    "cant": 2,
-    "cu": 52.0,
     "pant": null
    },
    {
@@ -10776,7 +10758,7 @@
     "sku": "64e78f8a50e61",
     "prod": "BOLSO GC BLACK",
     "var": "22.5.cmx15cm",
-    "cant": 5,
+    "cant": 3,
     "cu": 56.0,
     "pant": null
    },
@@ -10880,7 +10862,7 @@
     "sku": "29953903165613",
     "prod": "BOLSO YSL LOULOU BURGUNDY",
     "var": "29cm de largo x 14cm de alto x 8cm de ancho",
-    "cant": 8,
+    "cant": 7,
     "cu": 59.0,
     "pant": null
    },
@@ -10888,7 +10870,7 @@
     "sku": "29953902939629",
     "prod": "BOLSO YSL LOULOU WHITE",
     "var": "HIGH QUALITY",
-    "cant": 10,
+    "cant": 8,
     "cu": 56.0,
     "pant": null
    },
@@ -10896,7 +10878,7 @@
     "sku": "29953903457133",
     "prod": "BOLSO YSL SAC DE JOUR",
     "var": "",
-    "cant": 2,
+    "cant": 1,
     "cu": 85.0,
     "pant": null
    },
@@ -10920,7 +10902,7 @@
     "sku": "33891172488493",
     "prod": "CINTO FR ALL BLACK",
     "var": "",
-    "cant": 5,
+    "cant": 3,
     "cu": 45.0,
     "pant": null
    },
@@ -10928,7 +10910,7 @@
     "sku": "24780441879085",
     "prod": "CINTO LV REVERSIBLE FROG",
     "var": "",
-    "cant": 4,
+    "cant": 2,
     "cu": 48.0,
     "pant": null
    },
@@ -11205,14 +11187,6 @@
     "pant": null
    },
    {
-    "sku": "66581dfdba9ed",
-    "prod": "BOLSO LADY D RED",
-    "var": "23.5cm de largo x 20.5cm alto x 12.5cm de ancho",
-    "cant": 1,
-    "cu": 56.0,
-    "pant": null
-   },
-   {
     "sku": "24780441331117",
     "prod": "BOLSO LV NANO DIANE MONOGRAM",
     "var": "",
@@ -11256,16 +11230,8 @@
     "sku": "29953902810253",
     "prod": "BOLSO YSL LOULOU MINI BLACK GOLD",
     "var": "HIGH QUALITY",
-    "cant": 2,
-    "cu": 58.0,
-    "pant": null
-   },
-   {
-    "sku": "24780442803917",
-    "prod": "CARTERA CC CON SOLAPA BLACK",
-    "var": "",
     "cant": 1,
-    "cu": 22.0,
+    "cu": 58.0,
     "pant": null
    },
    {
@@ -11288,16 +11254,8 @@
     "sku": "99781781282669",
     "prod": "CARTERA GC CONTINENTAL BICOLOR",
     "var": "",
-    "cant": 6,
+    "cant": 5,
     "cu": 27.0,
-    "pant": null
-   },
-   {
-    "sku": "37561653456589",
-    "prod": "CARTERA GC DYONYSUS",
-    "var": "20cm de largo x 10cm de alto x 4cm de ancho",
-    "cant": 1,
-    "cu": 41.0,
     "pant": null
    },
    {
@@ -11314,14 +11272,6 @@
     "var": "",
     "cant": 3,
     "cu": 17.0,
-    "pant": null
-   },
-   {
-    "sku": "93098781907021",
-    "prod": "CARTERA LV GASTON MONOGRAM",
-    "var": "",
-    "cant": 2,
-    "cu": 45.0,
     "pant": null
    },
    {
@@ -11392,7 +11342,7 @@
     "sku": "94956734303628",
     "prod": "MONEDERO LV",
     "var": "15.5cm de largo x 11cm de alto",
-    "cant": 3,
+    "cant": 2,
     "cu": 13.0,
     "pant": null
    },
@@ -11402,14 +11352,6 @@
     "var": "15.5cm del largo con 4cm de extensión",
     "cant": 3,
     "cu": 7.0,
-    "pant": null
-   },
-   {
-    "sku": "87729331097505",
-    "prod": "PULSERA T BLANCA CON ZIRCONIA",
-    "var": "16 cm",
-    "cant": 2,
-    "cu": 8.0,
     "pant": null
    },
    {
@@ -11480,7 +11422,7 @@
     "sku": "99781781384365",
     "prod": "TARJETERO GC MARMONT",
     "var": "",
-    "cant": 2,
+    "cant": 1,
     "cu": 14.0,
     "pant": null
    },
