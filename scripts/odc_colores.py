@@ -53,7 +53,7 @@ def leer(ruta):
     hi = None
     for i, r in enumerate(M):
         t = [x[0].upper() for x in r]
-        if 'PRODUCTO' in t and 'SKU' in t:
+        if ('PRODUCTO' in t or 'PRODUCT' in t) and 'SKU' in t:
             hi = i; break
     if hi is None:
         sys.exit('no encuentro el encabezado PRODUCTO/SKU en ' + ruta)
@@ -65,10 +65,13 @@ def leer(ruta):
                 if h == n or h.startswith(n):
                     return j
         return None
-    cP, cV, cS = col('PRODUCTO'), col('VARIANTE'), col('SKU')
+    cP, cV, cS = col('PRODUCTO', 'PRODUCT'), col('VARIANTE', 'VARIANT'), col('SKU')
+    # CYNTHIA131126 (15 dic 2026): la variante va en la columna siguiente al producto, sin titulo
+    if cV is None and cP is not None and cP + 1 < len(H) and H[cP + 1] == '':
+        cV = cP + 1
     cQ = col('QTY', 'PEDIR', 'CANT', 'PIEZAS')
-    cU = col('PRECIO', 'PRICE', 'COSTO UNIT')
-    cT = col('SUBTOTAL', 'TOTAL')
+    cU = col('PRECIO', 'PRICE', 'COSTO UNIT', 'UNIT PRICE')
+    cT = col('SUBTOTAL', 'TOTAL', 'AMOUNT')
     cabeza = {}
     for r in M[:hi]:
         t = [x[0] for x in r]

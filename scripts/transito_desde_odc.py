@@ -29,6 +29,7 @@ ORD = {
     'HAIFENG191126': ('HAIFENG191126 (de su ODC del Drive)', '2026-11-19'),
     'CYNTHIA131126': ('CYNTHIA131126 (de su ODC del Drive)', '2026-11-13'),
     'ZOEY021226':    ('ZOEY021226 (de su ODC del Drive)', '2026-12-02'),
+    'NANCY041226':   ('NANCY041226 (de su ODC del Drive)', '2026-12-04'),
 }
 
 
@@ -44,11 +45,23 @@ _c = os.path.join(REPO, 'datos', 'ordenes_cerradas.json')
 CERRADAS = json.load(open(_c)) if os.path.isfile(_c) else {}
 
 
+NOMBRES = {}
+for _v in sorted(glob.glob(os.path.join(REPO, '.scratch', 'vp_0*.json'))):
+    for _n in json.load(open(_v))['data']['productVariants']['nodes']:
+        if _n.get('sku'):
+            NOMBRES[_n['sku'].strip()] = (_n['product']['title'],
+                                          '' if _n['title'] == 'Default Title' else _n['title'])
+
+
 def lineas(orden):
     o = oc.leer(os.path.join(DIR, orden + '.json'))
     ok, rojas, fuera = [], [], []
     for l in o['lineas']:
-        if not l['prod'] and not l['sku'] and not l['cu']:
+        # sin nombre en la hoja pero con SKU: el nombre sale del catalogo de Shopify
+        if not l['prod'] and l['sku'] in NOMBRES:
+            l['prod'], v = NOMBRES[l['sku']]
+            l['var'] = l['var'] or v
+        if not l['sku'] and not l['cu'] and (not l['prod'] or l['qty'] <= 1):
             fuera.append(l); continue            # renglon de totales o sin precio ni nombre
         if l['color'] == 'rojo':
             rojas.append(l); continue
