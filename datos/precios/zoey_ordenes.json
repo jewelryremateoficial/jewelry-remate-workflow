@@ -9503,7 +9503,7 @@
   "costo": 12557.0,
   "shipping": 2193.5,
   "sc": 0,
-  "cajas": 5,
+  "cajas": 6,
   "lineas": [
    {
     "sku": "72142921022125",
@@ -9668,7 +9668,7 @@
    {
     "sku": "29953903165613",
     "prod": "BOLSO YSL LOULOU BURGUNDY",
-    "var": "",
+    "var": "29cm de largo x 14cm de alto x 8cm de ancho",
     "cant": 6,
     "cu": 59.0,
     "pant": null
@@ -10164,7 +10164,7 @@
    {
     "sku": "90883811004365",
     "prod": "COLLAR T CORAZÓN CON ZIRCONIA",
-    "var": "",
+    "var": "HIGH QUALITY",
     "cant": 2,
     "cu": 8.0,
     "pant": null
@@ -10242,88 +10242,88 @@
     "pant": null
    },
    {
-    "sku": "",
-    "prod": "PRODUCTO NUEVO",
+    "sku": "39836924541069",
+    "prod": "ZAPATILLAS SAINT RENEE",
     "var": "38eur/24cm",
     "cant": 1,
     "cu": 75.0,
     "pant": null
    },
    {
-    "sku": "",
-    "prod": "PRODUCTO NUEVO",
+    "sku": "22613392862794",
+    "prod": "ZAPATILLAS SAINT RENEE",
     "var": "40eur/25cm",
     "cant": 1,
     "cu": 75.0,
     "pant": null
    },
    {
-    "sku": "",
-    "prod": "PRODUCTO NUEVO",
+    "sku": "98709096005990",
+    "prod": "ZAPATILLAS SAINT BABYLONE",
     "var": "38eur/24cm",
     "cant": 1,
     "cu": 75.0,
     "pant": null
    },
    {
-    "sku": "",
-    "prod": "PRODUCTO NUEVO",
+    "sku": "12741579196754",
+    "prod": "ZAPATILLAS SAINT BABYLONE",
     "var": "40eur/25cm",
     "cant": 1,
     "cu": 75.0,
     "pant": null
    },
    {
-    "sku": "",
-    "prod": "PRODUCTO NUEVO",
+    "sku": "58168937213464",
+    "prod": "GORRA SAINT CASSANDRE",
     "var": "",
     "cant": 3,
     "cu": 18.0,
     "pant": null
    },
    {
-    "sku": "",
-    "prod": "PRODUCTO NUEVO",
-    "var": "",
+    "sku": "77801234795125",
+    "prod": "GUANTES SAINT CASSANDRE",
+    "var": "S",
     "cant": 2,
     "cu": 22.0,
     "pant": null
    },
    {
-    "sku": "",
-    "prod": "PRODUCTO NUEVO",
+    "sku": "77306177693737",
+    "prod": "CHAQUETA SAINT LONA BEIGE",
     "var": "S",
     "cant": 2,
     "cu": 39.0,
     "pant": null
    },
    {
-    "sku": "",
-    "prod": "PRODUCTO NUEVO",
+    "sku": "25544318293102",
+    "prod": "CHAQUETA SAINT LONA BEIGE",
     "var": "M",
     "cant": 2,
     "cu": 39.0,
     "pant": null
    },
    {
-    "sku": "",
-    "prod": "PRODUCTO NUEVO",
+    "sku": "83553301235640",
+    "prod": "CHAQUETA SAINT LONA DARK",
     "var": "S",
     "cant": 2,
     "cu": 39.0,
     "pant": null
    },
    {
-    "sku": "",
-    "prod": "PRODUCTO NUEVO",
+    "sku": "79539053229968",
+    "prod": "CHAQUETA SAINT LONA DARK",
     "var": "M",
     "cant": 2,
     "cu": 39.0,
     "pant": null
    },
    {
-    "sku": "",
-    "prod": "PRODUCTO NUEVO",
+    "sku": "22783109305537",
+    "prod": "SUETER CD MEDALLON DARK",
     "var": "M",
     "cant": 1,
     "cu": 55.0,
@@ -10346,32 +10346,32 @@
     "pant": null
    },
    {
-    "sku": "",
-    "prod": "PRODUCTO NUEVO",
+    "sku": "35184846353644",
+    "prod": "CAMISETA CD BORDADO BLACK",
     "var": "M",
     "cant": 1,
     "cu": 38.0,
     "pant": null
    },
    {
-    "sku": "",
-    "prod": "PRODUCTO NUEVO",
+    "sku": "35238390481411",
+    "prod": "CAMISETA CD BORDADO BLACK",
     "var": "L",
     "cant": 1,
     "cu": 38.0,
     "pant": null
    },
    {
-    "sku": "",
-    "prod": "PRODUCTO NUEVO",
+    "sku": "69219468853917",
+    "prod": "CAMISETA CD BORDADO WHITE",
     "var": "M",
     "cant": 1,
     "cu": 38.0,
     "pant": null
    },
    {
-    "sku": "",
-    "prod": "PRODUCTO NUEVO",
+    "sku": "79390733570186",
+    "prod": "CAMISETA CD BORDADO WHITE",
     "var": "L",
     "cant": 1,
     "cu": 38.0,
@@ -10386,65 +10386,65 @@
     "pant": null
    },
    {
-    "sku": "",
-    "prod": "PRODUCTO NUEVO",
-    "var": "",
+    "sku": "43826443060538",
+    "prod": "BUFANDA F BEIGE",
+    "var": "208cm de largo x 33cm de ancho",
     "cant": 2,
     "cu": 32.0,
     "pant": null
    },
    {
-    "sku": "",
-    "prod": "PRODUCTO NUEVO",
-    "var": "",
+    "sku": "17862095542204",
+    "prod": "BUFANDA F LOGOS",
+    "var": "200cm de largo x 46cm de ancho",
     "cant": 2,
     "cu": 32.0,
     "pant": null
    },
    {
-    "sku": "",
-    "prod": "PRODUCTO NUEVO",
-    "var": "",
+    "sku": "97068997325722",
+    "prod": "BUFANDA BRRY",
+    "var": "182cm de largo x 31cm",
     "cant": 2,
     "cu": 26.0,
     "pant": null
    },
    {
-    "sku": "",
-    "prod": "PRODUCTO NUEVO",
-    "var": "",
+    "sku": "20014090504579",
+    "prod": "BUFANDA BRRY PINK",
+    "var": "182cm de largo x 31cm de ancho",
     "cant": 2,
     "cu": 26.0,
     "pant": null
    },
    {
-    "sku": "",
-    "prod": "PRODUCTO NUEVO",
+    "sku": "90850542620762",
+    "prod": "CAMISETA GC",
     "var": "S",
     "cant": 2,
     "cu": 19.0,
     "pant": null
    },
    {
-    "sku": "",
-    "prod": "PRODUCTO NUEVO",
+    "sku": "35282991272439",
+    "prod": "CAMISETA GC",
     "var": "M",
     "cant": 2,
     "cu": 19.0,
     "pant": null
    },
    {
-    "sku": "",
-    "prod": "PRODUCTO NUEVO",
+    "sku": "34545110464688",
+    "prod": "CHAQUETA GC ZIPPER TECHNICAL",
     "var": "L",
     "cant": 1,
     "cu": 68.0,
     "pant": null
    },
    {
-    "sku": "",
-    "prod": "PRODUCTO NUEVO",
-    "var": "",
+    "sku": "42037249684024",
+    "prod": "BUFANDA GC JACQUARD",
+    "var": "182cm de largo x 37cm de ancho",
     "cant": 1,
     "cu": 44.0,
     "pant": null
@@ -10474,72 +10474,72 @@
     "pant": null
    },
    {
-    "sku": "",
-    "prod": "PRODUCTO NUEVO",
-    "var": "",
+    "sku": "37240261703799",
+    "prod": "BUFANDA L REYKJAVIK",
+    "var": "194cm de largo x 45cm de ancho",
     "cant": 2,
     "cu": 35.0,
     "pant": null
    },
    {
-    "sku": "",
-    "prod": "PRODUCTO NUEVO",
-    "var": "",
+    "sku": "33225569075589",
+    "prod": "GORRO L SPARK BEANIE",
+    "var": "23cm de diámetro",
     "cant": 2,
     "cu": 12.0,
     "pant": null
    },
    {
-    "sku": "",
-    "prod": "PRODUCTO NUEVO",
-    "var": "",
+    "sku": "31604827195418",
+    "prod": "GORRO L LOGO PINK",
+    "var": "23cm de diámetro",
     "cant": 2,
     "cu": 12.0,
     "pant": null
    },
    {
-    "sku": "",
-    "prod": "PRODUCTO NUEVO",
-    "var": "",
+    "sku": "27494844174624",
+    "prod": "GORRA L LEAGUE",
+    "var": "ZOEY WHITE",
     "cant": 2,
     "cu": 18.0,
     "pant": null
    },
    {
-    "sku": "",
-    "prod": "PRODUCTO NUEVO",
-    "var": "",
+    "sku": "43150460003200",
+    "prod": "GORRA L LEAGUE",
+    "var": "ZOEY BLACK",
     "cant": 2,
     "cu": 18.0,
     "pant": null
    },
    {
-    "sku": "",
-    "prod": "PRODUCTO NUEVO",
+    "sku": "25770955575202",
+    "prod": "PLAYERA MM TIPO POLO",
     "var": "S",
     "cant": 2,
     "cu": 19.0,
     "pant": null
    },
    {
-    "sku": "",
-    "prod": "PRODUCTO NUEVO",
+    "sku": "70814920466999",
+    "prod": "PLAYERA MM TIPO POLO",
     "var": "M",
     "cant": 2,
     "cu": 19.0,
     "pant": null
    },
    {
-    "sku": "",
-    "prod": "PRODUCTO NUEVO",
+    "sku": "35647095480892",
+    "prod": "CAMISA MM POPELINA",
     "var": "S",
     "cant": 2,
     "cu": 23.0,
     "pant": null
    },
    {
-    "sku": "",
-    "prod": "PRODUCTO NUEVO",
+    "sku": "81504771255824",
+    "prod": "CAMISA MM POPELINA",
     "var": "M",
     "cant": 2,
     "cu": 23.0,
@@ -10594,8 +10594,8 @@
     "pant": null
    },
    {
-    "sku": "",
-    "prod": "PRODUCTO NUEVO",
+    "sku": "84208868693035",
+    "prod": "CAMISETA MM EMBROIDERED",
     "var": "M",
     "cant": 1,
     "cu": 35.0,
@@ -10610,15 +10610,15 @@
     "pant": null
    },
    {
-    "sku": "",
-    "prod": "PRODUCTO NUEVO",
+    "sku": "46022917440922",
+    "prod": "PLAYERA MM EFFET",
     "var": "M",
     "cant": 1,
     "cu": 33.0,
     "pant": null
    },
    {
-    "sku": "",
+    "sku": "17910829262420",
     "prod": "BALLERINAS CC BEIGE BLACK",
     "var": "41 eur",
     "cant": 1,
@@ -10635,40 +10635,40 @@
    },
    {
     "sku": "",
-    "prod": "reyna",
-    "var": "m",
+    "prod": "camiseta mm",
+    "var": "m (pedido de reyna)",
     "cant": 1,
     "cu": 19.0,
     "pant": null
    },
    {
     "sku": "",
-    "prod": "ELENA",
-    "var": "",
+    "prod": "bolso felicie lv",
+    "var": "(pedido de ELENA)",
     "cant": 1,
     "cu": 21.0,
     "pant": null
    },
    {
     "sku": "",
-    "prod": "ELENA",
-    "var": "",
+    "prod": "bolso loulou white",
+    "var": "(pedido de ELENA)",
     "cant": 1,
     "cu": 56.0,
     "pant": null
    },
    {
     "sku": "",
-    "prod": "GISEL",
-    "var": "",
+    "prod": "bolso ysl black",
+    "var": "(pedido de GISEL)",
     "cant": 1,
     "cu": 48.0,
     "pant": null
    },
    {
     "sku": "",
-    "prod": "PRODUCTO NUEVO",
-    "var": "",
+    "prod": "bolso lw green",
+    "var": "(pedido de elena y danahe)",
     "cant": 2,
     "cu": 65.0,
     "pant": null
@@ -10689,7 +10689,10 @@
     "cu": 29.0,
     "pant": null
    }
-  ]
+  ],
+  "aduana_completa": true,
+  "hoja": "ODC del Drive (1qF9n_pMdIvQ...), verificado contra TOTAL ODC el 19 dic 2026.",
+  "nota_aduana": "Reyna, 19 dic 2026: la tabla va con el Shop and Cross real. Sus 6 guias (las 6 del encabezado de la ODC) ya estan pagadas en el informe: $8,556.53."
  },
  "ZOEY021226": {
   "hoja": "ODC del Drive (1OcZUisDips9...), verificado contra TOTAL ODC el 15 dic 2026.",

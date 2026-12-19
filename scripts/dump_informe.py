@@ -107,6 +107,15 @@ def pagado(s):
         orden = REN.get(orden, orden)
         ultima = orden
         T = MONTO.findall(ln)
+        # 19 dic 2026: pago directo capturado sin la celda del 3% en pesos (CYNTHIA131126-4,
+        # 774 USD por Flylink): quedan 5 montos -> INV USD, INV MXN, 3% USD en cero, TOTAL USD,
+        # TOTAL MXN. Solo se acepta si el total repite la inversion; se le repone el cero.
+        if len(T) == 5:
+            w = [num(x) for x in T]
+            if (T[0].endswith('USD') and T[1].startswith('$') and T[2].endswith('USD')
+                    and T[3].endswith('USD') and T[4].startswith('$') and w[0] > 0 and w[2] == 0
+                    and abs(w[0] - w[3]) < 0.005 and abs(w[1] - w[4]) < 0.005):
+                T = T[:3] + ['$0.00'] + T[3:]
         if len(T) < 6:
             sinpagar.add(orden); continue
         v = [num(x) for x in T[:6]]

@@ -67,6 +67,13 @@ def main():
         if not m:
             continue
         mo = MONTO.findall(ln)
+        # 19 dic 2026: pago directo sin la celda del 3% en pesos (5 montos: INV USD, INV MXN,
+        # 3% USD en cero, TOTAL USD, TOTAL MXN). Mismo criterio que dump_informe.py.
+        if (len(mo) == 5 and mo[0].endswith('USD') and mo[1].startswith('$') and mo[2].endswith('USD')
+                and mo[3].endswith('USD') and mo[4].startswith('$') and num(mo[0]) > 0
+                and num(mo[2]) == 0 and abs(num(mo[0]) - num(mo[3])) < 0.005
+                and abs(num(mo[1]) - num(mo[4])) < 0.005):
+            mo = mo[:3] + ['$0.00'] + mo[3:]
         if len(mo) < 6:                       # renglon capturado pero todavia sin pagar
             pend.append(ln.split(',')[2])
             continue
