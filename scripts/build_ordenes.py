@@ -819,7 +819,9 @@ document.getElementById('xlsx').onclick=async function(){
     }));
     // Cada fila se ajusta a la altura de SU foto, con un margencito blanco (Eduardo, 18 ago 2026:
     // "que esté un poquito más alta que la imagen del producto, pero no mucho").
-    var FOTO_COL_PX=138, FOTO_CAJA=120, MARGEN=16;   // 16 px = 8 arriba y 8 abajo
+    // Reyna, 21 dic 2026: la foto se veia "super grande"; la quiere del tamano al que ella misma
+    // la achico en su hoja (unos 66 px). Solo cambia la caja; recorte, nitidez y margen siguen igual.
+    var FOTO_COL_PX=138, FOTO_CAJA=66, MARGEN=16;   // 16 px = 8 arriba y 8 abajo
     imgResults.forEach(function(im,i){
       if(!im)return;
       var id=wb.addImage({buffer:im.buf,extension:im.ext});

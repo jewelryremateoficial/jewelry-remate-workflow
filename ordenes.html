@@ -116,7 +116,7 @@ tr.gris td{background:#fafafa}
 
 <div class="pane" id="orden">
   <h2>Orden sugerida por proveedor</h2>
-  <p class="note upd">🕐 Actualizado el <b>21 de diciembre de 2026, a las 12:25 PM</b></p>
+  <p class="note upd">🕐 Actualizado el <b>21 de diciembre de 2026, a las 3:25 PM</b></p>
   <p class="note">Ajusta <b>PEDIR</b> a tu criterio. Las secciones de rebaja, borradores y estancados no traen cantidad sugerida — son tu decisión. La descarga es un <b>Excel con las fotos incrustadas</b>.</p>
   <div class="controls">
     <select id="vsel"></select>
@@ -565,7 +565,9 @@ document.getElementById('xlsx').onclick=async function(){
     }));
     // Cada fila se ajusta a la altura de SU foto, con un margencito blanco (Eduardo, 18 ago 2026:
     // "que esté un poquito más alta que la imagen del producto, pero no mucho").
-    var FOTO_COL_PX=138, FOTO_CAJA=120, MARGEN=16;   // 16 px = 8 arriba y 8 abajo
+    // Reyna, 21 dic 2026: la foto se veia "super grande"; la quiere del tamano al que ella misma
+    // la achico en su hoja (unos 66 px). Solo cambia la caja; recorte, nitidez y margen siguen igual.
+    var FOTO_COL_PX=138, FOTO_CAJA=66, MARGEN=16;   // 16 px = 8 arriba y 8 abajo
     imgResults.forEach(function(im,i){
       if(!im)return;
       var id=wb.addImage({buffer:im.buf,extension:im.ext});
