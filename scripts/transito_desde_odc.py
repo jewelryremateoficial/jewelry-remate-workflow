@@ -30,6 +30,7 @@ ORD = {
     'CYNTHIA131126': ('CYNTHIA131126 (de su ODC del Drive)', '2026-11-13'),
     'ZOEY021226':    ('ZOEY021226 (de su ODC del Drive)', '2026-12-02'),
     'NANCY041226':   ('NANCY041226 (de su ODC del Drive)', '2026-12-04'),
+    'CYNTHIA151226': ('CYNTHIA151226 (de su ODC del Drive)', '2026-12-15'),
 }
 
 
