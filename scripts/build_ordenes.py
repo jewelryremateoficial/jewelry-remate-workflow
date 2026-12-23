@@ -171,7 +171,7 @@ def dsl_for(sku, u60, u90):
 cj = json.load(open(SCRATCH + '/costs.json'))
 costs, material = cj['costs'], cj['material']
 PROV_MAP = {'CYNTHIA': 'CYNTHIA CAO', 'NANCY': 'NANCY VIP', 'COCO ZHANG': 'COCOZHANG'}
-ACTIVE_VENDORS = ['HAIFENG', 'ZOEY', 'CYNTHIA CAO', 'NANCY VIP', 'DINA DU', 'COCOMA', 'MOLLY']
+ACTIVE_VENDORS = ['HAIFENG', 'ZOEY', 'CYNTHIA CAO', 'NANCY VIP', 'DINA DU', 'COCOMA', 'MOLLY', 'DONGAI']
 
 # ---- duplicados entre ACTIVOS ----
 tc = defaultdict(set)
