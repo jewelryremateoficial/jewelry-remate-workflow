@@ -10695,9 +10695,9 @@
   "nota_aduana": "Reyna, 19 dic 2026: la tabla va con el Shop and Cross real. Sus 6 guias (las 6 del encabezado de la ODC) ya estan pagadas en el informe: $8,556.53."
  },
  "ZOEY021226": {
-  "hoja": "ODC del Drive (1OcZUisDips9...), verificado contra TOTAL ODC el 15 dic 2026.",
-  "costo": 14134.0,
-  "shipping": 2261.44,
+  "hoja": "ODC del Drive (1OcZUisDips9...), verificado contra TOTAL ODC el 24 dic 2026. Envio = las 5 guias del encabezado ($1,762.00). Los 26 renglones RESEND van a $0 (reposicion sin cargo).",
+  "costo": 14216.0,
+  "shipping": 1762.0,
   "sc": 0,
   "cajas": null,
   "lineas": [
@@ -10785,7 +10785,7 @@
     "sku": "43020901133964",
     "prod": "BOLSO LV NEVERFULL",
     "var": "47cm x 29cm",
-    "cant": 12,
+    "cant": 9,
     "cu": 40.0,
     "pant": null
    },
@@ -11659,6 +11659,238 @@
     "var": "",
     "cant": 1,
     "cu": 17.0,
+    "pant": null
+   },
+   {
+    "sku": "",
+    "prod": "PRODUCTO NUEVO",
+    "var": "",
+    "cant": 3,
+    "cu": 13.0,
+    "pant": null
+   },
+   {
+    "sku": "",
+    "prod": "PRODUCTO NUEVO",
+    "var": "",
+    "cant": 10,
+    "cu": 10.0,
+    "pant": null
+   },
+   {
+    "sku": "",
+    "prod": "PRODUCTO NUEVO",
+    "var": "",
+    "cant": 3,
+    "cu": 21.0,
+    "pant": null
+   },
+   {
+    "sku": "29953903165613",
+    "prod": "BOLSO YSL LOULOU BURGUNDY",
+    "var": "RESEND",
+    "cant": 3,
+    "cu": 0.0,
+    "pant": null
+   },
+   {
+    "sku": "99781783183821",
+    "prod": "CARTERA C FLAP TRIOMPHIE",
+    "var": "RESEND",
+    "cant": 1,
+    "cu": 0.0,
+    "pant": null
+   },
+   {
+    "sku": "57913391088461",
+    "prod": "COLLAR T ESLABONES GOLD CON PEARL",
+    "var": "RESEND",
+    "cant": 1,
+    "cu": 0.0,
+    "pant": null
+   },
+   {
+    "sku": "72142921022126",
+    "prod": "ANILLO CD GOLD WHITE CON ZIRCONIA",
+    "var": "RESEND",
+    "cant": 1,
+    "cu": 0.0,
+    "pant": null
+   },
+   {
+    "sku": "66148671022797",
+    "prod": "ARETES CD GOLD BLACK CON ZIRCONIA",
+    "var": "RESEND",
+    "cant": 1,
+    "cu": 0.0,
+    "pant": null
+   },
+   {
+    "sku": "18307641230989",
+    "prod": "ARETES CHOP HAPPY DIAMONDS GOLD",
+    "var": "RESEND",
+    "cant": 3,
+    "cu": 0.0,
+    "pant": null
+   },
+   {
+    "sku": "18307641329293",
+    "prod": "ARETES CHOP HAPPY DIAMONDS SILVER",
+    "var": "RESEND",
+    "cant": 3,
+    "cu": 0.0,
+    "pant": null
+   },
+   {
+    "sku": "77275241042893",
+    "prod": "ARETES MM HEART GOLD WHITE",
+    "var": "RESEND",
+    "cant": 2,
+    "cu": 0.0,
+    "pant": null
+   },
+   {
+    "sku": "17760786033676",
+    "prod": "BOLSO CC 22 SILVER",
+    "var": "RESEND",
+    "cant": 8,
+    "cu": 0.0,
+    "pant": null
+   },
+   {
+    "sku": "43728085695276",
+    "prod": "BOLSO F FENDIGRAPHY BLACK",
+    "var": "RESEND",
+    "cant": 1,
+    "cu": 0.0,
+    "pant": null
+   },
+   {
+    "sku": "33891171359725",
+    "prod": "CARTERA CD LIBRO ALARGADA SADDLE",
+    "var": "RESEND",
+    "cant": 1,
+    "cu": 0.0,
+    "pant": null
+   },
+   {
+    "sku": "43047193870476",
+    "prod": "COLLAR CORAZÓN SILVER",
+    "var": "RESEND",
+    "cant": 4,
+    "cu": 0.0,
+    "pant": null
+   },
+   {
+    "sku": "60411861009357",
+    "prod": "PULSERA CLAIR DE LUNE SILVER CON ZIRCONIA",
+    "var": "RESEND",
+    "cant": 1,
+    "cu": 0.0,
+    "pant": null
+   },
+   {
+    "sku": "34163623595533",
+    "prod": "PULSERA T DE TENNIS DIAMONDS GOLD",
+    "var": "RESEND",
+    "cant": 1,
+    "cu": 0.0,
+    "pant": null
+   },
+   {
+    "sku": "67572cbe60534",
+    "prod": "BOLSO YSL CON CADENA OFF WHITE",
+    "var": "RESEND",
+    "cant": 3,
+    "cu": 0.0,
+    "pant": null
+   },
+   {
+    "sku": "654bdbcfde867",
+    "prod": "CINTO YSL GOLD BLACK",
+    "var": "RESEND",
+    "cant": 7,
+    "cu": 0.0,
+    "pant": null
+   },
+   {
+    "sku": "34163623595533",
+    "prod": "PULSERA T DE TENNIS DIAMONDS GOLD",
+    "var": "RESEND",
+    "cant": 1,
+    "cu": 0.0,
+    "pant": null
+   },
+   {
+    "sku": "28126144456875",
+    "prod": "LENTES MM OVAL BLACK GOLD",
+    "var": "RESEND",
+    "cant": 1,
+    "cu": 0.0,
+    "pant": null
+   },
+   {
+    "sku": "24780442420877",
+    "prod": "BOLSO C N°25 DENIM",
+    "var": "RESEND",
+    "cant": 1,
+    "cu": 0.0,
+    "pant": null
+   },
+   {
+    "sku": "43728086581452",
+    "prod": "BOLSO LV LOCKIT BB",
+    "var": "RESEND",
+    "cant": 2,
+    "cu": 0.0,
+    "pant": null
+   },
+   {
+    "sku": "95662171066189",
+    "prod": "CARTERA C TRIOMPHE CON SOLAPA",
+    "var": "RESEND",
+    "cant": 1,
+    "cu": 0.0,
+    "pant": null
+   },
+   {
+    "sku": "37561641429453",
+    "prod": "LENTES C CAPSULE",
+    "var": "RESEND",
+    "cant": 1,
+    "cu": 0.0,
+    "pant": null
+   },
+   {
+    "sku": "37561641334541",
+    "prod": "COLLAR T TITAN PHARREL",
+    "var": "RESEND",
+    "cant": 1,
+    "cu": 0.0,
+    "pant": null
+   },
+   {
+    "sku": "17360611212237",
+    "prod": "RELOJ BALLON BLUE C",
+    "var": "RESEND",
+    "cant": 1,
+    "cu": 0.0,
+    "pant": null
+   },
+   {
+    "sku": "23694451239085",
+    "prod": "RELOJ RX OYSTER STEEL SILVER",
+    "var": "RESEND",
+    "cant": 1,
+    "cu": 0.0,
+    "pant": null
+   },
+   {
+    "sku": "29953902939629",
+    "prod": "BOLSO YSL LOULOU WHITE",
+    "var": "RESEND",
+    "cant": 1,
+    "cu": 0.0,
     "pant": null
    }
   ]
